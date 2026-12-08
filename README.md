@@ -28,6 +28,8 @@ Each file is 50-90 lines. Long enough to be useful, short enough that an agent a
 
 ## Score your own
 
+See [SCORECARD.md](SCORECARD.md) for a snapshot of how the AGENTS.md files in five large open-source repos score.
+
 ```bash
 python3 scripts/check_agents.py AGENTS.md
 ```
@@ -54,7 +56,6 @@ Exit code is non-zero below the threshold, so you can run it in CI.
 - That your examples pass too: `python3 scripts/check_agents.py --all --min 70`.
 
 ## What good looks like
-
 1. **Commands over prose.** `pnpm test -- --run` beats "make sure tests pass".
 2. **Boundaries beat preferences.** "Never edit `src/generated/**`" is followed; "prefer clean architecture" is not.
 3. **A definition of done** the agent can check itself: lint, typecheck, tests, one end-to-end flow.

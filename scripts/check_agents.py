@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
-"""Score an AGENTS.md file for coding agents.
+"""Score an AGENTS.md file on the things an agent can actually act on.
 
 Usage:
     python3 scripts/check_agents.py AGENTS.md
     python3 scripts/check_agents.py examples/*/AGENTS.md
     python3 scripts/check_agents.py --all --min 80
+
+The rubric rewards essentials, not one template: context, real commands,
+test instructions, boundaries and a way to verify done. Structure checks are
+deliberately loose because good files are written in many shapes.
 """
 from __future__ import annotations
 
@@ -14,15 +18,13 @@ import sys
 from pathlib import Path
 
 HEADING_RE = re.compile(r"^(#{1,6})\s+(.*)$")
+NEVER_RE = re.compile(r"(?i)\b(never|do not|don't|must not|must never)\b")
 
-SECTION_NAMES = {
-    "project": ("project", "overview", "what this is", "about"),
-    "commands": ("commands", "scripts", "common commands", "setup"),
-    "testing": ("test", "testing"),
-    "boundaries": ("never", "don't", "do not", "boundaries", "forbidden", "avoid"),
-    "done": ("done", "definition of done", "done means", "success criteria", "acceptance"),
-    "conventions": ("patterns", "architecture", "conventions", "layout", "structure"),
-}
+IDENTITY = ("project", "overview", "about", "repo guidance", "repository guidance",
+            "instructions", "introduction", "what this is", "context")
+TESTING = ("test", "testing")
+VERIFY = ("done", "definition of done", "done means", "success criteria", "acceptance",
+          "verify", "verification", "validation", "checks", "checklist")
 
 # Rules an agent cannot act on. Matched case-insensitively outside code fences.
 VAGUE = (
@@ -50,23 +52,10 @@ def headings(lines: list[str]) -> list[tuple[int, int, str]]:
     return out
 
 
-def section_content(lines: list[str], heads, key: str) -> tuple[str, list[str], int] | None:
-    names = SECTION_NAMES[key]
-    for pos, (idx, level, text) in enumerate(heads):
-        if any(text.startswith(n) or n in text for n in names):
-            end = len(lines)
-            for idx2, level2, _ in heads[pos + 1:]:
-                if level2 <= level:
-                    end = idx2
-                    break
-            return text, lines[idx + 1:end], idx + 1
-    return None
-
-
-def count_commands(block: list[str]) -> int:
+def fenced_command_lines(lines: list[str]) -> int:
     fenced = False
     count = 0
-    for line in block:
+    for line in lines:
         s = line.strip()
         if s.startswith("```"):
             fenced = not fenced
@@ -76,11 +65,7 @@ def count_commands(block: list[str]) -> int:
     return count
 
 
-def count_bullets(block: list[str]) -> int:
-    return sum(1 for line in block if line.strip().startswith(("- ", "* ", "1. ")))
-
-
-def score_file(path: Path, threshold: int) -> tuple[int, list[tuple[str, str]]]:
+def score_file(path: Path) -> tuple[int, list[tuple[str, str]]]:
     try:
         lines = path.read_text(encoding="utf-8").splitlines()
     except OSError as exc:
@@ -98,33 +83,43 @@ def score_file(path: Path, threshold: int) -> tuple[int, list[tuple[str, str]]]:
         else:
             notes.append(("fail", fail_msg))
 
-    add(10, "project section", "missing project/overview section", section_content(lines, heads, "project") is not None)
-    add(10, "setup or commands section", "missing setup/commands section", section_content(lines, heads, "commands") is not None)
+    head_text = " | ".join(h for _, _, h in heads)
 
-    cmds = section_content(lines, heads, "commands")
-    cmd_count = count_commands(cmds[1]) if cmds else 0
-    add(15, "commands block with real command lines", "commands section has no fenced block with at least two command lines", cmd_count >= 2)
-    add(5, "three or more commands listed", "commands block has fewer than three commands", cmd_count >= 3)
+    has_identity = any(n in head_text for n in IDENTITY)
+    add(15, "states what the project is", "no heading saying what this repo is", has_identity)
 
-    add(10, "testing section", "missing testing section", section_content(lines, heads, "testing") is not None)
-    add(10, "boundaries section", "missing never/don't/boundaries section", section_content(lines, heads, "boundaries") is not None)
-    add(10, "definition of done", "missing definition of done section", section_content(lines, heads, "done") is not None)
+    cmd_count = fenced_command_lines(lines)
+    add(15, "fenced block with real commands", "no fenced block with commands", cmd_count >= 2)
+    add(5, f"{cmd_count} command lines listed", "fewer than four commands listed", cmd_count >= 4)
 
-    bound = section_content(lines, heads, "boundaries")
-    bound_bullets = count_bullets(bound[1]) if bound else 0
-    add(5, "explicit boundary rules", "boundaries section needs at least two bullet rules", bound_bullets >= 2)
+    has_testing = any(n in head_text for n in TESTING) or sum(1 for l in lines if "test" in l.lower()) >= 3
+    add(15, "mentions how to test", "no testing instructions", has_testing)
 
-    done = section_content(lines, heads, "done")
-    done_bullets = count_bullets(done[1]) if done else 0
-    add(5, "checkable done criteria", "definition of done needs at least two bullet criteria", done_bullets >= 2)
+    boundary_lines = sum(1 for l in lines if NEVER_RE.search(l))
+    add(15, f"{boundary_lines} explicit boundary rules", "fewer than two explicit never/do-not rules", boundary_lines >= 2)
 
-    conventions = section_content(lines, heads, "conventions")
-    add(5, "patterns/layout conventions", "no patterns, architecture or layout section", conventions is not None)
+    has_verify = any(any(v in n for v in VERIFY) for _, _, n in heads)
+    add(15, "has a verification or done check", "no done/verify/validation section", has_verify)
 
-    scope = any(re.match(r"(?i)^scope\s*:", line.strip()) for line in lines)
-    add(5, "scope line", "no 'Scope:' line stating what the file covers", scope)
+    h2 = sum(1 for _, level, _ in heads if level == 2)
+    add(10, "structured with headings", "fewer than three level-2 headings", h2 >= 3)
 
-    # Vague phrases outside code fences.
+    scope = any(re.match(r"(?i)^scope\s*:", l.strip()) for l in lines) or "scope" in head_text
+    add(5, "states its scope", "no scope line or scope heading", scope)
+
+    total = len(lines)
+    if 20 <= total <= 180:
+        score += 5
+        notes.append(("ok", f"length {total} lines"))
+    elif total > 220:
+        score -= 10
+        notes.append(("fail", f"too long: {total} lines (agents will skim or truncate it)"))
+    elif total < 20:
+        score -= 10
+        notes.append(("fail", f"very thin: {total} lines, too little for an agent to act on"))
+    else:
+        notes.append(("warn", f"length {total} lines"))
+
     in_fence = False
     vague_hits: list[tuple[int, str]] = []
     for i, line in enumerate(lines, start=1):
@@ -140,25 +135,13 @@ def score_file(path: Path, threshold: int) -> tuple[int, list[tuple[str, str]]]:
                 break
 
     if vague_hits:
-        penalty = min(20, 5 * len(vague_hits))
-        score -= penalty
+        score -= min(20, 5 * len(vague_hits))
         for line_no, phrase in vague_hits[:4]:
             notes.append(("warn", f'vague rule: "{phrase}" (line {line_no})'))
     else:
         notes.append(("ok", "no vague filler rules"))
 
-    total = len(lines)
-    if total > 220:
-        score -= 15
-        notes.append(("fail", f"too long: {total} lines (over 220), agents will skim it"))
-    elif total > 140:
-        score -= 5
-        notes.append(("warn", f"longish: {total} lines (over 140)"))
-    else:
-        notes.append(("ok", f"length {total} lines"))
-
-    score = max(0, min(100, score))
-    return score, notes
+    return max(0, min(100, score)), notes
 
 
 def main() -> int:
@@ -178,7 +161,7 @@ def main() -> int:
     failed = False
     results = []
     for path in paths:
-        score, notes = score_file(path, args.min)
+        score, notes = score_file(path)
         results.append((path, score, notes))
         if score < args.min:
             failed = True
