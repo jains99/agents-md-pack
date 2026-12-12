@@ -66,10 +66,10 @@ python3 scripts/check_agents.py AGENTS.md --repo .
 ```
 
 ```
-repo match: 2 stale references
+repo match: 2 references not found, worth a check
   stale line 14: `pnpm` runs script `typecheck`, but package.json has no such script
         fix: Add `typecheck` to the scripts in package.json, or change line 14 to a script that exists.
-  stale line 31: `src/legacy` does not exist in the repo
+  stale line 31: `src/legacy` was not found in the repo
         fix: Update the path on line 31, or delete the rule if that code is gone.
 ```
 

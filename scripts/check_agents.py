@@ -181,6 +181,11 @@ SKIP_DIRS = {".git", "node_modules", ".venv", "venv", "__pycache__", "dist", "bu
 USUALLY_ABSENT = SKIP_DIRS | {".env", ".env.local", ".env.development", ".env.production", ".DS_Store", "tmp", "logs"}
 PATH_EXT = re.compile(r"\.(py|ts|tsx|js|jsx|mjs|cjs|go|rs|rb|java|kt|swift|dart|md|ya?ml|json|toml|sh|sql|css|scss|html|lock|cfg|ini|txt|proto|graphql)$")
 INLINE_CODE = re.compile(r"`([^`\n]+)`")
+# Example and template names that are not meant to exist: foo.ts, snake_case.py, YYYY-MM-DD-slug.md.
+PLACEHOLDER = re.compile(r"(?i)(^|[/_.\-])(some|foo|bar|baz|qux|your|my|example|sample|xxx+|yyyy|mm|dd|nn|hh|slug|hash|todo|"
+                         r"specific|feature-?name|component-?name|page-?name|snake_case|camel_?case|kebab-case|pascal_?case|"
+                         r"[a-z]*name|description)([/_.\-]|$)")
+NEGATION = re.compile(r"(?i)\b(never|don't|do not|not|instead of|avoid|rather than|no longer)\b")
 JS_RUNNERS = {"npm", "pnpm", "yarn", "bun"}
 # Subcommands that are built into the package manager, not package.json scripts.
 JS_BUILTINS = {
@@ -254,7 +259,7 @@ def _segments(cmd: str) -> list[list[str]]:
 
 def _ignored(path: str, gitignore: list[str]) -> bool:
     parts = path.split("/")
-    if parts[0] in USUALLY_ABSENT or parts[-1] in USUALLY_ABSENT or parts[0].startswith(".env"):
+    if any(p in USUALLY_ABSENT or "generated" in p.lower() for p in parts) or parts[-1].startswith(".env"):
         return True
     for pat in gitignore:
         p = pat.strip("/")
@@ -276,6 +281,12 @@ def _path_candidate(tok: str, paths: set[str]) -> str | None:
     tok = tok.split("::")[0]  # tests/test_x.py::test_name
     if not tok or tok in (".", "./") or tok[-1] in "-_." or re.match(r"^\.[A-Za-z0-9]+$", tok):
         return None  # partial names such as tests/test_ or a bare .ts
+    base = tok.rstrip("/").rsplit("/", 1)[-1]
+    if ("..." in tok or "(" in tok or ")" in tok or PLACEHOLDER.search(tok)
+            or (base.startswith(".") and base.count(".") >= 2)  # .test.ts, .d.ts: suffix patterns
+            or ("/" not in tok and base.startswith("_"))  # _test.go
+            or re.match(r"^[a-z0-9\-]+(\.[a-z0-9\-]+)+\.[a-z]{2,}/", tok)):  # host.example.com/path
+        return None
     trailing = tok.endswith("/")
     tok = tok.rstrip("/")
     first = tok.split("/")[0]
@@ -301,8 +312,13 @@ def _make_targets(text: str) -> set[str] | None:
 
 
 def _exists(cand: str, paths: set[str], names: set[str]) -> bool:
-    """True if cand is in the repo at the root, or anywhere as a bare file name, or as a path inside some folder."""
+    """True if cand is in the repo at the root, or anywhere as a bare file name, or as a path inside some folder.
+
+    Also True when the first folder of cand appears nowhere in the repo: then it is more likely an
+    owner/repo name, a path in another project or an example than a stale reference."""
     if cand in paths:
+        return True
+    if "/" in cand and cand.split("/")[0] not in names:
         return True
     if "/" not in cand:
         return cand in names
@@ -341,12 +357,14 @@ def check_repo(text: str, paths: set[str], contents: dict[str, str]) -> list[Fin
             tool, args = toks[0], toks[1:]
             scoped = any(a.split("=")[0] in SCOPE_FLAGS for a in args)
             if tool in JS_RUNNERS and not scoped:
-                used_pm.setdefault(tool, line_no)
+                global_cmd = any(a in ("-g", "--global", "global", "create", "dlx", "x", "exec", "init") for a in args)
+                if args and not global_cmd and not NEGATION.search(lines[line_no - 1]):
+                    used_pm.setdefault(tool, line_no)
                 words = [a for a in args if not a.startswith("-")]
                 if words and tool in ("bun", "node") and ("/" in words[0] or PATH_EXT.search(words[0])):
                     cand = _path_candidate(words[0], paths)  # bun scripts/x.ts runs a file
                     if cand and not _exists(cand, paths, names) and not _ignored(cand, gitignore):
-                        flag(line_no, f"path:{cand}", f"line {line_no}: runs `{cand}`, which does not exist",
+                        flag(line_no, f"path:{cand}", f"line {line_no}: runs `{cand}`, which was not found in the repo",
                              f"Fix the path on line {line_no}, or remove the command if the script is gone.")
                     words = []
                 if words and not nested_pkg:
@@ -381,16 +399,16 @@ def check_repo(text: str, paths: set[str], contents: dict[str, str]) -> list[Fin
                              f"Add a `{t}` target, or change line {line_no} to a target that exists.")
             elif tool in ("python", "python3", "node", "bash", "sh", "ruby", "deno", "bun", "tsx", "ts-node") and args and not scoped:
                 arg = next((a for a in args if not a.startswith("-")), None)
-                if args[0] in ("-m", "-c", "-e"):
+                if args[0] in ("-m", "-c", "-e", "-p", "--print", "--eval", "-r", "--require"):
                     arg = None
                 cand = _path_candidate(arg, paths) if arg else None
                 if cand and not _exists(cand, paths, names) and not _ignored(cand, gitignore):
-                    flag(line_no, f"path:{cand}", f"line {line_no}: runs `{cand}`, which does not exist",
+                    flag(line_no, f"path:{cand}", f"line {line_no}: runs `{cand}`, which was not found in the repo",
                          f"Fix the path on line {line_no}, or remove the command if the script is gone.")
             elif tool.startswith("./") and not scoped:
                 cand = _path_candidate(tool, paths)
                 if cand and not _exists(cand, paths, names) and not _ignored(cand, gitignore):
-                    flag(line_no, f"path:{cand}", f"line {line_no}: runs `{cand}`, which does not exist",
+                    flag(line_no, f"path:{cand}", f"line {line_no}: runs `{cand}`, which was not found in the repo",
                          f"Fix the path on line {line_no}, or remove the command if the script is gone.")
 
     # Paths named in prose, e.g. "never edit `src/generated/`".
@@ -406,7 +424,7 @@ def check_repo(text: str, paths: set[str], contents: dict[str, str]) -> list[Fin
                 continue
             cand = _path_candidate(span, paths)
             if cand and not _exists(cand, paths, names) and not _ignored(cand, gitignore):
-                flag(i, f"path:{cand}", f"line {i}: `{cand}` does not exist in the repo",
+                flag(i, f"path:{cand}", f"line {i}: `{cand}` was not found in the repo",
                      f"Update the path on line {i}, or delete the rule if that code is gone.")
 
     # Package manager the file names versus the lockfile the repo has.
@@ -459,7 +477,7 @@ def main() -> int:
             if fix and not args.quiet:
                 print(f"        fix: {fix}")
         if stale is not None:
-            print(f"repo match: {'ok, every command and path checked exists' if not stale else f'{len(stale)} stale reference' + ('s' if len(stale) > 1 else '')}")
+            print(f"repo match: {'ok, every command and path checked exists' if not stale else f'{len(stale)} reference' + ('s' if len(stale) > 1 else '') + ' not found, worth a check'}")
             for _, msg, fix in stale:
                 print(f"  stale {msg}")
                 if fix and not args.quiet:

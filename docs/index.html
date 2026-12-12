@@ -141,9 +141,9 @@
       }));
       const found = JSON.parse(py.globals.get("_repo")(text, JSON.stringify(paths), JSON.stringify(contents)));
       $("rm-title").textContent = found.length
-        ? `Repo match: ${found.length} stale reference${found.length > 1 ? "s" : ""}`
+        ? `Repo match: ${found.length} reference${found.length > 1 ? "s" : ""} not found, worth a check`
         : "Repo match: every command and path checked exists";
-      $("rm-note").textContent = "Checks package.json scripts, Makefile and justfile targets, script paths, paths in backticks, and the lockfile. Not part of the score.";
+      $("rm-note").textContent = "Checks package.json scripts, Makefile and justfile targets, script paths, paths in backticks, and the lockfile. It skips anything ambiguous but can still be wrong, for example about files created at runtime. Not part of the score.";
       for (const [, msg, fix] of found) {
         const li = document.createElement("li");
         const tag = document.createElement("span"); tag.className = "tag stale"; tag.textContent = "stale";
