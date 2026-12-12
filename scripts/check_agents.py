@@ -21,6 +21,12 @@ import shlex
 import sys
 from pathlib import Path
 
+# Version of the example templates. scripts/stamp_examples.py writes it into each example's first line.
+PACK_VERSION = "2026.12"
+STAMP_RE = re.compile(r"<!--\s*agents-md-pack template v(\d{4}\.\d{2})")
+STAMP = (f"<!-- agents-md-pack template v{PACK_VERSION}. Score and update it: https://jains99.github.io/agents-md-pack/ "
+         "Keep this line to learn about newer versions; it contains no tracking. -->")
+
 HEADING_RE = re.compile(r"^(#{1,6})\s+(.*)$")
 NEVER_RE = re.compile(r"(?i)\b(never|do not|don't|must not|must never)\b")
 
@@ -165,6 +171,15 @@ def score_file(path: Path) -> tuple[int, list[Note]]:
         notes.append(("ok", "no vague filler rules", ""))
 
     return max(0, min(100, score)), notes
+
+
+def template_note(text: str) -> str | None:
+    """One sentence when the file was copied from an older template. Never affects the score."""
+    m = STAMP_RE.search("\n".join(text.splitlines()[:5]))
+    if m and m.group(1) < PACK_VERSION:
+        return (f"copied from agents-md-pack template v{m.group(1)}; v{PACK_VERSION} is out. "
+                "See what changed: https://github.com/jains99/agents-md-pack/releases")
+    return None
 
 
 # ---------------------------------------------------------------------------
@@ -476,6 +491,9 @@ def main() -> int:
             print(f"  {status:<5} {msg}")
             if fix and not args.quiet:
                 print(f"        fix: {fix}")
+        note = template_note(path.read_text(encoding="utf-8", errors="replace")) if path.is_file() else None
+        if note:
+            print(f"  note  {note}")
         if stale is not None:
             print(f"repo match: {'ok, every command and path checked exists' if not stale else f'{len(stale)} reference' + ('s' if len(stale) > 1 else '') + ' not found, worth a check'}")
             for _, msg, fix in stale:

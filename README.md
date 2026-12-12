@@ -43,8 +43,13 @@ Then edit two things: your package manager and your test command. Everything els
 | `monorepo` | pnpm, Turborepo | Change only the target package and its dependents, no cross-app imports |
 | `flutter-app` | Flutter, Riverpod, go_router | Feature folders, no build context across async gaps, widget test per screen |
 | `laravel` | Laravel 12, PHP 8.3, Composer, Pest, Pint | Thin controllers, reversible migrations, never edit `vendor/` |
+| `python-library` | Python library, uv, pytest, ruff, mypy, nox | Public API is frozen without a deprecation, no runtime dependencies, doctested examples |
+| `typescript-library` | TypeScript npm package, pnpm, tsup, Vitest, changesets | Named exports only, ESM and CJS types checked, no hand version bumps |
+| `spring-boot-service` | Spring Boot 3, Java 21, Gradle, JPA, Flyway, Testcontainers | Append-only migrations, DTOs not entities, real Postgres in integration tests |
 
 Each file is 50-90 lines. Long enough to be useful, short enough that an agent actually follows it.
+
+The first line of each example is an HTML comment with the template version, for example `<!-- agents-md-pack template v2026.12 ... -->`. Keep it when you copy a file: the linter reads it and tells you when a newer version of the template exists. It contains no tracking and no identifier, and it does not change the score.
 
 ## Score your own
 
