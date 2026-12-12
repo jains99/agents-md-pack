@@ -1,3 +1,4 @@
+<!-- agents-md-pack template v2026.12. Score and update it: https://jains99.github.io/agents-md-pack/ Keep this line to learn about newer versions; it contains no tracking. -->
 # AGENTS.md
 
 Scope: whole repository. This is one Rails application. Do not edit anything outside it.
