@@ -42,6 +42,7 @@ Then edit two things: your package manager and your test command. Everything els
 | `go-service` | Go, chi, sqlc, golangci-lint | Error wrapping, context propagation, generated code is never hand-edited |
 | `monorepo` | pnpm, Turborepo | Change only the target package and its dependents, no cross-app imports |
 | `flutter-app` | Flutter, Riverpod, go_router | Feature folders, no build context across async gaps, widget test per screen |
+| `laravel` | Laravel 12, PHP 8.3, Composer, Pest, Pint | Thin controllers, reversible migrations, never edit `vendor/` |
 
 Each file is 50-90 lines. Long enough to be useful, short enough that an agent actually follows it.
 
