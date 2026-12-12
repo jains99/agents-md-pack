@@ -38,6 +38,9 @@ The rubric awards points for the things a coding agent can act on without guessi
 
 ## Caveats, stated plainly
 
+- For the 200 most-starred repos with an AGENTS.md, updated weekly, see the [leaderboard](https://jains99.github.io/agents-md-pack/leaderboard.html). This page stays a pinned snapshot of the five signatory repos.
+- Some files do a different job on purpose, such as telling agents a project does not accept AI contributions, or pointing to other docs. They can score low and still be the right file for that project.
+
 - The rubric was written from the templates in this repository, so those examples score 100 by construction. Read the numbers as "how much an agent can act on from this file alone", not as the quality of each team's documentation.
 - Delegating to `.github/copilot-instructions.md` is a legitimate choice for VS Code. The cost is that an agent which only reads AGENTS.md starts with nothing.
 - Third-party files change. These scores are a snapshot of the pinned commits above and will drift.

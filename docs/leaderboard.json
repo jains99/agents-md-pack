@@ -1,0 +1,3280 @@
+{
+ "pinned": 0,
+ "generated_at": "2026-12-12T03:23Z",
+ "scanned": 1000,
+ "found": 369,
+ "listed": 200,
+ "median": 60.0,
+ "passing": 49,
+ "method": "Top public non-archived repositories by stars from the GitHub search API. Root AGENTS.md on the default branch, fetched at the pinned commit. Symlinks are followed. Scored with scripts/check_agents.py.",
+ "repos": [
+  {
+   "repo": "infiniflow/ragflow",
+   "stars": 95454,
+   "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+   "sha": null,
+   "branch": "main",
+   "score": 95,
+   "lines": 173,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "tw93/Mole",
+   "stars": 77876,
+   "description": "\ud83d\udc39 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
+   "sha": null,
+   "branch": "main",
+   "score": 95,
+   "lines": 155,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "deepseek-ai/deepseek-harness",
+   "stars": 293621,
+   "description": "DeepSeek Harness: Everything is a Plugin.",
+   "sha": null,
+   "branch": "master",
+   "score": 90,
+   "lines": 192,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading",
+    "long: 192 lines (over 180 misses the length points)"
+   ]
+  },
+  {
+   "repo": "microsoft/PowerToys",
+   "stars": 142119,
+   "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+   "sha": null,
+   "branch": "main",
+   "score": 90,
+   "lines": 198,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading",
+    "long: 198 lines (over 180 misses the length points)"
+   ]
+  },
+  {
+   "repo": "ruvnet/RuView",
+   "stars": 107066,
+   "description": "\u03c0 RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection \u2014 all without a sin",
+   "sha": null,
+   "branch": "main",
+   "score": 90,
+   "lines": 215,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading",
+    "long: 215 lines (over 180 misses the length points)"
+   ]
+  },
+  {
+   "repo": "2dust/v2rayNG",
+   "stars": 67567,
+   "description": "A V2Ray client for Android, support Xray core and v2fly core",
+   "sha": null,
+   "branch": "master",
+   "score": 90,
+   "lines": 188,
+   "symlink_to": null,
+   "missing": [
+    "fewer than four commands listed",
+    "long: 188 lines (over 180 misses the length points)"
+   ]
+  },
+  {
+   "repo": "ChrisTitusTech/winutil",
+   "stars": 67567,
+   "description": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
+   "sha": null,
+   "branch": "main",
+   "score": 90,
+   "lines": 193,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading",
+    "long: 193 lines (over 180 misses the length points)"
+   ]
+  },
+  {
+   "repo": "usememos/memos",
+   "stars": 65045,
+   "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays you",
+   "sha": null,
+   "branch": "main",
+   "score": 90,
+   "lines": 192,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading",
+    "long: 192 lines (over 180 misses the length points)"
+   ]
+  },
+  {
+   "repo": "herdrdev/herdr",
+   "stars": 55230,
+   "description": "the runtime your coding agents live on",
+   "sha": null,
+   "branch": "master",
+   "score": 85,
+   "lines": 329,
+   "symlink_to": null,
+   "missing": [
+    "too long: 329 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "stars": 270740,
+   "description": "The agent that grows with you",
+   "sha": null,
+   "branch": "main",
+   "score": 80,
+   "lines": 171,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "ultraworkers/claw-code",
+   "stars": 194621,
+   "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex \u2014 developed and maintained with no human intervention.",
+   "sha": null,
+   "branch": "main",
+   "score": 80,
+   "lines": 92,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "langchain-ai/langchain",
+   "stars": 150674,
+   "description": "The agent engineering platform.",
+   "sha": null,
+   "branch": "master",
+   "score": 80,
+   "lines": 390,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading",
+    "too long: 390 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "vercel/next.js",
+   "stars": 143995,
+   "description": "The React Framework",
+   "sha": null,
+   "branch": "canary",
+   "score": 80,
+   "lines": 533,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading",
+    "too long: 533 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "ggml-org/llama.cpp",
+   "stars": 138854,
+   "description": "LLM inference in C/C++",
+   "sha": null,
+   "branch": "master",
+   "score": 80,
+   "lines": 250,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading",
+    "too long: 250 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "pbakaus/impeccable",
+   "stars": 125488,
+   "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "sha": null,
+   "branch": "main",
+   "score": 80,
+   "lines": 117,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "microsoft/generative-ai-for-beginners",
+   "stars": 125234,
+   "description": "21 Lessons, Get Started Building with Generative AI ",
+   "sha": null,
+   "branch": "main",
+   "score": 80,
+   "lines": 343,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading",
+    "too long: 343 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "microsoft/TypeScript",
+   "stars": 112063,
+   "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
+   "sha": null,
+   "branch": "main",
+   "score": 80,
+   "lines": 164,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "microsoft/ML-For-Beginners",
+   "stars": 92747,
+   "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
+   "sha": null,
+   "branch": "main",
+   "score": 80,
+   "lines": 331,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading",
+    "too long: 331 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "mermaid-js/mermaid",
+   "stars": 91417,
+   "description": "Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown",
+   "sha": null,
+   "branch": "develop",
+   "score": 80,
+   "lines": 166,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "microsoft/ai-agents-for-beginners",
+   "stars": 82876,
+   "description": "18 Lessons to Get Started Building AI Agents",
+   "sha": null,
+   "branch": "main",
+   "score": 80,
+   "lines": 314,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading",
+    "too long: 314 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "netdata/netdata",
+   "stars": 81869,
+   "description": "Full-stack observability \u00b7 Metrics \u00b7 Logs \u00b7 Traces \u00b7 Flows \u00b7 Topology \u00b7 Infrastructure \u00b7 APM \u00b7 NPM \u00b7 DBM \u00b7 RUM \u00b7 Synthetics \u00b7 Cloud \u00b7 AI SRE",
+   "sha": null,
+   "branch": "master",
+   "score": 80,
+   "lines": 930,
+   "symlink_to": null,
+   "missing": [
+    "fewer than four commands listed",
+    "too long: 930 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "colbymchenry/codegraph",
+   "stars": 80079,
+   "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, ",
+   "sha": null,
+   "branch": "main",
+   "score": 80,
+   "lines": 309,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading",
+    "too long: 309 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "docling-project/docling",
+   "stars": 71856,
+   "description": "Get your documents ready for gen AI",
+   "sha": null,
+   "branch": "main",
+   "score": 80,
+   "lines": 107,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "ansible/ansible",
+   "stars": 71723,
+   "description": "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everyt",
+   "sha": null,
+   "branch": "devel",
+   "score": 80,
+   "lines": 175,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "coollabsio/coolify",
+   "stars": 68198,
+   "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack a",
+   "sha": null,
+   "branch": "main",
+   "score": 80,
+   "lines": 630,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading",
+    "too long: 630 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "ayghri/i-have-adhd",
+   "stars": 66130,
+   "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+   "sha": null,
+   "branch": "main",
+   "score": 80,
+   "lines": 74,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "marktext/marktext",
+   "stars": 64895,
+   "description": "\ud83d\udcddA simple and elegant markdown editor, available for Linux, macOS and Windows.",
+   "sha": null,
+   "branch": "develop",
+   "score": 80,
+   "lines": 301,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading",
+    "too long: 301 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "ultralytics/ultralytics",
+   "stars": 64200,
+   "description": "Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 \u2014 object detection, instance segmentation, semantic segmentation, image classification, pose esti",
+   "sha": null,
+   "branch": "main",
+   "score": 80,
+   "lines": 100,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "pathwaycom/pathway",
+   "stars": 61899,
+   "description": "Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG.",
+   "sha": null,
+   "branch": "main",
+   "score": 80,
+   "lines": 523,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading",
+    "too long: 523 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "rclone/rclone",
+   "stars": 61714,
+   "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azur",
+   "sha": null,
+   "branch": "master",
+   "score": 80,
+   "lines": 136,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "MemPalace/mempalace",
+   "stars": 60915,
+   "description": "The best-benchmarked open-source AI memory system. And it's free.",
+   "sha": null,
+   "branch": "develop",
+   "score": 80,
+   "lines": 136,
+   "symlink_to": "CLAUDE.md",
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "multica-ai/multica",
+   "stars": 60177,
+   "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+   "sha": null,
+   "branch": "main",
+   "score": 80,
+   "lines": 65,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed"
+   ]
+  },
+  {
+   "repo": "aaif-goose/goose",
+   "stars": 57555,
+   "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
+   "sha": null,
+   "branch": "main",
+   "score": 80,
+   "lines": 132,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "n8n-io/n8n",
+   "stars": 213886,
+   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integ",
+   "sha": null,
+   "branch": "master",
+   "score": 75,
+   "lines": 546,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading",
+    "too long: 546 lines (agents will skim or truncate it)",
+    "vague rule: \"best practices\" (line 237)"
+   ]
+  },
+  {
+   "repo": "avelino/awesome-go",
+   "stars": 199064,
+   "description": "A curated list of awesome Go frameworks, libraries and software",
+   "sha": null,
+   "branch": "main",
+   "score": 75,
+   "lines": 54,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "koala73/worldmonitor",
+   "stars": 93011,
+   "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, ",
+   "sha": null,
+   "branch": "main",
+   "score": 75,
+   "lines": 125,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "fewer than four commands listed",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "lobehub/lobehub",
+   "stars": 86608,
+   "description": "\ud83e\udd2f LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better e",
+   "sha": null,
+   "branch": "canary",
+   "score": 75,
+   "lines": 201,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no scope line or scope heading",
+    "long: 201 lines (over 180 misses the length points)"
+   ]
+  },
+  {
+   "repo": "mvanhorn/last30days-skill",
+   "stars": 83594,
+   "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ source",
+   "sha": null,
+   "branch": "main",
+   "score": 75,
+   "lines": 119,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "vague rule: \"best practices\" (line 10)"
+   ]
+  },
+  {
+   "repo": "grafana/grafana",
+   "stars": 78531,
+   "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Promet",
+   "sha": null,
+   "branch": "main",
+   "score": 75,
+   "lines": 190,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "long: 190 lines (over 180 misses the length points)"
+   ]
+  },
+  {
+   "repo": "coreyhaines31/marketingskills",
+   "stars": 65833,
+   "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+   "sha": null,
+   "branch": "main",
+   "score": 75,
+   "lines": 293,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading",
+    "too long: 293 lines (agents will skim or truncate it)",
+    "vague rule: \"best practices\" (line 147)"
+   ]
+  },
+  {
+   "repo": "tw93/Pake",
+   "stars": 64400,
+   "description": "Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.",
+   "sha": null,
+   "branch": "main",
+   "score": 75,
+   "lines": 141,
+   "symlink_to": null,
+   "missing": [
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "rustdesk/rustdesk",
+   "stars": 134712,
+   "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+   "sha": null,
+   "branch": "master",
+   "score": 70,
+   "lines": 248,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "too long: 248 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "paperclipai/paperclip",
+   "stars": 121182,
+   "description": "The open-source app everyone uses to manage agents at work",
+   "sha": null,
+   "branch": "master",
+   "score": 70,
+   "lines": 222,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "too long: 222 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "nexu-io/open-design",
+   "stars": 111979,
+   "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, present",
+   "sha": null,
+   "branch": "main",
+   "score": 70,
+   "lines": 504,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "too long: 504 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "zed-industries/zed",
+   "stars": 96643,
+   "description": "Code at the speed of thought \u2013 Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+   "sha": null,
+   "branch": "main",
+   "score": 70,
+   "lines": 186,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "long: 186 lines (over 180 misses the length points)",
+    "vague rule: \"be careful\" (line 7)"
+   ]
+  },
+  {
+   "repo": "nvm-sh/nvm",
+   "stars": 96318,
+   "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
+   "sha": null,
+   "branch": "master",
+   "score": 70,
+   "lines": 471,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading",
+    "too long: 471 lines (agents will skim or truncate it)",
+    "vague rule: \"best practices\" (line 382)",
+    "vague rule: \"be careful\" (line 422)"
+   ]
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "stars": 88016,
+   "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly",
+   "sha": null,
+   "branch": "main",
+   "score": 70,
+   "lines": 273,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "too long: 273 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "apache/superset",
+   "stars": 75889,
+   "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
+   "sha": null,
+   "branch": "master",
+   "score": 70,
+   "lines": 335,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading",
+    "too long: 335 lines (agents will skim or truncate it)",
+    "vague rule: \"best practices\" (line 42)",
+    "vague rule: \"best practices\" (line 255)"
+   ]
+  },
+  {
+   "repo": "thedaviddias/Front-End-Checklist",
+   "stars": 74984,
+   "description": "\ud83d\uddc2 The essential checklist for modern web development, for humans and AI agents",
+   "sha": null,
+   "branch": "main",
+   "score": 70,
+   "lines": 330,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading",
+    "too long: 330 lines (agents will skim or truncate it)",
+    "vague rule: \"best practices\" (line 141)",
+    "vague rule: \"best practices\" (line 203)"
+   ]
+  },
+  {
+   "repo": "affaan-m/ECC",
+   "stars": 321403,
+   "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Code",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 223,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "too long: 223 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "anomalyco/opencode",
+   "stars": 232533,
+   "description": "The open source coding agent.",
+   "sha": null,
+   "branch": "dev",
+   "score": 65,
+   "lines": 231,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no scope line or scope heading",
+    "too long: 231 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "f/prompts.chat",
+   "stars": 179864,
+   "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source \u2014 self-host for your organizat",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 268,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "too long: 268 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "garrytan/gstack",
+   "stars": 143647,
+   "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and ot",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 278,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no scope line or scope heading",
+    "too long: 278 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "kubernetes/kubernetes",
+   "stars": 128883,
+   "description": "Production-Grade Container Scheduling and Management",
+   "sha": null,
+   "branch": "master",
+   "score": 65,
+   "lines": 39,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "JuliusBrussee/caveman",
+   "stars": 126237,
+   "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original reco",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 141,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "browser-use/browser-use",
+   "stars": 123262,
+   "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 50,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "mrdoob/three.js",
+   "stars": 120918,
+   "description": "JavaScript 3D Library.",
+   "sha": null,
+   "branch": "dev",
+   "score": 65,
+   "lines": 43,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed"
+   ]
+  },
+  {
+   "repo": "supabase/supabase",
+   "stars": 115906,
+   "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+   "sha": null,
+   "branch": "master",
+   "score": 65,
+   "lines": 72,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "localsend/localsend",
+   "stars": 103389,
+   "description": "An open-source cross-platform alternative to AirDrop",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 144,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "microsoft/playwright",
+   "stars": 102345,
+   "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 195,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "long: 195 lines (over 180 misses the length points)"
+   ]
+  },
+  {
+   "repo": "mui/material-ui",
+   "stars": 99479,
+   "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
+   "sha": null,
+   "branch": "master",
+   "score": 65,
+   "lines": 268,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no scope line or scope heading",
+    "too long: 268 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "Stirling-Tools/Stirling-PDF",
+   "stars": 98657,
+   "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 563,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "too long: 563 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "Ebony-Vinyl/dsh-our-free-model",
+   "stars": 97304,
+   "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, ",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 76,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions"
+   ]
+  },
+  {
+   "repo": "cheaper-inference/OmniRoute",
+   "stars": 93579,
+   "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware ",
+   "sha": null,
+   "branch": "release/v3.8.56",
+   "score": 65,
+   "lines": 333,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "too long: 333 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "sveltejs/svelte",
+   "stars": 90220,
+   "description": "web development for the rest of us",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 53,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "storytold/photocraft",
+   "stars": 84181,
+   "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 99,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "ruvnet/ruflo",
+   "stars": 84130,
+   "description": "\ud83c\udf0a The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. ",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 707,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no scope line or scope heading",
+    "too long: 707 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "hugohe3/ppt-master",
+   "stars": 83987,
+   "description": "AI turns documents or topics into real, native PowerPoint decks\u2014with native shapes, transitions and animations, data-backed charts and table",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 89,
+   "symlink_to": null,
+   "missing": [
+    "no testing instructions",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "rohitg00/ai-engineering-from-scratch",
+   "stars": 83055,
+   "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 351,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no scope line or scope heading",
+    "too long: 351 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "caddyserver/caddy",
+   "stars": 80131,
+   "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
+   "sha": null,
+   "branch": "master",
+   "score": 65,
+   "lines": 241,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "too long: 241 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "elastic/elasticsearch",
+   "stars": 79489,
+   "description": "Free and Open Source, Distributed, RESTful Search Engine",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 201,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no scope line or scope heading",
+    "long: 201 lines (over 180 misses the length points)",
+    "vague rule: \"best practices\" (line 157)"
+   ]
+  },
+  {
+   "repo": "strapi/strapi",
+   "stars": 73616,
+   "description": "\ud83d\ude80 Strapi is the leading open-source headless CMS. It\u2019s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
+   "sha": null,
+   "branch": "develop",
+   "score": 65,
+   "lines": 271,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no scope line or scope heading",
+    "too long: 271 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "microsoft/AI-For-Beginners",
+   "stars": 71746,
+   "description": "12 Weeks, 24 Lessons, AI for All!",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 312,
+   "symlink_to": null,
+   "missing": [
+    "fewer than two explicit never/do-not rules",
+    "no scope line or scope heading",
+    "too long: 312 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "code-yeongyu/oh-my-openagent",
+   "stars": 71486,
+   "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
+   "sha": null,
+   "branch": "dev",
+   "score": 65,
+   "lines": 471,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "too long: 471 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "mem0ai/mem0",
+   "stars": 70372,
+   "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 175,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "Nutlope/hallmark",
+   "stars": 69549,
+   "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 56,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "fewer than two explicit never/do-not rules",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "prometheus/prometheus",
+   "stars": 68444,
+   "description": "The Prometheus monitoring system and time series database.",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 176,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "vague rule: \"best practices\" (line 128)"
+   ]
+  },
+  {
+   "repo": "warpdotdev/warp",
+   "stars": 66299,
+   "description": "Warp is an agentic development environment, born out of the terminal.",
+   "sha": null,
+   "branch": "master",
+   "score": 65,
+   "lines": 252,
+   "symlink_to": null,
+   "missing": [
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "too long: 252 lines (agents will skim or truncate it)",
+    "vague rule: \"best practices\" (line 226)"
+   ]
+  },
+  {
+   "repo": "traefik/traefik",
+   "stars": 66021,
+   "description": "The Cloud Native Application Proxy",
+   "sha": null,
+   "branch": "master",
+   "score": 65,
+   "lines": 148,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "twentyhq/twenty",
+   "stars": 62162,
+   "description": "The open alternative to Salesforce, designed for AI.",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 62,
+   "symlink_to": "CLAUDE.md",
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "Niko1221/Strata",
+   "stars": 60773,
+   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 104,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "router-for-me/CLIProxyAPI",
+   "stars": 60502,
+   "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 64,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "K-Dense-AI/scientific-agent-skills",
+   "stars": 60290,
+   "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use val",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 380,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "too long: 380 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "ultralytics/yolov5",
+   "stars": 58381,
+   "description": "Ultralytics YOLOv5 in PyTorch for object detection, instance segmentation, classification, training, and export.",
+   "sha": null,
+   "branch": "master",
+   "score": 65,
+   "lines": 56,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "remix-run/react-router",
+   "stars": 56664,
+   "description": "Declarative routing for React",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 167,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "vercel-labs/agent-browser",
+   "stars": 56131,
+   "description": "Browser automation CLI for AI agents",
+   "sha": null,
+   "branch": "main",
+   "score": 65,
+   "lines": 170,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "openclaw/openclaw",
+   "stars": 396027,
+   "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
+   "sha": null,
+   "branch": "main",
+   "score": 60,
+   "lines": 130,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "obra/superpowers",
+   "stars": 336486,
+   "description": "An agentic skills framework & software development methodology that works.",
+   "sha": null,
+   "branch": "main",
+   "score": 60,
+   "lines": 122,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "TheAlgorithms/Python",
+   "stars": 226765,
+   "description": "All Algorithms implemented in Python",
+   "sha": null,
+   "branch": "master",
+   "score": 60,
+   "lines": 62,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "ohmyzsh/ohmyzsh",
+   "stars": 191172,
+   "description": "\ud83d\ude43 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git,",
+   "sha": null,
+   "branch": "master",
+   "score": 60,
+   "lines": 34,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "Significant-Gravitas/AutoGPT",
+   "stars": 188463,
+   "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own inf",
+   "sha": null,
+   "branch": "master",
+   "score": 60,
+   "lines": 150,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "langflow-ai/langflow",
+   "stars": 157250,
+   "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+   "sha": null,
+   "branch": "main",
+   "score": 60,
+   "lines": 259,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "too long: 259 lines (agents will skim or truncate it)",
+    "vague rule: \"best practices\" (line 209)"
+   ]
+  },
+  {
+   "repo": "yangshun/tech-interview-handbook",
+   "stars": 143932,
+   "description": "Curated coding interview preparation materials for busy software engineers",
+   "sha": null,
+   "branch": "main",
+   "score": 60,
+   "lines": 76,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "react/react-native",
+   "stars": 127098,
+   "description": "A framework for building native applications using React",
+   "sha": null,
+   "branch": "main",
+   "score": 60,
+   "lines": 97,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "addyosmani/agent-skills",
+   "stars": 124237,
+   "description": "Production-grade engineering skills for AI coding agents.",
+   "sha": null,
+   "branch": "main",
+   "score": 60,
+   "lines": 93,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "vllm-project/vllm",
+   "stars": 98692,
+   "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+   "sha": null,
+   "branch": "main",
+   "score": 60,
+   "lines": 67,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "microsoft/Web-Dev-For-Beginners",
+   "stars": 97309,
+   "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
+   "sha": null,
+   "branch": "main",
+   "score": 60,
+   "lines": 33,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "OpenHands/OpenHands",
+   "stars": 95381,
+   "description": "\ud83d\ude4c OpenHands: AI-Driven Development",
+   "sha": null,
+   "branch": "main",
+   "score": 60,
+   "lines": 136,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "home-assistant/core",
+   "stars": 92815,
+   "description": ":house_with_garden: Open source home automation that puts local control and privacy first.",
+   "sha": null,
+   "branch": "dev",
+   "score": 60,
+   "lines": 81,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "modelcontextprotocol/servers",
+   "stars": 92774,
+   "description": "Model Context Protocol Reference Servers",
+   "sha": null,
+   "branch": "main",
+   "score": 60,
+   "lines": 849,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "too long: 849 lines (agents will skim or truncate it)",
+    "vague rule: \"best practices\" (line 454)"
+   ]
+  },
+  {
+   "repo": "protocolbuffers/protobuf",
+   "stars": 72222,
+   "description": "Protocol Buffers - Google's data interchange format",
+   "sha": null,
+   "branch": "main",
+   "score": 60,
+   "lines": 160,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "apache/echarts",
+   "stars": 67929,
+   "description": "Apache ECharts is a powerful, interactive charting and data visualization library for browser",
+   "sha": null,
+   "branch": "master",
+   "score": 60,
+   "lines": 82,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "fewer than two explicit never/do-not rules",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "ChromeDevTools/chrome-devtools-mcp",
+   "stars": 63427,
+   "description": "Chrome DevTools for coding agents",
+   "sha": null,
+   "branch": "main",
+   "score": 60,
+   "lines": 152,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "penpot/penpot",
+   "stars": 63409,
+   "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
+   "sha": null,
+   "branch": "develop",
+   "score": 60,
+   "lines": 103,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "pi-hole/pi-hole",
+   "stars": 62684,
+   "description": "A black hole for Internet advertisements",
+   "sha": null,
+   "branch": "master",
+   "score": 60,
+   "lines": 55,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "alibaba/open-code-review",
+   "stars": 59262,
+   "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precis",
+   "sha": null,
+   "branch": "main",
+   "score": 60,
+   "lines": 72,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "rails/rails",
+   "stars": 59066,
+   "description": "Ruby on Rails",
+   "sha": null,
+   "branch": "main",
+   "score": 60,
+   "lines": 200,
+   "symlink_to": null,
+   "missing": [
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "long: 200 lines (over 180 misses the length points)"
+   ]
+  },
+  {
+   "repo": "FuelLabs/fuel-core",
+   "stars": 56713,
+   "description": "Rust full node implementation of the Fuel v2 protocol.",
+   "sha": null,
+   "branch": "master",
+   "score": 60,
+   "lines": 42,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "bmad-code-org/BMAD-METHOD",
+   "stars": 56555,
+   "description": "Breakthrough Method for Agile Ai Driven Development",
+   "sha": null,
+   "branch": "main",
+   "score": 60,
+   "lines": 42,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "CherryHQ/cherry-studio",
+   "stars": 54345,
+   "description": "Your AI workspace for models, agents, and productivity.",
+   "sha": null,
+   "branch": "main",
+   "score": 60,
+   "lines": 71,
+   "symlink_to": "CLAUDE.md",
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "fewer than two explicit never/do-not rules",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "mozilla/pdf.js",
+   "stars": 54278,
+   "description": "PDF Reader in JavaScript",
+   "sha": null,
+   "branch": "master",
+   "score": 60,
+   "lines": 204,
+   "symlink_to": null,
+   "missing": [
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "long: 204 lines (over 180 misses the length points)"
+   ]
+  },
+  {
+   "repo": "huggingface/transformers",
+   "stars": 169732,
+   "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, f",
+   "sha": null,
+   "branch": "main",
+   "score": 55,
+   "lines": 48,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "vague rule: \"be careful\" (line 20)"
+   ]
+  },
+  {
+   "repo": "pingdotgg/t3code",
+   "stars": 97194,
+   "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "sha": null,
+   "branch": "main",
+   "score": 55,
+   "lines": 157,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no scope line or scope heading",
+    "vague rule: \"be careful\" (line 41)"
+   ]
+  },
+  {
+   "repo": "jesseduffield/lazygit",
+   "stars": 84467,
+   "description": "simple terminal UI for git commands",
+   "sha": null,
+   "branch": "master",
+   "score": 55,
+   "lines": 274,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "too long: 274 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "usestrix/strix",
+   "stars": 80074,
+   "description": "Open-source AI penetration testing tool to find and fix your app\u2019s vulnerabilities.",
+   "sha": null,
+   "branch": "main",
+   "score": 55,
+   "lines": 69,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "crewAIInc/crewAI",
+   "stars": 61763,
+   "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work toge",
+   "sha": null,
+   "branch": "main",
+   "score": 55,
+   "lines": 45,
+   "symlink_to": null,
+   "missing": [
+    "fewer than four commands listed",
+    "no testing instructions",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "vague rule: \"best practices\" (line 8)"
+   ]
+  },
+  {
+   "repo": "stablyai/orca",
+   "stars": 176011,
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote r",
+   "sha": null,
+   "branch": "main",
+   "score": 50,
+   "lines": 52,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "github/spec-kit",
+   "stars": 155202,
+   "description": "\ud83d\udcab Toolkit to help you get started with SDD or any other process!",
+   "sha": null,
+   "branch": "main",
+   "score": 50,
+   "lines": 82,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section"
+   ]
+  },
+  {
+   "repo": "pytorch/pytorch",
+   "stars": 105932,
+   "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+   "sha": null,
+   "branch": "main",
+   "score": 50,
+   "lines": 381,
+   "symlink_to": "CLAUDE.md",
+   "missing": [
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "too long: 381 lines (agents will skim or truncate it)",
+    "vague rule: \"best practices\" (line 346)"
+   ]
+  },
+  {
+   "repo": "oven-sh/bun",
+   "stars": 97367,
+   "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager \u2013 all in one",
+   "sha": null,
+   "branch": "main",
+   "score": 50,
+   "lines": 248,
+   "symlink_to": "CLAUDE.md",
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "too long: 248 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "bytedance/deer-flow",
+   "stars": 86377,
+   "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, suba",
+   "sha": null,
+   "branch": "main",
+   "score": 50,
+   "lines": 126,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "remotion-dev/remotion",
+   "stars": 79015,
+   "description": "\ud83c\udfa5      Make videos programmatically with React",
+   "sha": null,
+   "branch": "main",
+   "score": 50,
+   "lines": 49,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "ZhuLinsen/daily_stock_analysis",
+   "stars": 77175,
+   "description": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002  LLM-powered multi-market stock analysis system with multi-source market data, real-time n",
+   "sha": null,
+   "branch": "main",
+   "score": 50,
+   "lines": 124,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "cline/cline",
+   "stars": 72192,
+   "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+   "sha": null,
+   "branch": "main",
+   "score": 50,
+   "lines": 34,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "withastro/astro",
+   "stars": 64633,
+   "description": "The web framework for content-driven websites.",
+   "sha": null,
+   "branch": "main",
+   "score": 50,
+   "lines": 173,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "appwrite/appwrite",
+   "stars": 58860,
+   "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+   "sha": null,
+   "branch": "main",
+   "score": 50,
+   "lines": 335,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "too long: 335 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "morluto/rea",
+   "stars": 496758,
+   "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://",
+   "sha": null,
+   "branch": "main",
+   "score": 45,
+   "lines": 99,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "twbs/bootstrap",
+   "stars": 175188,
+   "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+   "sha": null,
+   "branch": "main",
+   "score": 45,
+   "lines": 112,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "clash-verge-rev/clash-verge-rev",
+   "stars": 163822,
+   "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+   "sha": null,
+   "branch": "dev",
+   "score": 45,
+   "lines": 81,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "stars": 162658,
+   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "sha": null,
+   "branch": "main",
+   "score": 45,
+   "lines": 86,
+   "symlink_to": null,
+   "missing": [
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "harry0703/MoneyPrinterTurbo",
+   "stars": 148840,
+   "description": "\u5229\u7528 AI \u5927\u6a21\u578b\u548c\u81ea\u52a8\u5316\u5de5\u4f5c\u6d41\uff0c\u6839\u636e\u4e3b\u9898\u6216\u5173\u952e\u8bcd\u4e00\u952e\u751f\u6210\u9ad8\u6e05\u77ed\u89c6\u9891\u3002Generate HD short videos from a topic or keyword with an automated AI workflow.",
+   "sha": null,
+   "branch": "main",
+   "score": 45,
+   "lines": 27,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "earendil-works/pi",
+   "stars": 126814,
+   "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+   "sha": null,
+   "branch": "main",
+   "score": 45,
+   "lines": 162,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "debpalash/VoiceStudio",
+   "stars": 126115,
+   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & ",
+   "sha": null,
+   "branch": "main",
+   "score": 45,
+   "lines": 111,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "nodejs/node",
+   "stars": 123654,
+   "description": "Node.js JavaScript runtime \u2728\ud83d\udc22\ud83d\ude80\u2728",
+   "sha": null,
+   "branch": "main",
+   "score": 45,
+   "lines": 60,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "papers-we-love/papers-we-love",
+   "stars": 112309,
+   "description": "Papers from the computer science community to read and discuss.",
+   "sha": null,
+   "branch": "main",
+   "score": 45,
+   "lines": 58,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "axios/axios",
+   "stars": 109390,
+   "description": "Promise based HTTP client for the browser and node.js",
+   "sha": null,
+   "branch": "v1.x",
+   "score": 45,
+   "lines": 129,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "tt-a1i/archify",
+   "stars": 107999,
+   "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and P",
+   "sha": null,
+   "branch": "main",
+   "score": 45,
+   "lines": 23,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "iluwatar/java-design-patterns",
+   "stars": 94915,
+   "description": "Design patterns implemented in Java",
+   "sha": null,
+   "branch": "master",
+   "score": 45,
+   "lines": 51,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "storybookjs/storybook",
+   "stars": 91960,
+   "description": "Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation",
+   "sha": null,
+   "branch": "next",
+   "score": 45,
+   "lines": 51,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "abi/screenshot-to-code",
+   "stars": 81754,
+   "description": "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)",
+   "sha": null,
+   "branch": "main",
+   "score": 45,
+   "lines": 47,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "openai/openai-cookbook",
+   "stars": 77795,
+   "description": "Examples and guides for using the OpenAI API",
+   "sha": null,
+   "branch": "main",
+   "score": 45,
+   "lines": 50,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "nektos/act",
+   "stars": 72918,
+   "description": "Run your GitHub Actions locally \ud83d\ude80",
+   "sha": null,
+   "branch": "main",
+   "score": 45,
+   "lines": 82,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "concord-net/FlClash",
+   "stars": 68834,
+   "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
+   "sha": null,
+   "branch": "main",
+   "score": 45,
+   "lines": 65,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "HKUDS/DeepTutor",
+   "stars": 66962,
+   "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
+   "sha": null,
+   "branch": "main",
+   "score": 45,
+   "lines": 186,
+   "symlink_to": null,
+   "missing": [
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "long: 186 lines (over 180 misses the length points)"
+   ]
+  },
+  {
+   "repo": "webpack/webpack",
+   "stars": 66042,
+   "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the applicati",
+   "sha": null,
+   "branch": "main",
+   "score": 45,
+   "lines": 343,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no scope line or scope heading",
+    "too long: 343 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "scrapy/scrapy",
+   "stars": 65868,
+   "description": "Scrapy, a fast high-level web crawling & scraping framework for Python.",
+   "sha": null,
+   "branch": "master",
+   "score": 45,
+   "lines": 99,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "ghostty-org/ghostty",
+   "stars": 65160,
+   "description": "\ud83d\udc7b Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
+   "sha": null,
+   "branch": "main",
+   "score": 45,
+   "lines": 40,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "makeplane/plane",
+   "stars": 64138,
+   "description": "\ud83d\udd25\ud83d\udd25\ud83d\udd25 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs,",
+   "sha": null,
+   "branch": "preview",
+   "score": 45,
+   "lines": 67,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "spring-projects/spring-framework",
+   "stars": 60349,
+   "description": "Spring Framework",
+   "sha": null,
+   "branch": "main",
+   "score": 45,
+   "lines": 72,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "stars": 56020,
+   "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
+   "sha": null,
+   "branch": "main",
+   "score": 45,
+   "lines": 118,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "angular/angular",
+   "stars": 101597,
+   "description": "Deliver web apps with confidence \ud83d\ude80",
+   "sha": null,
+   "branch": "main",
+   "score": 40,
+   "lines": 41,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "vague rule: \"best practices\" (line 21)"
+   ]
+  },
+  {
+   "repo": "headroomlabs-ai/headroom",
+   "stars": 81931,
+   "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JS",
+   "sha": null,
+   "branch": "main",
+   "score": 40,
+   "lines": 41,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no testing instructions",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "meta/docusaurus",
+   "stars": 66898,
+   "description": "Easy to maintain open source documentation websites.",
+   "sha": null,
+   "branch": "main",
+   "score": 40,
+   "lines": 197,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "long: 197 lines (over 180 misses the length points)"
+   ]
+  },
+  {
+   "repo": "Gathin23/cleanyourtv",
+   "stars": 64351,
+   "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+   "sha": null,
+   "branch": "main",
+   "score": 40,
+   "lines": 186,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "long: 186 lines (over 180 misses the length points)"
+   ]
+  },
+  {
+   "repo": "DietrichGebert/ponytail",
+   "stars": 209522,
+   "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "sha": null,
+   "branch": "main",
+   "score": 35,
+   "lines": 32,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "stars": 122613,
+   "description": "Persistent Context Across Sessions for Every Agent \u2013  Captures everything your agent does during sessions, compresses it with AI, and inject",
+   "sha": null,
+   "branch": "main",
+   "score": 35,
+   "lines": 39,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "rust-lang/rust",
+   "stars": 122537,
+   "description": "Empowering everyone to build reliable and efficient software.",
+   "sha": null,
+   "branch": "main",
+   "score": 35,
+   "lines": 278,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "too long: 278 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "immich-app/immich",
+   "stars": 121230,
+   "description": "High performance self-hosted photo and video management solution.",
+   "sha": null,
+   "branch": "main",
+   "score": 35,
+   "lines": 21,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "ant-design/ant-design",
+   "stars": 100548,
+   "description": "An enterprise-class UI design language and React UI library",
+   "sha": null,
+   "branch": "master",
+   "score": 35,
+   "lines": 298,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "too long: 298 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "astral-sh/uv",
+   "stars": 93210,
+   "description": "An extremely fast Python package and project manager, written in Rust.",
+   "sha": null,
+   "branch": "main",
+   "score": 35,
+   "lines": 55,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "gohugoio/hugo",
+   "stars": 90692,
+   "description": "The world\u2019s fastest framework for building websites.",
+   "sha": null,
+   "branch": "master",
+   "score": 35,
+   "lines": 25,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "python/cpython",
+   "stars": 77946,
+   "description": "The Python programming language",
+   "sha": null,
+   "branch": "main",
+   "score": 35,
+   "lines": 29,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "go-gitea/gitea",
+   "stars": 59593,
+   "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration,",
+   "sha": null,
+   "branch": "main",
+   "score": 35,
+   "lines": 27,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "Comfy-Org/ComfyUI",
+   "stars": 150939,
+   "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the w",
+   "sha": null,
+   "branch": "master",
+   "score": 30,
+   "lines": 404,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "too long: 404 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "fatedier/frp",
+   "stars": 111172,
+   "description": "A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.",
+   "sha": null,
+   "branch": "dev",
+   "score": 30,
+   "lines": 39,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "microsoft/terminal",
+   "stars": 105640,
+   "description": "The new Windows Terminal and the original Windows console host, all in the same place!",
+   "sha": null,
+   "branch": "main",
+   "score": 30,
+   "lines": 39,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "louislam/uptime-kuma",
+   "stars": 95438,
+   "description": "A fancy self-hosted monitoring tool",
+   "sha": null,
+   "branch": "master",
+   "score": 30,
+   "lines": 70,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "spring-projects/spring-boot",
+   "stars": 81927,
+   "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
+   "sha": null,
+   "branch": "main",
+   "score": 30,
+   "lines": 53,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "blader/humanizer",
+   "stars": 79622,
+   "description": "Agent skill that removes signs of AI-generated writing from text",
+   "sha": null,
+   "branch": "main",
+   "score": 30,
+   "lines": 55,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "ggml-org/whisper.cpp",
+   "stars": 56118,
+   "description": "Port of OpenAI's Whisper model in C/C++",
+   "sha": null,
+   "branch": "master",
+   "score": 30,
+   "lines": 102,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "ollama/ollama",
+   "stars": 189916,
+   "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+   "sha": null,
+   "branch": "main",
+   "score": 25,
+   "lines": 21,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "laravel/laravel",
+   "stars": 85426,
+   "description": "Laravel is a web application framework with expressive, elegant syntax. We\u2019ve already laid the foundation for your next big idea \u2014 freeing y",
+   "sha": null,
+   "branch": "13.x",
+   "score": 25,
+   "lines": 47,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "BerriAI/litellm",
+   "stars": 64994,
+   "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, l",
+   "sha": null,
+   "branch": "main",
+   "score": 25,
+   "lines": 154,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "vague rule: \"high quality\" (line 10)",
+    "vague rule: \"best practices\" (line 82)"
+   ]
+  },
+  {
+   "repo": "mattpocock/skills",
+   "stars": 345106,
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "sha": null,
+   "branch": "main",
+   "score": 20,
+   "lines": 33,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "vinta/awesome-python",
+   "stars": 339504,
+   "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+   "sha": null,
+   "branch": "master",
+   "score": 20,
+   "lines": 20,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "firecrawl/firecrawl",
+   "stars": 219512,
+   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of",
+   "sha": null,
+   "branch": "main",
+   "score": 20,
+   "lines": 19,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "very thin: 19 lines, too little for an agent to act on"
+   ]
+  },
+  {
+   "repo": "opencv/opencv",
+   "stars": 91993,
+   "description": "Open Source Computer Vision Library",
+   "sha": null,
+   "branch": "5.x",
+   "score": 20,
+   "lines": 35,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "opendatalab/MinerU",
+   "stars": 85089,
+   "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "sha": null,
+   "branch": "master",
+   "score": 20,
+   "lines": 239,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "too long: 239 lines (agents will skim or truncate it)"
+   ]
+  },
+  {
+   "repo": "boykopovar/AnyPS5",
+   "stars": 63899,
+   "description": "Tool for automatic PS5 executables porting to Linux and Windows",
+   "sha": null,
+   "branch": "main",
+   "score": 20,
+   "lines": 16,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "very thin: 16 lines, too little for an agent to act on"
+   ]
+  },
+  {
+   "repo": "meilisearch/meilisearch",
+   "stars": 60194,
+   "description": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
+   "sha": null,
+   "branch": "main",
+   "score": 20,
+   "lines": 29,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "scikit-learn/scikit-learn",
+   "stars": 68488,
+   "description": "scikit-learn: machine learning in Python",
+   "sha": null,
+   "branch": "main",
+   "score": 15,
+   "lines": 28,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "topjohnwu/Magisk",
+   "stars": 64722,
+   "description": "The Magic Mask for Android",
+   "sha": null,
+   "branch": "master",
+   "score": 15,
+   "lines": 25,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "torvalds/linux",
+   "stars": 257724,
+   "description": "Linux kernel source tree",
+   "sha": null,
+   "branch": "master",
+   "score": 5,
+   "lines": 168,
+   "symlink_to": "README",
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "microsoft/vscode",
+   "stars": 195542,
+   "description": "Visual Studio Code",
+   "sha": null,
+   "branch": "main",
+   "score": 5,
+   "lines": 7,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "very thin: 7 lines, too little for an agent to act on"
+   ]
+  },
+  {
+   "repo": "excalidraw/excalidraw",
+   "stars": 137278,
+   "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
+   "sha": null,
+   "branch": "master",
+   "score": 5,
+   "lines": 20,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "neovim/neovim",
+   "stars": 104314,
+   "description": "Vim-fork focused on extensibility and usability",
+   "sha": null,
+   "branch": "master",
+   "score": 5,
+   "lines": 7,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "very thin: 7 lines, too little for an agent to act on"
+   ]
+  },
+  {
+   "repo": "cathrynlavery/diagram-design",
+   "stars": 81565,
+   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML",
+   "sha": null,
+   "branch": "main",
+   "score": 5,
+   "lines": 24,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ]
+  },
+  {
+   "repo": "langgenius/dify",
+   "stars": 162873,
+   "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-ho",
+   "sha": null,
+   "branch": "main",
+   "score": 0,
+   "lines": 18,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "very thin: 18 lines, too little for an agent to act on"
+   ]
+  },
+  {
+   "repo": "Graphify-Labs/graphify",
+   "stars": 159951,
+   "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Curso",
+   "sha": null,
+   "branch": "v8",
+   "score": 0,
+   "lines": 8,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "very thin: 8 lines, too little for an agent to act on"
+   ]
+  },
+  {
+   "repo": "ripienaar/free-for-dev",
+   "stars": 145340,
+   "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
+   "sha": null,
+   "branch": "master",
+   "score": 0,
+   "lines": 9,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "very thin: 9 lines, too little for an agent to act on"
+   ]
+  },
+  {
+   "repo": "heygen-com/hyperframes",
+   "stars": 98783,
+   "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTM",
+   "sha": null,
+   "branch": "main",
+   "score": 0,
+   "lines": 7,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "very thin: 7 lines, too little for an agent to act on"
+   ]
+  },
+  {
+   "repo": "OpenMontageInc/OpenMontage",
+   "stars": 87072,
+   "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge f",
+   "sha": null,
+   "branch": "main",
+   "score": 0,
+   "lines": 9,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "very thin: 9 lines, too little for an agent to act on"
+   ]
+  },
+  {
+   "repo": "eternity4719/HowToLiveBetter",
+   "stars": 79049,
+   "description": "\u9ad8\u6027\u4ef7\u6bd4\u4eba\u751f\u6307\u5357: \u957f\u5bff\u9632\u75c5\u3001\u6025\u6551\u3001\u7701\u94b1\u7406\u8d22\u3001\u6cd5\u5f8b\u7ea2\u7ebf\u3001\u5931\u4e1a\u4e0e\u5de5\u4f24\u3001\u533b\u4fdd\u793e\u4fdd\u3001\u604b\u7231\u5a5a\u80b2\u3001\u6000\u5b55\u80b2\u513f\u3001\u521b\u4e1a\u4e0e\u505a\u5e73\u53f0\u5408\u89c4\u3001\u51fa\u56fd\u4e0e\u6280\u80fd\u3002\u6bcf\u6761\u5199\u660e\u6210\u672c\u3001\u6536\u76ca\u3001\u8bc1\u636e\u7b49\u7ea7\u548c\u539f\u59cb\u51fa\u5904\uff0c\u53ea\u5f15\u671f\u520a\u8bba\u6587\u4e0e\u5b98\u65b9\u6587\u4ef6\u3002",
+   "sha": null,
+   "branch": "main",
+   "score": 0,
+   "lines": 6,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "very thin: 6 lines, too little for an agent to act on"
+   ]
+  },
+  {
+   "repo": "Fission-AI/OpenSpec",
+   "stars": 76939,
+   "description": "Spec-driven development (SDD) for AI coding assistants.",
+   "sha": null,
+   "branch": "main",
+   "score": 0,
+   "lines": 0,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "very thin: 0 lines, too little for an agent to act on"
+   ]
+  },
+  {
+   "repo": "ai-job-search-dev/ai-job-search",
+   "stars": 75638,
+   "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover lett",
+   "sha": null,
+   "branch": "master",
+   "score": 0,
+   "lines": 19,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "very thin: 19 lines, too little for an agent to act on"
+   ]
+  },
+  {
+   "repo": "moby/moby",
+   "stars": 72384,
+   "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+   "sha": null,
+   "branch": "master",
+   "score": 0,
+   "lines": 12,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "very thin: 12 lines, too little for an agent to act on"
+   ]
+  },
+  {
+   "repo": "hindsightai/hindsight",
+   "stars": 70892,
+   "description": "Hindsight: Agent Memory That Learns",
+   "sha": null,
+   "branch": "main",
+   "score": 0,
+   "lines": 3,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "very thin: 3 lines, too little for an agent to act on"
+   ]
+  },
+  {
+   "repo": "nuxt/nuxt",
+   "stars": 61133,
+   "description": "The full-stack Vue framework.",
+   "sha": null,
+   "branch": "main",
+   "score": 0,
+   "lines": 11,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "very thin: 11 lines, too little for an agent to act on"
+   ]
+  },
+  {
+   "repo": "agalwood/Motrix",
+   "stars": 59481,
+   "description": "A full-featured download manager.",
+   "sha": null,
+   "branch": "main",
+   "score": 0,
+   "lines": 18,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "very thin: 18 lines, too little for an agent to act on"
+   ]
+  },
+  {
+   "repo": "WerWolv/ImHex",
+   "stars": 56280,
+   "description": "\ud83d\udd0d A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.",
+   "sha": null,
+   "branch": "master",
+   "score": 0,
+   "lines": 7,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "very thin: 7 lines, too little for an agent to act on"
+   ]
+  }
+ ]
+}

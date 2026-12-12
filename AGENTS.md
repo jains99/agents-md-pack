@@ -13,6 +13,7 @@ python3 scripts/check_agents.py AGENTS.md                 # score this file
 python3 scripts/check_agents.py --all --min 80             # score every example, as CI does
 python3 scripts/check_agents.py AGENTS.md --all --min 80   # both at once
 python3 -m py_compile scripts/check_agents.py              # syntax check
+python3 scripts/build_leaderboard.py --scan 100 --out /tmp/lb   # small leaderboard run, outside docs/
 ```
 
 Preview the browser scorer locally:
@@ -30,6 +31,8 @@ The page loads `scripts/check_agents.py` from the default branch on raw.githubus
 - `rules/*.md` paste-in snippets, under 25 lines each.
 - `action.yml` composite GitHub Action that runs the linter on a consumer repository.
 - `docs/index.html` the browser scorer, served by GitHub Pages from `docs/` on `main`.
+- `scripts/build_leaderboard.py` scores the root AGENTS.md of the most-starred repos. A weekly workflow runs it.
+- `docs/leaderboard.html` renders `docs/leaderboard.json`. `docs/badge/<owner>/<repo>.json` are shields.io endpoint badges.
 - `SCORECARD.md` scores of third-party files at pinned commits.
 
 ## Testing
@@ -47,6 +50,8 @@ There is no unit test suite. The examples are the test fixtures: every one must 
 - Do not change rubric weights without updating the rubric list in `SCORECARD.md` and the README in the same commit.
 - Do not edit the numbers in `SCORECARD.md` by hand. Rerun the reproduce loop at the bottom of that file and update the pinned commits with them.
 - Do not add analytics, tracking scripts or external fonts to `docs/`.
+- Never hand-edit `docs/leaderboard.json` or `docs/badge/`. They are generated; change the builder and rerun it.
+- Every failed check in `scripts/check_agents.py` must carry a fix hint from `FIX`, because the CLI, the page and the leaderboard all show it.
 
 ## Done means
 

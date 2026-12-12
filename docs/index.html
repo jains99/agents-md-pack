@@ -50,10 +50,18 @@
   pre { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 12px; overflow-x: auto; margin: 8px 0; }
   .next { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); }
   footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+  nav { font-size: 14px; margin-bottom: 20px; }
+  nav a { margin-right: 16px; }
+  .fix { display: block; color: var(--muted); font-size: 14px; margin-top: 2px; }
+  #badge { display: none; margin-top: 16px; }
+  #badge img { vertical-align: middle; }
+  #badge pre { white-space: pre-wrap; word-break: break-all; font-size: 12px; }
+  .copy { font-size: 13px; padding: 4px 10px; }
 </style>
 </head>
 <body>
 <main>
+  <nav><a href="./"><b>Score a file</b></a><a href="leaderboard.html">Leaderboard</a><a href="https://github.com/jains99/agents-md-pack">GitHub</a></nav>
   <h1>Score your AGENTS.md</h1>
   <p class="lede">A score out of 100 on what a coding agent can act on: real commands, tests, boundaries and a definition of done. It runs the same Python linter as the <a href="https://github.com/jains99/agents-md-pack">agents-md-pack</a> CLI, inside your browser. Nothing you paste is uploaded.</p>
 
@@ -73,6 +81,11 @@
     <div class="score"><span id="num">0</span><small>/100</small></div>
     <div class="verdict" id="verdict"></div>
     <ul class="notes" id="notes"></ul>
+    <div id="badge">
+      <div class="row"><b>Add your badge</b> <img id="badge-img" alt="AGENTS.md score badge" height="20"> <button class="copy" id="copy">Copy Markdown</button></div>
+      <pre id="badge-md"></pre>
+      <div class="fix" id="badge-note"></div>
+    </div>
     <div class="next" id="next"></div>
   </section>
 
@@ -96,6 +109,24 @@
   const REPO = "jains99/agents-md-pack";
   const EXAMPLES = ["nextjs-app", "fastapi-service", "go-service", "monorepo", "flutter-app"];
   let py = null;
+  let lastScore = null;
+  const SITE = "https://jains99.github.io/agents-md-pack";
+  const color = (s) => s >= 90 ? "brightgreen" : s >= 80 ? "green" : s >= 70 ? "yellow" : s >= 50 ? "orange" : "red";
+
+  async function showBadge(repo, score) {
+    let listed = false;
+    try { listed = (await (await fetch("leaderboard.json", { cache: "no-cache" })).json()).repos.some((r) => r.repo === repo); } catch (e) {}
+    const link = `${SITE}/?repo=${repo}`;
+    const img = listed
+      ? `https://img.shields.io/endpoint?url=${SITE}/badge/${repo}.json`
+      : `https://img.shields.io/badge/AGENTS.md-${score}%2F100-${color(score)}`;
+    $("badge-img").src = img;
+    $("badge-md").textContent = `[![AGENTS.md score](${img})](${link})`;
+    $("badge-note").textContent = listed
+      ? "This repo is on the leaderboard, so the badge updates every week."
+      : "This badge shows today's score. Rescore here and update it after you change the file.";
+    $("badge").style.display = "block";
+  }
 
   async function boot() {
     try {
@@ -132,15 +163,18 @@ def _score(text):
        : score >= 70 ? "passes the default CI threshold, with gaps."
        : "below the default threshold of 70. An agent will be guessing.");
     const ul = $("notes"); ul.replaceChildren();
-    for (const [kind, msg] of notes) {
+    for (const [kind, msg, fix] of notes) {
       const li = document.createElement("li");
       const tag = document.createElement("span");
       tag.className = "tag " + kind; tag.textContent = kind;
       const m = document.createElement("span"); m.textContent = msg;
+      if (fix) { const f = document.createElement("span"); f.className = "fix"; f.textContent = "How to fix: " + fix; m.append(f); }
       li.append(tag, m); ul.append(li);
     }
+    $("badge").style.display = "none";
     const next = $("next"); next.replaceChildren();
     const fails = notes.filter(([k]) => k !== "ok").length;
+    lastScore = score;
     const p = document.createElement("p");
     p.textContent = fails
       ? `Fix the ${fails} item${fails > 1 ? "s" : ""} above, or start from a template that scores 100. `
@@ -170,6 +204,7 @@ def _score(text):
       render(text, raw);
       status(`Scored ${raw}/AGENTS.md at the default branch.`);
       history.replaceState(null, "", "?repo=" + encodeURIComponent(raw));
+      showBadge(raw, lastScore);
     } catch (e) { status("Could not fetch from GitHub: " + e.message, true); }
   }
 
@@ -182,6 +217,7 @@ def _score(text):
     } catch (e) { status("Could not load the example: " + e.message, true); }
   }
 
+  $("copy").onclick = () => navigator.clipboard.writeText($("badge-md").textContent).then(() => ($("copy").textContent = "Copied"));
   $("score").onclick = scoreText;
   $("fetch").onclick = scoreRepo;
   $("example").onclick = loadExample;

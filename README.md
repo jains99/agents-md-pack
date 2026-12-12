@@ -1,10 +1,13 @@
 # agents-md-pack
 
 [![ci](https://github.com/jains99/agents-md-pack/actions/workflows/ci.yml/badge.svg)](https://github.com/jains99/agents-md-pack/actions/workflows/ci.yml)
+[![AGENTS.md score](https://img.shields.io/endpoint?url=https://jains99.github.io/agents-md-pack/badge/jains99/agents-md-pack.json)](https://jains99.github.io/agents-md-pack/?repo=jains99/agents-md-pack)
 
 Battle-tested `AGENTS.md` files for real stacks, plus a linter that scores your own.
 
-**[Score your AGENTS.md in the browser →](https://jains99.github.io/agents-md-pack/)** Paste a file or type `owner/repo`. Nothing is uploaded.
+**[Score your AGENTS.md in the browser →](https://jains99.github.io/agents-md-pack/)** Paste a file or type `owner/repo`. Every failed check comes with how to fix it, and you get a badge for your README. Nothing is uploaded.
+
+**[AGENTS.md leaderboard →](https://jains99.github.io/agents-md-pack/leaderboard.html)** The root AGENTS.md of the most-starred repos on GitHub, scored and updated weekly.
 
 | How the big repos score ([scorecard](SCORECARD.md)) | Score |
 |---|---:|
@@ -49,20 +52,10 @@ python3 scripts/check_agents.py AGENTS.md
 ```
 
 ```
-score  90/100  AGENTS.md
-  ok    states what the project is
-  ok    fenced block with real commands
-  ok    10 command lines listed
-  ok    mentions how to test
-  ok    7 explicit boundary rules
-  ok    has a verification or done check
-  ok    structured with headings
-  fail  no scope line or scope heading
-  ok    length 70 lines
-  warn  vague rule: "best practices" (line 49)
+
 ```
 
-Exit code is non-zero below the threshold (default 70).
+Each failed check prints a `fix:` line saying what to add. `--quiet` hides them. Exit code is non-zero below the threshold (default 70).
 
 ## Run it in CI
 
@@ -73,6 +66,16 @@ Exit code is non-zero below the threshold (default 70).
     files: AGENTS.md        # space-separated, for nested files too
     min-score: 70
 ```
+
+## Add the badge
+
+Repos on the [leaderboard](https://jains99.github.io/agents-md-pack/leaderboard.html) get a badge that updates weekly. Replace `OWNER/REPO`:
+
+```markdown
+[![AGENTS.md score](https://img.shields.io/endpoint?url=https://jains99.github.io/agents-md-pack/badge/OWNER/REPO.json)](https://jains99.github.io/agents-md-pack/?repo=OWNER/REPO)
+```
+
+Not on the board? [Score your repo](https://jains99.github.io/agents-md-pack/) and the page gives you a badge for your current score.
 
 ## What the linter checks
 

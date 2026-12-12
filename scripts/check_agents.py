@@ -65,60 +65,79 @@ def fenced_command_lines(lines: list[str]) -> int:
     return count
 
 
-def score_file(path: Path) -> tuple[int, list[tuple[str, str]]]:
+# How to fix each failed check, in one line an author can act on.
+FIX = {
+    "identity": "Add a `## Project` section with one or two sentences on what this repo is, its language and its main framework.",
+    "commands": "Add a fenced ```bash block with the exact install, build and test commands, one per line.",
+    "more_commands": "List at least four commands: install, lint, test, and how to run a single test.",
+    "testing": "Add a `## Testing` section naming the test command, where tests live and what must pass before a change is done.",
+    "boundaries": "Add at least two hard rules that start with Never or Do not, e.g. never edit generated code, never commit secrets.",
+    "verify": "Add a `## Done means` section: a numbered list of checks the agent runs before it calls the task finished.",
+    "structure": "Split the file into at least three `##` sections so an agent can find commands, tests and rules quickly.",
+    "scope": "Add a line like `Scope: whole repository` or `Scope: packages/api only` so the agent knows where the rules apply.",
+    "too_long": "Cut it under 180 lines. Move background prose to docs and link to it; keep commands and rules here.",
+    "too_short": "Expand to at least 20 lines: what the project is, the commands, how to test, two hard rules and a done check.",
+    "vague": "Replace the phrase with a rule an agent can check, e.g. \"run `pnpm lint` and fix every error\" instead of \"follow best practices\".",
+}
+
+Note = tuple[str, str, str]
+
+
+def score_file(path: Path) -> tuple[int, list[Note]]:
+    """Return (score, notes). Each note is (status, message, fix); fix is empty for passing checks."""
     try:
         lines = path.read_text(encoding="utf-8").splitlines()
     except OSError as exc:
-        return 0, [("fail", f"cannot read file: {exc}")]
+        return 0, [("fail", f"cannot read file: {exc}", "")]
 
     heads = headings(lines)
-    notes: list[tuple[str, str]] = []
+    notes: list[Note] = []
     score = 0
 
-    def add(points: int, ok_msg: str, fail_msg: str, ok: bool) -> None:
+    def add(points: int, ok_msg: str, fail_msg: str, ok: bool, fix: str) -> None:
         nonlocal score
         if ok:
             score += points
-            notes.append(("ok", ok_msg))
+            notes.append(("ok", ok_msg, ""))
         else:
-            notes.append(("fail", fail_msg))
+            notes.append(("fail", fail_msg, FIX[fix]))
 
     head_text = " | ".join(h for _, _, h in heads)
 
     has_identity = any(n in head_text for n in IDENTITY)
-    add(15, "states what the project is", "no heading saying what this repo is", has_identity)
+    add(15, "states what the project is", "no heading saying what this repo is", has_identity, "identity")
 
     cmd_count = fenced_command_lines(lines)
-    add(15, "fenced block with real commands", "no fenced block with commands", cmd_count >= 2)
-    add(5, f"{cmd_count} command lines listed", "fewer than four commands listed", cmd_count >= 4)
+    add(15, "fenced block with real commands", "no fenced block with commands", cmd_count >= 2, "commands")
+    add(5, f"{cmd_count} command lines listed", "fewer than four commands listed", cmd_count >= 4, "more_commands")
 
     has_testing = any(n in head_text for n in TESTING) or sum(1 for l in lines if "test" in l.lower()) >= 3
-    add(15, "mentions how to test", "no testing instructions", has_testing)
+    add(15, "mentions how to test", "no testing instructions", has_testing, "testing")
 
     boundary_lines = sum(1 for l in lines if NEVER_RE.search(l))
-    add(15, f"{boundary_lines} explicit boundary rules", "fewer than two explicit never/do-not rules", boundary_lines >= 2)
+    add(15, f"{boundary_lines} explicit boundary rules", "fewer than two explicit never/do-not rules", boundary_lines >= 2, "boundaries")
 
     has_verify = any(any(v in n for v in VERIFY) for _, _, n in heads)
-    add(15, "has a verification or done check", "no done/verify/validation section", has_verify)
+    add(15, "has a verification or done check", "no done/verify/validation section", has_verify, "verify")
 
     h2 = sum(1 for _, level, _ in heads if level == 2)
-    add(10, "structured with headings", "fewer than three level-2 headings", h2 >= 3)
+    add(10, "structured with headings", "fewer than three level-2 headings", h2 >= 3, "structure")
 
     scope = any(re.match(r"(?i)^scope\s*:", l.strip()) for l in lines) or "scope" in head_text
-    add(5, "states its scope", "no scope line or scope heading", scope)
+    add(5, "states its scope", "no scope line or scope heading", scope, "scope")
 
     total = len(lines)
     if 20 <= total <= 180:
         score += 5
-        notes.append(("ok", f"length {total} lines"))
+        notes.append(("ok", f"length {total} lines", ""))
     elif total > 220:
         score -= 10
-        notes.append(("fail", f"too long: {total} lines (agents will skim or truncate it)"))
+        notes.append(("fail", f"too long: {total} lines (agents will skim or truncate it)", FIX["too_long"]))
     elif total < 20:
         score -= 10
-        notes.append(("fail", f"very thin: {total} lines, too little for an agent to act on"))
+        notes.append(("fail", f"very thin: {total} lines, too little for an agent to act on", FIX["too_short"]))
     else:
-        notes.append(("warn", f"length {total} lines"))
+        notes.append(("warn", f"long: {total} lines (over 180 misses the length points)", FIX["too_long"]))
 
     in_fence = False
     vague_hits: list[tuple[int, str]] = []
@@ -137,9 +156,9 @@ def score_file(path: Path) -> tuple[int, list[tuple[str, str]]]:
     if vague_hits:
         score -= min(20, 5 * len(vague_hits))
         for line_no, phrase in vague_hits[:4]:
-            notes.append(("warn", f'vague rule: "{phrase}" (line {line_no})'))
+            notes.append(("warn", f'vague rule: "{phrase}" (line {line_no})', FIX["vague"]))
     else:
-        notes.append(("ok", "no vague filler rules"))
+        notes.append(("ok", "no vague filler rules", ""))
 
     return max(0, min(100, score)), notes
 
@@ -149,6 +168,7 @@ def main() -> int:
     parser.add_argument("paths", nargs="*", help="AGENTS.md files to check")
     parser.add_argument("--all", action="store_true", help="check every examples/*/AGENTS.md")
     parser.add_argument("--min", type=int, default=70, help="minimum passing score (default 70)")
+    parser.add_argument("--quiet", action="store_true", help="hide the fix hints under failed checks")
     args = parser.parse_args()
 
     paths = [Path(p) for p in args.paths]
@@ -168,8 +188,10 @@ def main() -> int:
 
     for path, score, notes in results:
         print(f"score {score:3d}/100  {path}")
-        for status, msg in notes:
+        for status, msg, fix in notes:
             print(f"  {status:<5} {msg}")
+            if fix and not args.quiet:
+                print(f"        fix: {fix}")
         print()
 
     return 1 if failed else 0

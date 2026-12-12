@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AGENTS.md leaderboard: how the most-starred repos score</title>
+<meta name="description" content="The root AGENTS.md of the most-starred GitHub repositories, scored out of 100 on what a coding agent can act on. Updated weekly.">
+<meta property="og:title" content="AGENTS.md leaderboard">
+<meta property="og:description" content="How the AGENTS.md files of the most-starred GitHub repos score. Updated weekly.">
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1b1f24; --muted: #59636e; --line: #d1d9e0; --panel: #f6f8fa;
+    --accent: #0969da; --ok: #1a7f37; --warn: #9a6700; --fail: #cf222e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1117; --fg: #e6edf3; --muted: #9198a1; --line: #30363d; --panel: #151b23;
+      --accent: #4493f8; --ok: #3fb950; --warn: #d29922; --fail: #f85149;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 32px 20px 64px; }
+  nav { font-size: 14px; margin-bottom: 20px; }
+  nav a { margin-right: 16px; }
+  h1 { font-size: 28px; margin: 0 0 6px; }
+  h2 { font-size: 18px; margin: 36px 0 8px; }
+  .lede { color: var(--muted); margin: 0 0 20px; max-width: 720px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 0 0 20px; }
+  .stat { border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+  .stat b { display: block; font-size: 24px; line-height: 1.2; font-variant-numeric: tabular-nums; }
+  .stat span { color: var(--muted); font-size: 13px; }
+  .tools { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  input[type=search] { flex: 1 1 240px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 6px;
+                       background: var(--bg); color: var(--fg); font-size: 14px; }
+  select { padding: 7px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--fg); font-size: 14px; }
+  .tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 8px 10px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  th { font-size: 12.5px; color: var(--muted); font-weight: 600; background: var(--panel); white-space: nowrap; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .score { font-weight: 700; }
+  .s-hi { color: var(--ok); } .s-mid { color: var(--warn); } .s-lo { color: var(--fail); }
+  .repo { font-weight: 600; }
+  .desc { color: var(--muted); font-size: 13px; }
+  .miss { color: var(--muted); font-size: 13px; }
+  .actions { white-space: nowrap; font-size: 13px; }
+  .note { color: var(--muted); font-size: 13px; }
+  pre { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 10px; overflow-x: auto; white-space: pre-wrap; word-break: break-all; }
+  ul.caveats li { margin-bottom: 6px; }
+  #empty { display: none; padding: 16px; color: var(--muted); }
+  footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="./">Score a file</a><a href="leaderboard.html"><b>Leaderboard</b></a><a href="https://github.com/jains99/agents-md-pack">GitHub</a></nav>
+  <h1>AGENTS.md leaderboard</h1>
+  <p class="lede">The root <code>AGENTS.md</code> of the most-starred repositories on GitHub, scored out of 100 on what a coding agent can act on without guessing. Updated weekly. Each score links to the file it was taken from, pinned to a commit.</p>
+
+  <div class="stats" id="stats"></div>
+
+  <div class="tools">
+    <input type="search" id="q" placeholder="Filter by repository, e.g. vercel" aria-label="Filter repositories">
+    <select id="sort" aria-label="Sort">
+      <option value="score">Sort by score</option>
+      <option value="stars">Sort by stars</option>
+      <option value="low">Lowest score first</option>
+    </select>
+  </div>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th class="num">#</th><th>Repository</th><th class="num">Score</th><th class="num">Stars</th><th class="num">Lines</th><th>What it is missing</th><th></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <div id="empty">No repositories match.</div>
+  </div>
+  <p class="note" id="updated"></p>
+
+  <h2>Add the badge to your README</h2>
+  <p>Repos on this board get a badge that updates every week. Replace <code>OWNER/REPO</code> with yours:</p>
+  <pre id="badge-md">[![AGENTS.md score](https://img.shields.io/endpoint?url=https://jains99.github.io/agents-md-pack/badge/OWNER/REPO.json)](https://jains99.github.io/agents-md-pack/?repo=OWNER/REPO)</pre>
+  <p class="note">Not on the board? <a href="./">Score your repo</a> and the page gives you a badge for your current score.</p>
+
+  <h2>How it is scored, and what it does not mean</h2>
+  <ul class="caveats">
+    <li><b>Which repos.</b> The top public, non-archived repositories by stars from the GitHub search API, keeping those with an <code>AGENTS.md</code> at the root of the default branch. Nested files and files with other names (<code>CLAUDE.md</code>, <code>.cursorrules</code>) are not checked. A symlinked <code>AGENTS.md</code> is scored on the file it points to.</li>
+    <li><b>The rubric.</b> 100 points for what an agent can act on: what the project is (15), a fenced block of real commands (15, plus 5 for four or more), how to test (15), two or more never or do-not rules (15), a done or verification section (15), three or more sections (10) and a scope line (5). Vague rules such as "follow best practices" and files under 20 or over 220 lines cost points. <a href="https://github.com/jains99/agents-md-pack/blob/main/scripts/check_agents.py">Read the code.</a></li>
+    <li><b>It measures structure, not wisdom.</b> A file can score 100 and still give bad advice, or score low because it delegates to another file on purpose. Read a score as "how much an agent can act on from this file alone", not as a verdict on the project or its team.</li>
+    <li><b>Some files do a different job on purpose.</b> A file that tells agents the project does not accept AI contributions, or that points to other docs, can score low and still be the right file for that project.</li>
+    <li><b>The rubric is opinionated.</b> It was written alongside the templates in this repository, which score 100 by construction.</li>
+    <li><b>Reproduce any row.</b> Fetch <code>AGENTS.md</code> at the listed commit and run <code>python3 scripts/check_agents.py AGENTS.md</code>. The "Details" link scores the file as it is now, which can differ from the weekly snapshot.</li>
+    <li><b>Wrong or want out?</b> <a href="https://github.com/jains99/agents-md-pack/issues/new?title=Leaderboard%3A%20">Open an issue</a> and a repository will be corrected or removed.</li>
+  </ul>
+
+  <footer>Built by <a href="https://github.com/jains99/agents-md-pack">agents-md-pack</a>, MIT licensed. Data: <a href="leaderboard.json">leaderboard.json</a>.</footer>
+</main>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+  const fmt = (n) => n >= 1000 ? (n / 1000).toFixed(n >= 10000 ? 0 : 1) + "k" : String(n);
+  const cls = (s) => s >= 80 ? "s-hi" : s >= 50 ? "s-mid" : "s-lo";
+  let data = null;
+
+  function stat(value, label) { return el("div", { className: "stat" }, el("b", { textContent: value }), el("span", { textContent: label })); }
+
+  function render() {
+    const q = $("q").value.trim().toLowerCase();
+    const sort = $("sort").value;
+    let rows = data.repos.map((r, i) => ({ ...r, rank: i + 1 }));
+    if (sort === "stars") rows.sort((a, b) => b.stars - a.stars);
+    if (sort === "low") rows.sort((a, b) => a.score - b.score || b.stars - a.stars);
+    if (q) rows = rows.filter((r) => r.repo.toLowerCase().includes(q) || (r.description || "").toLowerCase().includes(q));
+    const tb = $("rows"); tb.replaceChildren();
+    for (const r of rows) {
+      const repoCell = el("td", {},
+        el("a", { className: "repo", href: `https://github.com/${r.repo}/blob/${r.sha || r.branch}/AGENTS.md`, textContent: r.repo, title: r.sha ? "AGENTS.md at the scored commit" : "AGENTS.md on the default branch" }),
+        r.symlink_to ? el("span", { className: "desc", textContent: ` (symlink to ${r.symlink_to})` }) : "",
+        el("div", { className: "desc", textContent: r.description || "" }));
+      const miss = r.missing.length ? r.missing.slice(0, 3).join("; ") + (r.missing.length > 3 ? `; +${r.missing.length - 3} more` : "") : "nothing";
+      tb.append(el("tr", {},
+        el("td", { className: "num", textContent: r.rank }),
+        repoCell,
+        el("td", { className: "num score " + cls(r.score), textContent: r.score }),
+        el("td", { className: "num", textContent: fmt(r.stars) }),
+        el("td", { className: "num", textContent: r.lines }),
+        el("td", { className: "miss", textContent: miss }),
+        el("td", { className: "actions" }, el("a", { href: "./?repo=" + encodeURIComponent(r.repo), textContent: "Details and fixes" }))));
+    }
+    $("empty").style.display = rows.length ? "none" : "block";
+  }
+
+  fetch("leaderboard.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => {
+    data = d;
+    const top = d.repos.filter((r) => r.score === 100).length;
+    $("stats").append(
+      stat(`${d.found} of ${d.scanned}`, `top repos by stars have a root AGENTS.md; the ${d.listed} most-starred are listed`),
+      stat(d.median, "median score of the listed repos"),
+      stat(Math.round((100 * d.passing) / Math.max(1, d.listed)) + "%", "score 70 or more"),
+      stat(top, "score a perfect 100"));
+    $("updated").textContent = `Snapshot ${d.generated_at.replace("T", " ")} UTC. ${d.method}` +
+      (d.pinned < d.listed ? ` ${d.listed - d.pinned} rows in this snapshot were scored at the branch head without a recorded commit; the next weekly run pins them.` : "");
+    const q = new URLSearchParams(location.search).get("q");
+    if (q) $("q").value = q;
+    render();
+  }).catch((e) => { $("updated").textContent = "Could not load leaderboard.json: " + e.message; });
+  $("q").addEventListener("input", render);
+  $("sort").addEventListener("change", render);
+})();
+</script>
+</body>
+</html>
