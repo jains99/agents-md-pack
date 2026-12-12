@@ -4,8 +4,6 @@
 
 Battle-tested `AGENTS.md` files for real stacks, plus a linter that scores your own.
 
-[Growth playbook](docs/index.html): every tactic for growing this repo in one living page, updated as new ones arrive.
-
 Coding agents start every task blind: they guess your package manager, invent test commands, and copy conventions from the wrong corner of the repo. An `AGENTS.md` at the repo root fixes most of that in one file. This pack gives you a working starting point instead of a blank page.
 
 ## Use one
