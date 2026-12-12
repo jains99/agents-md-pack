@@ -105,7 +105,27 @@ def fetch_agents(repo: dict) -> dict | None:
             s2, b2 = request(f"{RAW}/{repo['repo']}/{ref}/{urllib.parse.quote(target)}", api=False)
             if s2 == 200:
                 link, text = target, b2.decode("utf-8", errors="replace")
-    return {**repo, "sha": sha, "text": text, "symlink_to": link}
+    return {**repo, "sha": sha, "text": text, "symlink_to": link, "stale": repo_match(repo["repo"], sha, text)}
+
+
+def repo_match(name: str, sha: str | None, text: str) -> list[str] | None:
+    """Stale commands and paths, or None when the file list cannot be fetched or is truncated."""
+    if not sha:
+        return None
+    status, body = request(f"{API}/repos/{name}/git/trees/{sha}?recursive=1", tries=2)
+    if status != 200:
+        return None
+    tree = json.loads(body)
+    if tree.get("truncated"):
+        return None
+    paths = {t["path"] for t in tree["tree"]}
+    contents = {}
+    for f in ("package.json", "Makefile", "makefile", "GNUmakefile", "justfile", "Justfile", ".gitignore"):
+        if f in paths:
+            s2, b2 = request(f"{RAW}/{name}/{sha}/{f}", api=False)
+            if s2 == 200:
+                contents[f] = b2.decode("utf-8", errors="replace")
+    return [msg for _, msg, _ in check_agents.check_repo(text, paths, contents)]
 
 
 def score_text(text: str) -> tuple[int, list]:
@@ -154,6 +174,7 @@ def main() -> int:
             "repo": r["repo"], "stars": r["stars"], "description": r["description"], "sha": r["sha"],
             "branch": r["branch"], "score": score, "lines": len(r["text"].splitlines()), "symlink_to": r["symlink_to"],
             "missing": [msg for status, msg, _ in notes if status != "ok"],
+            "stale": r["stale"],  # recorded for review; not shown on the page yet
         })
     rows.sort(key=lambda x: (-x["score"], -x["stars"]))
 

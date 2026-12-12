@@ -14,6 +14,14 @@ inputs:
     description: Minimum passing score out of 100.
     required: false
     default: "70"
+  check-repo:
+    description: Also check that the commands and paths in the file exist in the checked-out repo.
+    required: false
+    default: "true"
+  fail-on-stale:
+    description: Fail the step when the repo check finds a stale command or path.
+    required: false
+    default: "false"
 
 runs:
   using: composite
@@ -23,6 +31,11 @@ runs:
       env:
         FILES: ${{ inputs.files }}
         MIN_SCORE: ${{ inputs.min-score }}
+        CHECK_REPO: ${{ inputs.check-repo }}
+        FAIL_ON_STALE: ${{ inputs.fail-on-stale }}
       run: |
+        extra=()
+        [ "$CHECK_REPO" = "true" ] && extra+=(--repo .)
+        [ "$FAIL_ON_STALE" = "true" ] && extra+=(--fail-on-stale)
         # shellcheck disable=SC2086
-        python3 "$GITHUB_ACTION_PATH/scripts/check_agents.py" --min "$MIN_SCORE" $FILES
+        python3 "$GITHUB_ACTION_PATH/scripts/check_agents.py" --min "$MIN_SCORE" "${extra[@]}" $FILES

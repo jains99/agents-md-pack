@@ -13,7 +13,11 @@ deliberately loose because good files are written in many shapes.
 from __future__ import annotations
 
 import argparse
+import fnmatch
+import json
+import os
 import re
+import shlex
 import sys
 from pathlib import Path
 
@@ -163,12 +167,244 @@ def score_file(path: Path) -> tuple[int, list[Note]]:
     return max(0, min(100, score)), notes
 
 
+# ---------------------------------------------------------------------------
+# Repo match: do the commands and paths in the file exist in the repository?
+# Reported separately from the score. Every rule here prefers silence to a
+# false alarm: anything ambiguous is skipped, not flagged.
+# ---------------------------------------------------------------------------
+
+Finding = tuple[int, str, str]  # (line number, message, fix)
+
+SKIP_DIRS = {".git", "node_modules", ".venv", "venv", "__pycache__", "dist", "build", "target", ".next",
+             ".turbo", "coverage", "out", ".tox", ".mypy_cache", ".pytest_cache", ".ruff_cache", "vendor"}
+# Paths that are normally absent from a checkout: build output, local env, caches.
+USUALLY_ABSENT = SKIP_DIRS | {".env", ".env.local", ".env.development", ".env.production", ".DS_Store", "tmp", "logs"}
+PATH_EXT = re.compile(r"\.(py|ts|tsx|js|jsx|mjs|cjs|go|rs|rb|java|kt|swift|dart|md|ya?ml|json|toml|sh|sql|css|scss|html|lock|cfg|ini|txt|proto|graphql)$")
+INLINE_CODE = re.compile(r"`([^`\n]+)`")
+JS_RUNNERS = {"npm", "pnpm", "yarn", "bun"}
+# Subcommands that are built into the package manager, not package.json scripts.
+JS_BUILTINS = {
+    "npm": {"install", "i", "ci", "add", "uninstall", "update", "exec", "init", "publish", "pack", "audit", "outdated",
+            "ls", "link", "version", "config", "cache", "dedupe", "prune", "rebuild", "x", "view", "whoami", "login"},
+    "pnpm": {"install", "i", "add", "remove", "rm", "update", "up", "exec", "dlx", "create", "init", "publish", "pack",
+             "audit", "outdated", "list", "ls", "why", "link", "store", "fetch", "rebuild", "patch", "import", "prune",
+             "env", "setup", "deploy", "config", "licenses", "recursive", "-r", "approve-builds"},
+    "yarn": {"install", "add", "remove", "up", "upgrade", "dlx", "exec", "create", "init", "workspace", "workspaces",
+             "why", "info", "pack", "publish", "link", "set", "config", "cache", "plugin", "constraints", "dedupe"},
+    "bun": {"install", "i", "add", "remove", "rm", "update", "x", "create", "init", "link", "pm", "build", "upgrade",
+            "publish", "outdated", "test"},
+}
+LOCKFILES = {"npm": "package-lock.json", "pnpm": "pnpm-lock.yaml", "yarn": "yarn.lock", "bun": "bun.lockb"}
+SCOPE_FLAGS = {"--filter", "-F", "-C", "--dir", "--prefix", "--cwd", "--workspace", "-w", "--workspaces", "-r",
+               "--recursive", "--project", "-f", "--file", "--directory", "--manifest-path", "--justfile"}
+
+
+def repo_snapshot(root: Path) -> tuple[set[str], dict[str, str]]:
+    """Every file and directory path under root (relative, '/'-separated), plus root files the checks read."""
+    paths: set[str] = set()
+    for dirpath, dirnames, filenames in os.walk(root):
+        dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS]
+        rel = os.path.relpath(dirpath, root).replace(os.sep, "/")
+        if rel != ".":
+            paths.add(rel)
+        for f in filenames:
+            paths.add(f if rel == "." else f"{rel}/{f}")
+    contents = {}
+    for name in ("package.json", "Makefile", "makefile", "GNUmakefile", "justfile", "Justfile", ".gitignore"):
+        f = root / name
+        if f.is_file():
+            contents[name] = f.read_text(encoding="utf-8", errors="replace")
+    return paths, contents
+
+
+def _code_lines(lines: list[str]) -> list[tuple[int, str]]:
+    """(line number, command) for fenced lines and inline code spans."""
+    out, fenced = [], False
+    for i, line in enumerate(lines, start=1):
+        s = line.strip()
+        if s.startswith("```"):
+            fenced = not fenced
+            continue
+        if fenced:
+            if s and not s.startswith("#"):
+                out.append((i, s))
+        else:
+            out += [(i, m.strip()) for m in INLINE_CODE.findall(line)]
+    return out
+
+
+def _segments(cmd: str) -> list[list[str]]:
+    """Split a shell line into simple commands. Stops at `cd`, since later paths are relative to it."""
+    cmd = re.sub(r"\s#.*$", "", cmd).lstrip("$ ").strip()
+    out = []
+    for part in re.split(r"&&|\|\||;|\|", cmd):
+        try:
+            toks = shlex.split(part)
+        except ValueError:
+            return out
+        while toks and re.match(r"^[A-Z_][A-Z0-9_]*=", toks[0]):  # FOO=bar cmd
+            toks = toks[1:]
+        if not toks:
+            continue
+        if toks[0] in ("cd", "pushd"):
+            break
+        out.append(toks)
+    return out
+
+
+def _ignored(path: str, gitignore: list[str]) -> bool:
+    parts = path.split("/")
+    if parts[0] in USUALLY_ABSENT or parts[-1] in USUALLY_ABSENT or parts[0].startswith(".env"):
+        return True
+    for pat in gitignore:
+        p = pat.strip("/")
+        if p and (fnmatch.fnmatch(path, p) or any(fnmatch.fnmatch(x, p) for x in parts)):
+            return True
+    return False
+
+
+def _path_candidate(tok: str, paths: set[str]) -> str | None:
+    """Return a normalised repo path if tok confidently names one, else None."""
+    tok = tok.strip().strip("\"'(),:;")
+    if (not tok or " " in tok or "://" in tok or tok[0] in "-$~@<>{[/" or any(c in tok for c in "<>{}$%=|")
+            or tok.startswith("..") or len(tok) > 200):
+        return None
+    tok = re.sub(r"^\./", "", tok)
+    tok = re.sub(r"/?\*.*$", "", tok)  # src/generated/** -> src/generated
+    tok = re.sub(r":\d+(:\d+)?$", "", tok)  # file.py:12
+    tok = tok.split("::")[0]  # tests/test_x.py::test_name
+    if not tok or tok in (".", "./"):
+        return None
+    trailing = tok.endswith("/")
+    tok = tok.rstrip("/")
+    first = tok.split("/")[0]
+    if "/" not in tok and not PATH_EXT.search(tok):
+        return None  # a bare word, not a path
+    if not (trailing or PATH_EXT.search(tok) or first in paths):
+        return None  # owner/repo, origin/main and the like
+    if re.match(r"^\d", tok) or tok.count(".") > 3:
+        return None  # versions and hostnames
+    return tok
+
+
+def _make_targets(text: str) -> set[str] | None:
+    """Targets defined in a Makefile or justfile, or None when includes or pattern rules make it unknowable."""
+    if re.search(r"^\s*-?include\s|^\s*import\s|^[^\s#]*%[^\s]*\s*:", text, re.M):
+        return None
+    targets = set()
+    for m in re.finditer(r"^([A-Za-z0-9_.\-/ ]+?)\s*:(?!=)", text, re.M):
+        targets.update(m.group(1).split())
+    for m in re.finditer(r"^@?([A-Za-z0-9_\-]+)(?:\s+[^:=\n]*)?:(?!=)", text, re.M):  # just recipes with params
+        targets.add(m.group(1))
+    return targets
+
+
+def check_repo(text: str, paths: set[str], contents: dict[str, str]) -> list[Finding]:
+    """Commands and paths in an AGENTS.md that do not exist in the repository it sits in."""
+    lines = text.splitlines()
+    gitignore = [l.strip() for l in contents.get(".gitignore", "").splitlines() if l.strip() and not l.startswith("#")]
+    findings: list[Finding] = []
+    seen: set[str] = set()
+
+    def flag(line: int, key: str, msg: str, fix: str) -> None:
+        if key not in seen:
+            seen.add(key)
+            findings.append((line, msg, fix))
+
+    try:
+        scripts = set(json.loads(contents["package.json"]).get("scripts", {})) if "package.json" in contents else None
+    except (ValueError, AttributeError):
+        scripts = None
+    make_text = next((contents[n] for n in ("Makefile", "makefile", "GNUmakefile") if n in contents), None)
+    just_text = contents.get("justfile") or contents.get("Justfile")
+    make_targets = _make_targets(make_text) if make_text else None
+    just_targets = _make_targets(just_text) if just_text else None
+    used_pm: dict[str, int] = {}
+
+    for line_no, cmd in _code_lines(lines):
+        for toks in _segments(cmd):
+            tool, args = toks[0], toks[1:]
+            scoped = any(a.split("=")[0] in SCOPE_FLAGS for a in args)
+            if tool in JS_RUNNERS and not scoped:
+                used_pm.setdefault(tool, line_no)
+                words = [a for a in args if not a.startswith("-")]
+                if words:
+                    sub = words[0]
+                    script = words[1] if sub in ("run", "run-script") and len(words) > 1 else None
+                    if sub not in ("run", "run-script") and sub not in JS_BUILTINS[tool] and tool != "npm":
+                        script = sub  # pnpm lint, yarn lint
+                    if tool == "npm" and sub in ("test", "t", "tst"):
+                        script = "test"
+                    if script and scripts is not None and script not in scripts and script not in ("start",):
+                        flag(line_no, f"script:{script}", f"line {line_no}: `{tool}` runs script `{script}`, but package.json has no such script",
+                             f"Add `{script}` to the scripts in package.json, or change line {line_no} to a script that exists.")
+                    if script and scripts is None and "package.json" not in paths:
+                        flag(line_no, "nopkg", f"line {line_no}: `{tool}` command, but there is no package.json at the repo root",
+                             "Point the command at the package that owns it (e.g. with --filter or cd), or remove it.")
+            elif tool in ("make", "just") and not scoped:
+                targets = make_targets if tool == "make" else just_targets
+                src = make_text if tool == "make" else just_text
+                for t in (a for a in args if not a.startswith("-") and "=" not in a):
+                    if src is None:
+                        flag(line_no, f"{tool}:file", f"line {line_no}: `{tool} {t}`, but the repo root has no {'Makefile' if tool == 'make' else 'justfile'}",
+                             f"Add the {'Makefile' if tool == 'make' else 'justfile'} or replace the command with the one the project uses.")
+                    elif targets is not None and t not in targets:
+                        flag(line_no, f"{tool}:{t}", f"line {line_no}: `{tool} {t}`, but no `{t}` target is defined",
+                             f"Add a `{t}` target, or change line {line_no} to a target that exists.")
+            elif tool in ("python", "python3", "node", "bash", "sh", "ruby", "deno", "bun", "tsx", "ts-node") and args and not scoped:
+                arg = next((a for a in args if not a.startswith("-")), None)
+                if args[0] in ("-m", "-c", "-e"):
+                    arg = None
+                cand = _path_candidate(arg, paths) if arg else None
+                if cand and cand not in paths and not _ignored(cand, gitignore):
+                    flag(line_no, f"path:{cand}", f"line {line_no}: runs `{cand}`, which does not exist",
+                         f"Fix the path on line {line_no}, or remove the command if the script is gone.")
+            elif tool.startswith("./") and not scoped:
+                cand = _path_candidate(tool, paths)
+                if cand and cand not in paths and not _ignored(cand, gitignore):
+                    flag(line_no, f"path:{cand}", f"line {line_no}: runs `{cand}`, which does not exist",
+                         f"Fix the path on line {line_no}, or remove the command if the script is gone.")
+
+    # Paths named in prose, e.g. "never edit `src/generated/`".
+    fenced = False
+    for i, line in enumerate(lines, start=1):
+        if line.strip().startswith("```"):
+            fenced = not fenced
+            continue
+        if fenced:
+            continue
+        for span in INLINE_CODE.findall(line):
+            if " " in span.strip():
+                continue
+            cand = _path_candidate(span, paths)
+            if cand and cand not in paths and not _ignored(cand, gitignore):
+                flag(i, f"path:{cand}", f"line {i}: `{cand}` does not exist in the repo",
+                     f"Update the path on line {i}, or delete the rule if that code is gone.")
+
+    # Package manager the file names versus the lockfile the repo has.
+    present = {pm for pm, lock in LOCKFILES.items() if lock in paths}
+    if len(present) == 1:
+        actual = next(iter(present))
+        for pm, line_no in used_pm.items():
+            if pm != actual:
+                flag(line_no, f"pm:{pm}", f"line {line_no}: uses `{pm}`, but the repo is locked with {LOCKFILES[actual]} ({actual})",
+                     f"Use `{actual}` in the commands, so the agent does not create a second lockfile.")
+    if "uv.lock" not in paths and "poetry.lock" in paths and re.search(r"(^|\s)uv (run|sync|add)\b", text):
+        flag(0, "pm:uv", "uses `uv`, but the repo is locked with poetry.lock", "Use `poetry run` and `poetry install` in the commands.")
+    if "poetry.lock" not in paths and "uv.lock" in paths and re.search(r"(^|\s)poetry (run|install|add)\b", text):
+        flag(0, "pm:poetry", "uses `poetry`, but the repo is locked with uv.lock", "Use `uv run` and `uv sync` in the commands.")
+    findings.sort(key=lambda f: f[0])
+    return findings
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Score AGENTS.md files.")
     parser.add_argument("paths", nargs="*", help="AGENTS.md files to check")
     parser.add_argument("--all", action="store_true", help="check every examples/*/AGENTS.md")
     parser.add_argument("--min", type=int, default=70, help="minimum passing score (default 70)")
     parser.add_argument("--quiet", action="store_true", help="hide the fix hints under failed checks")
+    parser.add_argument("--repo", metavar="DIR", help="also check that commands and paths in the file exist in this repo")
+    parser.add_argument("--fail-on-stale", action="store_true", help="exit non-zero when --repo finds stale references")
     args = parser.parse_args()
 
     paths = [Path(p) for p in args.paths]
@@ -178,20 +414,28 @@ def main() -> int:
     if not paths:
         parser.error("give at least one path, or use --all")
 
+    snapshot = repo_snapshot(Path(args.repo)) if args.repo else None
     failed = False
     results = []
     for path in paths:
         score, notes = score_file(path)
-        results.append((path, score, notes))
-        if score < args.min:
+        stale = check_repo(path.read_text(encoding="utf-8", errors="replace"), *snapshot) if snapshot and path.is_file() else None
+        results.append((path, score, notes, stale))
+        if score < args.min or (stale and args.fail_on_stale):
             failed = True
 
-    for path, score, notes in results:
+    for path, score, notes, stale in results:
         print(f"score {score:3d}/100  {path}")
         for status, msg, fix in notes:
             print(f"  {status:<5} {msg}")
             if fix and not args.quiet:
                 print(f"        fix: {fix}")
+        if stale is not None:
+            print(f"repo match: {'ok, every command and path checked exists' if not stale else f'{len(stale)} stale reference' + ('s' if len(stale) > 1 else '')}")
+            for _, msg, fix in stale:
+                print(f"  stale {msg}")
+                if fix and not args.quiet:
+                    print(f"        fix: {fix}")
         print()
 
     return 1 if failed else 0

@@ -54,6 +54,9 @@
   nav a { margin-right: 16px; }
   .fix { display: block; color: var(--muted); font-size: 14px; margin-top: 2px; }
   #badge { display: none; margin-top: 16px; }
+  #repo-match { display: none; margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); }
+  #repo-match h3 { font-size: 15px; margin: 0 0 6px; }
+  .tag.stale { color: var(--warn); }
   #badge img { vertical-align: middle; }
   #badge pre { white-space: pre-wrap; word-break: break-all; font-size: 12px; }
   .copy { font-size: 13px; padding: 4px 10px; }
@@ -81,6 +84,11 @@
     <div class="score"><span id="num">0</span><small>/100</small></div>
     <div class="verdict" id="verdict"></div>
     <ul class="notes" id="notes"></ul>
+    <div id="repo-match" aria-live="polite">
+      <h3 id="rm-title">Repo match</h3>
+      <div class="fix" id="rm-note"></div>
+      <ul class="notes" id="rm-list"></ul>
+    </div>
     <div id="badge">
       <div class="row"><b>Add your badge</b> <img id="badge-img" alt="AGENTS.md score badge" height="20"> <button class="copy" id="copy">Copy Markdown</button></div>
       <pre id="badge-md"></pre>
@@ -112,6 +120,42 @@
   let lastScore = null;
   const SITE = "https://jains99.github.io/agents-md-pack";
   const color = (s) => s >= 90 ? "brightgreen" : s >= 80 ? "green" : s >= 70 ? "yellow" : s >= 50 ? "orange" : "red";
+
+  async function repoMatch(repo, text) {
+    const box = $("repo-match"), list = $("rm-list");
+    list.replaceChildren(); box.style.display = "block";
+    $("rm-title").textContent = "Repo match: checking that the commands and paths exist…";
+    $("rm-note").textContent = "";
+    try {
+      const r = await fetch(`https://api.github.com/repos/${repo}/git/trees/HEAD?recursive=1`);
+      if (r.status === 403 || r.status === 429) throw new Error("GitHub's hourly limit for anonymous requests was reached. Try again later, or run the CLI with --repo.");
+      if (!r.ok) throw new Error("GitHub returned " + r.status + " for the file list.");
+      const tree = await r.json();
+      if (tree.truncated) throw new Error("This repo is too large for the browser check. Run the CLI with --repo . in a checkout.");
+      const paths = tree.tree.map((t) => t.path);
+      const wanted = ["package.json", "Makefile", "makefile", "GNUmakefile", "justfile", "Justfile", ".gitignore"].filter((f) => paths.includes(f));
+      const contents = {};
+      await Promise.all(wanted.map(async (f) => {
+        const res = await fetch(`https://raw.githubusercontent.com/${repo}/${tree.sha}/${f}`);
+        if (res.ok) contents[f] = await res.text();
+      }));
+      const found = JSON.parse(py.globals.get("_repo")(text, JSON.stringify(paths), JSON.stringify(contents)));
+      $("rm-title").textContent = found.length
+        ? `Repo match: ${found.length} stale reference${found.length > 1 ? "s" : ""}`
+        : "Repo match: every command and path checked exists";
+      $("rm-note").textContent = "Checks package.json scripts, Makefile and justfile targets, script paths, paths in backticks, and the lockfile. Not part of the score.";
+      for (const [, msg, fix] of found) {
+        const li = document.createElement("li");
+        const tag = document.createElement("span"); tag.className = "tag stale"; tag.textContent = "stale";
+        const m = document.createElement("span"); m.textContent = msg;
+        const f = document.createElement("span"); f.className = "fix"; f.textContent = "How to fix: " + fix;
+        m.append(f); li.append(tag, m); list.append(li);
+      }
+    } catch (e) {
+      $("rm-title").textContent = "Repo match: not checked";
+      $("rm-note").textContent = e.message;
+    }
+  }
 
   async function showBadge(repo, score) {
     let listed = false;
@@ -145,6 +189,8 @@ def _score(text):
     p.write_text(text, encoding="utf-8")
     s, notes = check_agents.score_file(p)
     return json.dumps({"score": s, "notes": notes})
+def _repo(text, paths_json, contents_json):
+    return json.dumps(check_agents.check_repo(text, set(json.loads(paths_json)), json.loads(contents_json)))
 `);
       ["score", "fetch", "example"].forEach((id) => ($(id).disabled = false));
       status("Ready.");
@@ -172,6 +218,7 @@ def _score(text):
       li.append(tag, m); ul.append(li);
     }
     $("badge").style.display = "none";
+    $("repo-match").style.display = "none";
     const next = $("next"); next.replaceChildren();
     const fails = notes.filter(([k]) => k !== "ok").length;
     lastScore = score;
@@ -205,6 +252,7 @@ def _score(text):
       status(`Scored ${raw}/AGENTS.md at the default branch.`);
       history.replaceState(null, "", "?repo=" + encodeURIComponent(raw));
       showBadge(raw, lastScore);
+      repoMatch(raw, text);
     } catch (e) { status("Could not fetch from GitHub: " + e.message, true); }
   }
 

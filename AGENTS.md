@@ -9,7 +9,7 @@ agents-md-pack is a set of example `AGENTS.md` files for real stacks plus `scrip
 ## Commands
 
 ```bash
-python3 scripts/check_agents.py AGENTS.md                 # score this file
+python3 scripts/check_agents.py AGENTS.md --repo .        # score this file and check its commands and paths exist
 python3 scripts/check_agents.py --all --min 80             # score every example, as CI does
 python3 scripts/check_agents.py AGENTS.md --all --min 80   # both at once
 python3 -m py_compile scripts/check_agents.py              # syntax check
@@ -52,6 +52,7 @@ There is no unit test suite. The examples are the test fixtures: every one must 
 - Do not add analytics, tracking scripts or external fonts to `docs/`.
 - Never hand-edit `docs/leaderboard.json` or `docs/badge/`. They are generated; change the builder and rerun it.
 - Every failed check in `scripts/check_agents.py` must carry a fix hint from `FIX`, because the CLI, the page and the leaderboard all show it.
+- Repo-match checks in `check_repo` must stay out of the score and must skip anything ambiguous. A false "stale" is worse than a missed one.
 
 ## Done means
 

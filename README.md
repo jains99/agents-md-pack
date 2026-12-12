@@ -57,6 +57,24 @@ python3 scripts/check_agents.py AGENTS.md
 
 Each failed check prints a `fix:` line saying what to add. `--quiet` hides them. Exit code is non-zero below the threshold (default 70).
 
+### Check the file against the repo
+
+A file can be well structured and still wrong: a script that was renamed, a folder that moved, `pnpm` commands in a repo locked with npm. Add `--repo .` to check that every command and path in the file exists:
+
+```bash
+python3 scripts/check_agents.py AGENTS.md --repo .
+```
+
+```
+repo match: 2 stale references
+  stale line 14: `pnpm` runs script `typecheck`, but package.json has no such script
+        fix: Add `typecheck` to the scripts in package.json, or change line 14 to a script that exists.
+  stale line 31: `src/legacy` does not exist in the repo
+        fix: Update the path on line 31, or delete the rule if that code is gone.
+```
+
+It checks package.json scripts, Makefile and justfile targets, script paths, paths in backticks, and the lockfile against the package manager the file names. It skips anything it cannot be sure of, such as commands after `cd`, `--filter` commands and gitignored paths. Stale references are reported separately and do not change the score; add `--fail-on-stale` to fail CI on them. The browser scorer runs the same check when you score `owner/repo`.
+
 ## Run it in CI
 
 ```yaml
@@ -65,6 +83,8 @@ Each failed check prints a `fix:` line saying what to add. `--quiet` hides them.
   with:
     files: AGENTS.md        # space-separated, for nested files too
     min-score: 70
+    check-repo: true        # report stale commands and paths (default true)
+    fail-on-stale: false    # set true to fail the build on them
 ```
 
 ## Add the badge
