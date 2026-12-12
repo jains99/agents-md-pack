@@ -420,8 +420,8 @@ def check_repo(text: str, paths: set[str], contents: dict[str, str]) -> list[Fin
         if fenced:
             continue
         for span in INLINE_CODE.findall(line):
-            if " " in span.strip():
-                continue
+            if " " in span.strip() or "/" not in span:
+                continue  # bare names in prose are too often files to create or examples
             cand = _path_candidate(span, paths)
             if cand and not _exists(cand, paths, names) and not _ignored(cand, gitignore):
                 flag(i, f"path:{cand}", f"line {i}: `{cand}` was not found in the repo",

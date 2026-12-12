@@ -73,7 +73,7 @@ repo match: 2 references not found, worth a check
         fix: Update the path on line 31, or delete the rule if that code is gone.
 ```
 
-It checks package.json scripts, Makefile and justfile targets, script paths, paths in backticks, and the lockfile against the package manager the file names. It skips anything it cannot be sure of, such as commands after `cd`, `--filter` commands and gitignored paths. Stale references are reported separately and do not change the score; add `--fail-on-stale` to fail CI on them. The browser scorer runs the same check when you score `owner/repo`.
+It checks package.json scripts, Makefile and justfile targets, script paths, paths in backticks, and the lockfile against the package manager the file names. It skips anything it cannot be sure of: commands after `cd`, `--filter` commands, gitignored and generated paths, example names such as `foo.ts`, and bare file names in prose. It can still flag a file the agent is meant to create, so read each finding as "worth a check", not as an error. The leaderboard does not show it. Stale references are reported separately and do not change the score; add `--fail-on-stale` to fail CI on them. The browser scorer runs the same check when you score `owner/repo`.
 
 ## Run it in CI
 
