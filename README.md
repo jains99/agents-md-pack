@@ -40,6 +40,7 @@ Then edit two things: your package manager and your test command. Everything els
 | `nextjs-app` | Next.js App Router, TypeScript, pnpm, Playwright | Server components by default, typed boundaries, screenshot proof for UI changes |
 | `fastapi-service` | FastAPI, SQLAlchemy, Alembic, pytest, ruff, mypy | Routers stay thin, migrations are reversible, every endpoint has 4xx tests |
 | `go-service` | Go, chi, sqlc, golangci-lint | Error wrapping, context propagation, generated code is never hand-edited |
+| `rust-cargo` | Rust, Cargo workspace, clippy, rustfmt, cargo test | Workspace lints, no `unsafe` without a safety comment, money in minor units, one test command per crate |
 | `monorepo` | pnpm, Turborepo | Change only the target package and its dependents, no cross-app imports |
 | `flutter-app` | Flutter, Riverpod, go_router | Feature folders, no build context across async gaps, widget test per screen |
 
