@@ -4,6 +4,8 @@ Thanks for considering a contribution. This pack lives on real commands and real
 
 ## Adding an example
 
+Start with the "New stack example" issue form so the stack and its real commands are agreed before you write the file.
+
 1. Create `examples/<stack-name>/AGENTS.md`, lowercase and hyphenated.
 2. Use commands from a project you actually run: the package manager, the test runner, the build command. Placeholders like `npm run test` that do not exist are worse than nothing.
 3. Keep it between 50 and 120 lines. Long files are skimmed by humans and truncated by agents.

@@ -9,6 +9,8 @@ Battle-tested `AGENTS.md` files for real stacks, plus a linter that scores your 
 
 **[AGENTS.md leaderboard →](https://jains99.github.io/agents-md-pack/leaderboard.html)** The root AGENTS.md of the most-starred repos on GitHub, scored and updated weekly.
 
+**Let your agent write it:** `npx skills add jains99/agents-md-pack` installs a skill that reads your repo, writes an AGENTS.md from the closest template, scores it and fixes it until it passes. Works in Claude Code, Codex, Cursor and other agents the [skills CLI](https://github.com/vercel-labs/skills) supports.
+
 | How the big repos score ([scorecard](SCORECARD.md)) | Score |
 |---|---:|
 | openai/openai-python | **95** |
@@ -86,6 +88,21 @@ It checks package.json scripts, Makefile and justfile targets, script paths, pat
     check-repo: true        # report stale commands and paths (default true)
     fail-on-stale: false    # set true to fail the build on them
 ```
+
+## Run it before every commit
+
+With [pre-commit](https://pre-commit.com), add this to `.pre-commit-config.yaml`:
+
+```yaml
+repos:
+  - repo: https://github.com/jains99/agents-md-pack
+    rev: v1.1.0
+    hooks:
+      - id: agents-md          # prints the score and fixes, never blocks
+      # - id: agents-md-strict # blocks the commit below 70; add args: [--min, "80"] to change it
+```
+
+It runs only when an `AGENTS.md` changes, and takes a fraction of a second.
 
 ## Add the badge
 

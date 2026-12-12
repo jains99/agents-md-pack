@@ -1,0 +1,27 @@
+name: Leaderboard correction or removal
+description: A repository on the AGENTS.md leaderboard is scored wrongly, or its maintainers want it removed.
+title: "Leaderboard: <owner/repo>"
+labels: ["leaderboard"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Repository
+      placeholder: owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: request
+    attributes:
+      label: Request
+      options:
+        - The score looks wrong
+        - Please remove this repository
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What looks wrong, and what you expected. For a score, paste the output of `python3 scripts/check_agents.py AGENTS.md`.

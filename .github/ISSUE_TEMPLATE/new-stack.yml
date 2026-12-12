@@ -1,0 +1,31 @@
+name: New stack example
+description: Propose an AGENTS.md example for a stack the pack does not cover yet.
+title: "Example: <stack>"
+labels: ["new example", "good first issue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        An example must use commands from a project you actually run, be 50 to 120 lines, and score 85 or more with `python3 scripts/check_agents.py examples/<stack>/AGENTS.md`. See CONTRIBUTING.md.
+  - type: input
+    id: stack
+    attributes:
+      label: Stack
+      description: Framework, language, package manager and test runner.
+      placeholder: Rails 8, Ruby 3.3, Bundler, RSpec
+    validations:
+      required: true
+  - type: textarea
+    id: commands
+    attributes:
+      label: Real commands
+      description: Install, lint, test and run-one-test commands from a project you run.
+      render: bash
+    validations:
+      required: true
+  - type: checkboxes
+    id: will-do
+    attributes:
+      label: Contribution
+      options:
+        - label: I would like to open the pull request myself.

@@ -1,0 +1,14 @@
+# pre-commit hooks for AGENTS.md. Usage: see "Run it before every commit" in README.md.
+- id: agents-md
+  name: AGENTS.md score (report only)
+  description: Print the AGENTS.md score, fix hints and repo match. Never blocks the commit.
+  entry: check-agents --repo . --min 0
+  language: python
+  files: (^|/)AGENTS\.md$
+  verbose: true
+- id: agents-md-strict
+  name: AGENTS.md score (blocks below 70)
+  description: Fail the commit when an AGENTS.md scores below 70. Pass --min N in args to change the bar.
+  entry: check-agents --repo .
+  language: python
+  files: (^|/)AGENTS\.md$

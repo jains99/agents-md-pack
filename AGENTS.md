@@ -34,6 +34,9 @@ The page loads `scripts/check_agents.py` from the default branch on raw.githubus
 - `scripts/build_leaderboard.py` scores the root AGENTS.md of the most-starred repos. A weekly workflow runs it.
 - `docs/leaderboard.html` renders `docs/leaderboard.json`. `docs/badge/<owner>/<repo>.json` are shields.io endpoint badges.
 - `SCORECARD.md` scores of third-party files at pinned commits.
+- `skills/agents-md/SKILL.md` an agent skill for `npx skills add`. It fetches templates and the linter from `main`; never copy them into the skill.
+- `.pre-commit-hooks.yaml` and `pyproject.toml` make the linter a pre-commit hook and a `check-agents` command.
+- `.github/ISSUE_TEMPLATE/` forms for new stack examples and leaderboard corrections.
 
 ## Testing
 
