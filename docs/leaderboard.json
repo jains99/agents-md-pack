@@ -1,6 +1,6 @@
 {
- "pinned": 0,
- "generated_at": "2026-12-12T03:23Z",
+ "pinned": 200,
+ "generated_at": "2026-12-12T04:02Z",
  "scanned": 1000,
  "found": 369,
  "listed": 200,
@@ -10,35 +10,63 @@
  "repos": [
   {
    "repo": "infiniflow/ragflow",
-   "stars": 95454,
+   "stars": 95457,
    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-   "sha": null,
+   "sha": "fd3ad51bc307a177ad13fe66a9a89d2f899e353d",
    "branch": "main",
    "score": 95,
    "lines": 173,
    "symlink_to": null,
    "missing": [
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 21: `release-python.yml` does not exist in the repo",
+    "line 21: `sep-tests.yml` does not exist in the repo",
+    "line 57: `download_dev_deps.py` does not exist in the repo",
+    "line 57: `download_deps.py` does not exist in the repo",
+    "line 69: `stub.go` does not exist in the repo",
+    "line 74: `web/src/ee` does not exist in the repo",
+    "line 79: `_stub.go` does not exist in the repo",
+    "line 82: `cmd/ui_desktop.go` does not exist in the repo",
+    "line 82: `cmd/ui_default.go` does not exist in the repo",
+    "line 154: `npm` command, but there is no package.json at the repo root"
    ]
   },
   {
    "repo": "tw93/Mole",
    "stars": 77876,
    "description": "\ud83d\udc39 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
-   "sha": null,
+   "sha": "52eef2ba3727f45cc68a050f9d2fa3f011000cc3",
    "branch": "main",
    "score": 95,
    "lines": 155,
    "symlink_to": null,
    "missing": [
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 3: `CLAUDE.md` does not exist in the repo",
+    "line 79: `timeouts.sh` does not exist in the repo",
+    "line 80: `app_protection.sh` does not exist in the repo",
+    "line 83: `audit_bundle_drift.sh` does not exist in the repo",
+    "line 83: `audit_function_duplication.py` does not exist in the repo",
+    "line 83: `check.sh` does not exist in the repo",
+    "line 83: `audit_destructive_sinks.py` does not exist in the repo",
+    "line 83: `audit_bats_assertions.py` does not exist in the repo",
+    "line 83: `audit_timeout_status.py` does not exist in the repo",
+    "line 83: `audit_skill_commands.py` does not exist in the repo",
+    "line 83: `check_source_bans.py` does not exist in the repo",
+    "line 83: `check_guidance_budget.py` does not exist in the repo",
+    "line 129: `WORKLOG.md` does not exist in the repo",
+    "line 143: `release.yml` does not exist in the repo"
    ]
   },
   {
    "repo": "deepseek-ai/deepseek-harness",
-   "stars": 293621,
+   "stars": 293627,
    "description": "DeepSeek Harness: Everything is a Plugin.",
-   "sha": null,
+   "sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90",
    "branch": "master",
    "score": 90,
    "lines": 192,
@@ -46,13 +74,17 @@
    "missing": [
     "no scope line or scope heading",
     "long: 192 lines (over 180 misses the length points)"
+   ],
+   "stale": [
+    "line 138: `.ts` does not exist in the repo",
+    "line 138: `cordis.yml` does not exist in the repo"
    ]
   },
   {
    "repo": "microsoft/PowerToys",
-   "stars": 142119,
+   "stars": 142120,
    "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
-   "sha": null,
+   "sha": "13ce65c1e76bf32f82c92095f1dbbade47567526",
    "branch": "main",
    "score": 90,
    "lines": 198,
@@ -60,13 +92,14 @@
    "missing": [
     "no scope line or scope heading",
     "long: 198 lines (over 180 misses the length points)"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "ruvnet/RuView",
-   "stars": 107066,
+   "stars": 107068,
    "description": "\u03c0 RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection \u2014 all without a sin",
-   "sha": null,
+   "sha": "ac573401e290f894bae13bf01d4b7cbda71b5995",
    "branch": "main",
    "score": 90,
    "lines": 215,
@@ -74,13 +107,17 @@
    "missing": [
     "no scope line or scope heading",
     "long: 215 lines (over 180 misses the length points)"
+   ],
+   "stale": [
+    "line 126: `npm` command, but there is no package.json at the repo root",
+    "line 128: runs `flywheel/run.mjs`, which does not exist"
    ]
   },
   {
    "repo": "2dust/v2rayNG",
    "stars": 67567,
    "description": "A V2Ray client for Android, support Xray core and v2fly core",
-   "sha": null,
+   "sha": "ea08ab06671a72de70b3c915d512e7ff06de1f44",
    "branch": "master",
    "score": 90,
    "lines": 188,
@@ -88,13 +125,24 @@
    "missing": [
     "fewer than four commands listed",
     "long: 188 lines (over 180 misses the length points)"
+   ],
+   "stale": [
+    "line 11: `core/CoreServiceManager.kt` does not exist in the repo",
+    "line 12: `core/LauncherManager.kt` does not exist in the repo",
+    "line 12: `contracts/ServiceControl.kt` does not exist in the repo",
+    "line 13: `contracts/Tun2SocksControl.kt` does not exist in the repo",
+    "line 13: `handler/NotificationManager.kt` does not exist in the repo",
+    "line 14: `helper/MessageHelper.kt` does not exist in the repo",
+    "line 14: `helper/NotificationHelper.kt` does not exist in the repo",
+    "line 15: `V2rayNG/app/src/main/java/com/v2ray/ang/ui/AGENTS.md` does not exist in the repo",
+    "line 179: `libs.versions.toml` does not exist in the repo"
    ]
   },
   {
    "repo": "ChrisTitusTech/winutil",
    "stars": 67567,
    "description": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
-   "sha": null,
+   "sha": "763bf3ac3984ff73f72dea562544ffd871cbc746",
    "branch": "main",
    "score": 90,
    "lines": 193,
@@ -102,13 +150,18 @@
    "missing": [
     "no scope line or scope heading",
     "long: 193 lines (over 180 misses the length points)"
+   ],
+   "stale": [
+    "line 60: `npm` command, but there is no package.json at the repo root",
+    "line 141: `code-reference/tweaks` does not exist in the repo",
+    "line 141: `code-reference/features` does not exist in the repo"
    ]
   },
   {
    "repo": "usememos/memos",
    "stars": 65045,
    "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays you",
-   "sha": null,
+   "sha": "078258001899b672b46499c14fcf47e4f353f2a2",
    "branch": "main",
    "score": 90,
    "lines": 192,
@@ -116,26 +169,44 @@
    "missing": [
     "no scope line or scope heading",
     "long: 192 lines (over 180 misses the length points)"
+   ],
+   "stale": [
+    "line 19: `.proto` does not exist in the repo",
+    "line 20: `LATEST.sql` does not exist in the repo",
+    "line 31: `BRAND.md` does not exist in the repo",
+    "line 32: `doc.go` does not exist in the repo",
+    "line 89: `connect.ts` does not exist in the repo",
+    "line 89: `auth-state.ts` does not exist in the repo",
+    "line 114: `pnpm` command, but there is no package.json at the repo root",
+    "line 137: `web/node_modules/@usememos/ui/llms.txt` does not exist in the repo",
+    "line 138: `custom-components.md` does not exist in the repo",
+    "line 154: `tests/locale-resources.test.ts` does not exist in the repo"
    ]
   },
   {
    "repo": "herdrdev/herdr",
-   "stars": 55230,
+   "stars": 55233,
    "description": "the runtime your coding agents live on",
-   "sha": null,
+   "sha": "fc0f99a5c54e40e60270c4f91c20ebaef03bb924",
    "branch": "master",
    "score": 85,
    "lines": 329,
    "symlink_to": null,
    "missing": [
     "too long: 329 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 284: `just preview`, but no `preview` target is defined",
+    "line 284: `just <commit-or-ref>`, but no `<commit-or-ref>` target is defined",
+    "line 296: `just 0.x.y`, but no `0.x.y` target is defined",
+    "line 296: `just preview-<build-id>`, but no `preview-<build-id>` target is defined"
    ]
   },
   {
    "repo": "NousResearch/hermes-agent",
-   "stars": 270740,
+   "stars": 270751,
    "description": "The agent that grows with you",
-   "sha": null,
+   "sha": "757397ca53b5e07b14cee32868bbf7bd0ad849e9",
    "branch": "main",
    "score": 80,
    "lines": 171,
@@ -143,13 +214,20 @@
    "missing": [
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 66: `apps/docs/content/en/reference/package-management.md#developer-workflow` does not exist in the repo",
+    "line 101: `backends.py` does not exist in the repo",
+    "line 101: `tool.py` does not exist in the repo",
+    "line 158: `hermes_cli/plugins` does not exist in the repo",
+    "line 163: `agent/curator` does not exist in the repo"
    ]
   },
   {
    "repo": "ultraworkers/claw-code",
    "stars": 194621,
    "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex \u2014 developed and maintained with no human intervention.",
-   "sha": null,
+   "sha": "488ee9820bc5143a66b091fc9d885cd46fb9446a",
    "branch": "main",
    "score": 80,
    "lines": 92,
@@ -157,13 +235,16 @@
    "missing": [
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 64: `assets/clawd-hero.jpeg` does not exist in the repo"
    ]
   },
   {
    "repo": "langchain-ai/langchain",
    "stars": 150674,
    "description": "The agent engineering platform.",
-   "sha": null,
+   "sha": "f2904444fb3cb8fed68116f858ccfff21c9f152f",
    "branch": "master",
    "score": 80,
    "lines": 390,
@@ -171,13 +252,24 @@
    "missing": [
     "no scope line or scope heading",
     "too long: 390 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 44: `pyproject.toml` does not exist in the repo",
+    "line 46: `uv.lock` does not exist in the repo",
+    "line 60: `make test`, but the repo root has no Makefile",
+    "line 165: `__init__.py` does not exist in the repo",
+    "line 203: `tests/unit_tests` does not exist in the repo",
+    "line 204: `tests/integration_tests` does not exist in the repo",
+    "line 269: `profile_augmentations.toml` does not exist in the repo",
+    "line 307: `_release.yml` does not exist in the repo",
+    "line 343: `integration_tests.yml` does not exist in the repo"
    ]
   },
   {
    "repo": "vercel/next.js",
-   "stars": 143995,
+   "stars": 143997,
    "description": "The React Framework",
-   "sha": null,
+   "sha": "2b11162c804dbff92b5b9e8314ff9de3a3994258",
    "branch": "canary",
    "score": 80,
    "lines": 533,
@@ -185,13 +277,39 @@
    "missing": [
     "no scope line or scope heading",
     "too long: 533 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 28: `src/cli/next-dev.ts` does not exist in the repo",
+    "line 28: `src/server/dev/next-dev-server.ts` does not exist in the repo",
+    "line 29: `src/cli/next-start.ts` does not exist in the repo",
+    "line 29: `src/server/next-server.ts` does not exist in the repo",
+    "line 30: `src/cli/next-build.ts` does not exist in the repo",
+    "line 30: `src/build/index.ts` does not exist in the repo",
+    "line 45: `README.md` does not exist in the repo",
+    "line 49: `turbopack/README.md` does not exist in the repo",
+    "line 50: `turbopack/crates/README.md` does not exist in the repo",
+    "line 263: `vercel/next.js` does not exist in the repo",
+    "line 333: `.husky/post-checkout` does not exist in the repo",
+    "line 431: `test_e2e_deploy_release.yml` does not exist in the repo",
+    "line 435: `entry-base.ts` does not exist in the repo",
+    "line 455: `pnpm` runs script `prettier`, but package.json has no such script",
+    "line 486: `config-shared.ts` does not exist in the repo",
+    "line 486: `config-schema.ts` does not exist in the repo",
+    "line 486: `define-env.ts` does not exist in the repo",
+    "line 487: `next-server.ts` does not exist in the repo",
+    "line 487: `export/worker.ts` does not exist in the repo",
+    "line 492: `app-page.ts` does not exist in the repo",
+    "line 506: `packages/next-swc/native` does not exist in the repo",
+    "line 527: runs `require.resolve('turbo/package.json`, which does not exist",
+    "line 529: `docs/README.md` does not exist in the repo",
+    "line 531: `crates/turborepo-cli/src/cli/agent_guidance.rs` does not exist in the repo"
    ]
   },
   {
    "repo": "ggml-org/llama.cpp",
-   "stars": 138854,
+   "stars": 138856,
    "description": "LLM inference in C/C++",
-   "sha": null,
+   "sha": "a48159cd9903ccaaa585f393ec086a0a921d89b5",
    "branch": "master",
    "score": 80,
    "lines": 250,
@@ -199,13 +317,14 @@
    "missing": [
     "no scope line or scope heading",
     "too long: 250 lines (agents will skim or truncate it)"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "pbakaus/impeccable",
-   "stars": 125488,
+   "stars": 125501,
    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-   "sha": null,
+   "sha": "b1f13fb119aae2a19c84545bc2f57d71c6cd2a20",
    "branch": "main",
    "score": 80,
    "lines": 117,
@@ -213,13 +332,26 @@
    "missing": [
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 9: `SKILL.src.md` does not exist in the repo",
+    "line 9: `command-metadata.json` does not exist in the repo",
+    "line 46: `SKILL.md` does not exist in the repo",
+    "line 46: `.js` does not exist in the repo",
+    "line 46: `.mjs` does not exist in the repo",
+    "line 56: `skill/scripts/live-browser` does not exist in the repo",
+    "line 60: `init.md` does not exist in the repo",
+    "line 60: `document.md` does not exist in the repo",
+    "line 60: `new-work.md` does not exist in the repo",
+    "line 105: `AI_PR_NOTICE.txt` does not exist in the repo",
+    "line 113: `bun` runs script `release:<skill`, but package.json has no such script"
    ]
   },
   {
    "repo": "microsoft/generative-ai-for-beginners",
-   "stars": 125234,
+   "stars": 125235,
    "description": "21 Lessons, Get Started Building with Generative AI ",
-   "sha": null,
+   "sha": "0402ad36af1378cd1d226750e69ae3e5d27d4a36",
    "branch": "main",
    "score": 80,
    "lines": 343,
@@ -227,13 +359,18 @@
    "missing": [
     "no scope line or scope heading",
     "too long: 343 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 114: runs `aoai-app.py`, which does not exist",
+    "line 124: `npm` runs script `build`, but package.json has no such script",
+    "line 158: `tsconfig.json` does not exist in the repo"
    ]
   },
   {
    "repo": "microsoft/TypeScript",
    "stars": 112063,
    "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
-   "sha": null,
+   "sha": "9cb19ed126c7a88004cb64ef52b2ecbf26f56b42",
    "branch": "main",
    "score": 80,
    "lines": 164,
@@ -241,13 +378,14 @@
    "missing": [
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": null
   },
   {
    "repo": "microsoft/ML-For-Beginners",
-   "stars": 92747,
+   "stars": 92748,
    "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
-   "sha": null,
+   "sha": "f95d1c7f4b6087d1bd5e6c84e715a00e8dafa57f",
    "branch": "main",
    "score": 80,
    "lines": 331,
@@ -255,13 +393,22 @@
    "missing": [
     "no scope line or scope heading",
     "too long: 331 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 36: `assignment.md` does not exist in the repo",
+    "line 62: `solution/R` does not exist in the repo",
+    "line 123: `npm` runs script `serve`, but package.json has no such script",
+    "line 127: `npm` runs script `build`, but package.json has no such script",
+    "line 130: `npm` runs script `lint`, but package.json has no such script",
+    "line 189: `.github/workflows/azure-static-web-apps-` does not exist in the repo",
+    "line 207: `.github/workflows/co-op-translator.yml` does not exist in the repo"
    ]
   },
   {
    "repo": "mermaid-js/mermaid",
    "stars": 91417,
    "description": "Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown",
-   "sha": null,
+   "sha": "37aed1afb1cba9288486adfc4e586b4785714bb1",
    "branch": "develop",
    "score": 80,
    "lines": 166,
@@ -269,13 +416,24 @@
    "missing": [
     "no heading saying what this repo is",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 50: `core/src/svg/types.ts` does not exist in the repo",
+    "line 51: `packages/plugin-` does not exist in the repo",
+    "line 86: `pnpm` runs script `vitest`, but package.json has no such script",
+    "line 90: `pnpm` runs script `eslint`, but package.json has no such script",
+    "line 93: `pie-layout-literals.spec.ts` does not exist in the repo",
+    "line 95: `pnpm` runs script `prettier`, but package.json has no such script",
+    "line 96: `workspace.yaml` does not exist in the repo",
+    "line 122: `visual-nightly.yml` does not exist in the repo",
+    "line 154: `pnpm` runs script `changeset`, but package.json has no such script"
    ]
   },
   {
    "repo": "microsoft/ai-agents-for-beginners",
-   "stars": 82876,
+   "stars": 82878,
    "description": "18 Lessons to Get Started Building AI Agents",
-   "sha": null,
+   "sha": "50ed8a361f51bbb9cce3cc70814b048e66a4d568",
    "branch": "main",
    "score": 80,
    "lines": 314,
@@ -283,13 +441,14 @@
    "missing": [
     "no scope line or scope heading",
     "too long: 314 lines (agents will skim or truncate it)"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "netdata/netdata",
    "stars": 81869,
    "description": "Full-stack observability \u00b7 Metrics \u00b7 Logs \u00b7 Traces \u00b7 Flows \u00b7 Topology \u00b7 Infrastructure \u00b7 APM \u00b7 NPM \u00b7 DBM \u00b7 RUM \u00b7 Synthetics \u00b7 Cloud \u00b7 AI SRE",
-   "sha": null,
+   "sha": "a3161efeec271c077a3220bcae3bff854b471da3",
    "branch": "master",
    "score": 80,
    "lines": 930,
@@ -297,13 +456,41 @@
    "missing": [
     "fewer than four commands listed",
     "too long: 930 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 129: `src/go/plugin/go.d/docs/migrate-v1-to-v2.md#chart-and-dimension-ids` does not exist in the repo",
+    "line 232: `.agents/sow/q/active` does not exist in the repo",
+    "line 233: `worktree-link.sh` does not exist in the repo",
+    "line 241: `q/active` does not exist in the repo",
+    "line 275: `.agents/sow/q/current` does not exist in the repo",
+    "line 286: `audit.sh` does not exist in the repo",
+    "line 324: `.agents/sow/q/done` does not exist in the repo",
+    "line 541: `SKILL.md` does not exist in the repo",
+    "line 551: `q/current` does not exist in the repo",
+    "line 627: `.agents/sow/specs/README.md` does not exist in the repo",
+    "line 723: `_lib.sh` does not exist in the repo",
+    "line 739: `how-tos/INDEX.md` does not exist in the repo",
+    "line 751: `config_schema.json` does not exist in the repo",
+    "line 754: `charts.yaml` does not exist in the repo",
+    "line 756: `metadata.yaml` does not exist in the repo",
+    "line 766: `profile-format.md` does not exist in the repo",
+    "line 774: `COLLECTORS.md` does not exist in the repo",
+    "line 774: `SECRETS.md` does not exist in the repo",
+    "line 774: `SERVICE-DISCOVERY.md` does not exist in the repo",
+    "line 775: `contexts.yaml` does not exist in the repo",
+    "line 800: `validate_map_schema.py` does not exist in the repo",
+    "line 801: `check-markdown.yml` does not exist in the repo",
+    "line 802: `trigger-learn-update.yml` does not exist in the repo",
+    "line 802: `ingest.yml` does not exist in the repo",
+    "line 811: `scripts/bundle-summary.sh` does not exist in the repo",
+    "line 844: `src/ai-skills` does not exist in the repo"
    ]
   },
   {
    "repo": "colbymchenry/codegraph",
-   "stars": 80079,
+   "stars": 80080,
    "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, ",
-   "sha": null,
+   "sha": "c0d1192d2d2464d136f3b4b60c8ba8d4c25a3fc9",
    "branch": "main",
    "score": 80,
    "lines": 309,
@@ -311,13 +498,107 @@
    "missing": [
     "no scope line or scope heading",
     "too long: 309 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 46: `lib/adapter.js` does not exist in the repo",
+    "line 79: `schema.sql` does not exist in the repo",
+    "line 79: `sqlite-adapter.ts` does not exist in the repo",
+    "line 80: `svelte-extractor.ts` does not exist in the repo",
+    "line 80: `vue-extractor.ts` does not exist in the repo",
+    "line 80: `liquid-extractor.ts` does not exist in the repo",
+    "line 80: `dfm-extractor.ts` does not exist in the repo",
+    "line 80: `parse-worker.ts` does not exist in the repo",
+    "line 81: `import-resolver.ts` does not exist in the repo",
+    "line 81: `path-aliases.ts` does not exist in the repo",
+    "line 81: `name-matcher.ts` does not exist in the repo",
+    "line 81: `nextjs.ts` does not exist in the repo",
+    "line 81: `route.ts` does not exist in the repo",
+    "line 81: `next-router-synthesizer.ts` does not exist in the repo",
+    "line 81: `next-proxy.ts` does not exist in the repo",
+    "line 81: `parameter-flow.ts` does not exist in the repo",
+    "line 81: `db/parameter-flow-queries.ts` does not exist in the repo",
+    "line 81: `ruby-parameter-flow.ts` does not exist in the repo",
+    "line 81: `callback-synthesizer.ts` does not exist in the repo",
+    "line 81: `cpp-template-instantiations.ts` does not exist in the repo",
+    "line 81: `tier-synthesizer.ts` does not exist in the repo",
+    "line 81: `synth-utils.ts` does not exist in the repo",
+    "line 81: `elysia.ts` does not exist in the repo",
+    "line 82: `named-symbol-flow.ts` does not exist in the repo",
+    "line 82: `dynamic-boundary-report.ts` does not exist in the repo",
+    "line 82: `type-hierarchy.ts` does not exist in the repo",
+    "line 83: `dead-code.ts` does not exist in the repo",
+    "line 83: `synthesized-hop.ts` does not exist in the repo",
+    "line 83: `file-cycles.ts` does not exist in the repo",
+    "line 87: `tools.ts` does not exist in the repo",
+    "line 87: `transport.ts` does not exist in the repo",
+    "line 87: `server-instructions.ts` does not exist in the repo",
+    "line 91: `graph/branch-guards.ts` does not exist in the repo",
+    "line 91: `api/effects.ts` does not exist in the repo",
+    "line 91: `api/route-roots.ts` does not exist in the repo",
+    "line 105: `targets/registry.ts` does not exist in the repo",
+    "line 106: `targets/types.ts` does not exist in the repo",
+    "line 106: `registry.ts` does not exist in the repo",
+    "line 107: `claude.ts` does not exist in the repo",
+    "line 107: `cursor.ts` does not exist in the repo",
+    "line 107: `codex.ts` does not exist in the repo",
+    "line 107: `opencode.ts` does not exist in the repo",
+    "line 107: `hermes.ts` does not exist in the repo",
+    "line 107: `gemini.ts` does not exist in the repo",
+    "line 107: `antigravity.ts` does not exist in the repo",
+    "line 107: `kiro.ts` does not exist in the repo",
+    "line 107: `copilot-vscode.ts` does not exist in the repo",
+    "line 107: `copilot-cli.ts` does not exist in the repo",
+    "line 107: `copilot-jetbrains.ts` does not exist in the repo",
+    "line 107: `bob.ts` does not exist in the repo",
+    "line 107: `droid.ts` does not exist in the repo",
+    "line 107: `windsurf.ts` does not exist in the repo",
+    "line 107: `qwen.ts` does not exist in the repo",
+    "line 107: `dsh.ts` does not exist in the repo",
+    "line 107: `grok.ts` does not exist in the repo",
+    "line 107: `kimi.ts` does not exist in the repo",
+    "line 107: `qoder.ts` does not exist in the repo",
+    "line 107: `pi.ts` does not exist in the repo",
+    "line 108: `targets/toml.ts` does not exist in the repo",
+    "line 109: `targets/json-config.ts` does not exist in the repo",
+    "line 110: `targets/shared.ts` does not exist in the repo",
+    "line 111: `.json` does not exist in the repo",
+    "line 112: `instructions-template.ts` does not exist in the repo",
+    "line 156: `App.tsx` does not exist in the repo",
+    "line 158: `explore-one-symbol.ts` does not exist in the repo",
+    "line 158: `explore-allocation-e2e.test.ts` does not exist in the repo",
+    "line 158: `explore-displacement-guard.test.ts` does not exist in the repo",
+    "line 158: `explore-named-sizing.test.ts` does not exist in the repo",
+    "line 158: `config-secret-redaction.test.ts` does not exist in the repo",
+    "line 160: `explore-completeness-note.test.ts` does not exist in the repo",
+    "line 164: `frameworks/react-native.ts` does not exist in the repo",
+    "line 171: `scripts/agent-eval/probe-` does not exist in the repo",
+    "line 171: `ab-new-vs-baseline.sh` does not exist in the repo",
+    "line 182: `installer-targets.test.ts` does not exist in the repo",
+    "line 183: `runner.ts` does not exist in the repo",
+    "line 183: `test-cases.ts` does not exist in the repo",
+    "line 184: `sqlite-backend.test.ts` does not exist in the repo",
+    "line 184: `node-sqlite-backend.test.ts` does not exist in the repo",
+    "line 185: `name-matcher-memo-clears.test.ts` does not exist in the repo",
+    "line 185: `sync-memo-lifetime.test.ts` does not exist in the repo",
+    "line 186: `pr19-improvements.test.ts` does not exist in the repo",
+    "line 186: `frameworks-integration.test.ts` does not exist in the repo",
+    "line 202: `resolution/synth-utils.ts` does not exist in the repo",
+    "line 202: `resolution/nodes-around.ts` does not exist in the repo",
+    "line 202: `resolution/import-lookup.ts` does not exist in the repo",
+    "line 205: `kernel-large-file-parity.test.ts` does not exist in the repo",
+    "line 233: `mcp-initialize.test.ts` does not exist in the repo",
+    "line 233: `mcp-roots.test.ts` does not exist in the repo",
+    "line 248: `src/...` does not exist in the repo",
+    "line 250: `prepare-release.mjs` does not exist in the repo",
+    "line 282: `ui-package.test.ts` does not exist in the repo",
+    "line 308: `expected.json` does not exist in the repo"
    ]
   },
   {
    "repo": "docling-project/docling",
    "stars": 71856,
    "description": "Get your documents ready for gen AI",
-   "sha": null,
+   "sha": "8020a63ab69d73335a8f2d50ff5a58f24eca3fb4",
    "branch": "main",
    "score": 80,
    "lines": 107,
@@ -325,13 +606,14 @@
    "missing": [
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "ansible/ansible",
    "stars": 71723,
    "description": "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everyt",
-   "sha": null,
+   "sha": "22fb71e0379977604b7dc213709242c87623c294",
    "branch": "devel",
    "score": 80,
    "lines": 175,
@@ -339,13 +621,14 @@
    "missing": [
     "no heading saying what this repo is",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "coollabsio/coolify",
    "stars": 68198,
    "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack a",
-   "sha": null,
+   "sha": "3d00c4a8e9f1c7c64412f47bf504544a97a142d8",
    "branch": "main",
    "score": 80,
    "lines": 630,
@@ -353,13 +636,20 @@
    "missing": [
     "no scope line or scope heading",
     "too long: 630 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 83: `service-reference.yaml` does not exist in the repo",
+    "line 83: `application-reference.yaml` does not exist in the repo",
+    "line 297: `extras-e2e.sh` does not exist in the repo",
+    "line 506: `.ai/rules` does not exist in the repo",
+    "line 506: `.ai/rules/boost` does not exist in the repo"
    ]
   },
   {
    "repo": "ayghri/i-have-adhd",
-   "stars": 66130,
+   "stars": 66132,
    "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-   "sha": null,
+   "sha": "658a9d0ff51e087300d864d8fa3569426337f997",
    "branch": "main",
    "score": 80,
    "lines": 74,
@@ -367,13 +657,18 @@
    "missing": [
     "no heading saying what this repo is",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 33: `hooks/always-on.` does not exist in the repo",
+    "line 70: `bun` runs script `scripts/check_context_compat.ts`, but package.json has no such script",
+    "line 70: uses `bun`, but the repo is locked with package-lock.json (npm)"
    ]
   },
   {
    "repo": "marktext/marktext",
    "stars": 64895,
    "description": "\ud83d\udcddA simple and elegant markdown editor, available for Linux, macOS and Windows.",
-   "sha": null,
+   "sha": "95961973c99ecb8ce2a41b6b7b295d7201c6f9b2",
    "branch": "develop",
    "score": 80,
    "lines": 301,
@@ -381,13 +676,26 @@
    "missing": [
     "no scope line or scope heading",
     "too long: 301 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 271: `ARCHITECTURE.md` does not exist in the repo",
+    "line 272: `BUILD.md` does not exist in the repo",
+    "line 273: `DEBUGGING.md` does not exist in the repo",
+    "line 274: `INTERFACE.md` does not exist in the repo",
+    "line 275: `IPC.md` does not exist in the repo",
+    "line 276: `LINUX_DEV.md` does not exist in the repo",
+    "line 277: `PERFORMANCE.md` does not exist in the repo",
+    "line 278: `RELEASE.md` does not exist in the repo",
+    "line 278: `RELEASE_HOTFIX.md` does not exist in the repo",
+    "line 287: `vitest.config.ts` does not exist in the repo",
+    "line 287: `tsconfig.base.json` does not exist in the repo"
    ]
   },
   {
    "repo": "ultralytics/ultralytics",
-   "stars": 64200,
+   "stars": 64201,
    "description": "Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 \u2014 object detection, instance segmentation, semantic segmentation, image classification, pose esti",
-   "sha": null,
+   "sha": "0330288e917017ccb2c4a48a32899ca07edc093d",
    "branch": "main",
    "score": 80,
    "lines": 100,
@@ -395,13 +703,55 @@
    "missing": [
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 39: `format.yml` does not exist in the repo",
+    "line 72: `engine/exporter.py` does not exist in the repo",
+    "line 73: `ci.yml` does not exist in the repo",
+    "line 73: `docs.yml` does not exist in the repo",
+    "line 73: `merge-main-into-prs.yml` does not exist in the repo",
+    "line 73: `publish.yml` does not exist in the repo",
+    "line 88: `engine/trainer.py` does not exist in the repo",
+    "line 88: `utils/torch_utils.py` does not exist in the repo",
+    "line 88: `utils/dist.py` does not exist in the repo",
+    "line 88: `utils/loss.py` does not exist in the repo",
+    "line 88: `utils/tal.py` does not exist in the repo",
+    "line 88: `models/utils/loss.py` does not exist in the repo",
+    "line 88: `nn/tasks.py` does not exist in the repo",
+    "line 89: `engine/validator.py` does not exist in the repo",
+    "line 89: `utils/metrics.py` does not exist in the repo",
+    "line 90: `engine/predictor.py` does not exist in the repo",
+    "line 90: `engine/results.py` does not exist in the repo",
+    "line 90: `utils/plotting.py` does not exist in the repo",
+    "line 90: `data/build.py` does not exist in the repo",
+    "line 90: `data/loaders.py` does not exist in the repo",
+    "line 90: `utils/nms.py` does not exist in the repo",
+    "line 91: `cfg/default.yaml` does not exist in the repo",
+    "line 92: `nn/modules` does not exist in the repo",
+    "line 92: `conv.py` does not exist in the repo",
+    "line 92: `block.py` does not exist in the repo",
+    "line 92: `head.py` does not exist in the repo",
+    "line 92: `transformer.py` does not exist in the repo",
+    "line 92: `nn/modules/__init__.py` does not exist in the repo",
+    "line 93: `utils/export` does not exist in the repo",
+    "line 93: `nn/backends` does not exist in the repo",
+    "line 93: `nn/backends/__init__.py` does not exist in the repo",
+    "line 94: `nn/modules/head.py` does not exist in the repo",
+    "line 94: `cfg/models` does not exist in the repo",
+    "line 95: `data/utils.py` does not exist in the repo",
+    "line 95: `data/base.py` does not exist in the repo",
+    "line 95: `data/dataset.py` does not exist in the repo",
+    "line 95: `data/augment.py` does not exist in the repo",
+    "line 95: `utils/instance.py` does not exist in the repo",
+    "line 96: `utils/downloads.py` does not exist in the repo",
+    "line 96: `utils/checks.py` does not exist in the repo"
    ]
   },
   {
    "repo": "pathwaycom/pathway",
    "stars": 61899,
    "description": "Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG.",
-   "sha": null,
+   "sha": "900a1c1b08ef20a0437ee4cab4c1c3cd733c307a",
    "branch": "main",
    "score": 80,
    "lines": 523,
@@ -409,13 +759,21 @@
    "missing": [
     "no scope line or scope heading",
     "too long: 523 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 67: `internals/graph_runner` does not exist in the repo",
+    "line 76: `python_api.rs` does not exist in the repo",
+    "line 280: `pathway/tests/utils.py` does not exist in the repo",
+    "line 309: `main.rs` does not exist in the repo",
+    "line 319: `readme.md` does not exist in the repo",
+    "line 415: `article.py` does not exist in the repo"
    ]
   },
   {
    "repo": "rclone/rclone",
    "stars": 61714,
    "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azur",
-   "sha": null,
+   "sha": "ef60470c51e7256375de14f0cf7276f2b32e230a",
    "branch": "master",
    "score": 80,
    "lines": 136,
@@ -423,13 +781,24 @@
    "missing": [
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 21: `file.go` does not exist in the repo",
+    "line 21: `file_test.go` does not exist in the repo",
+    "line 21: `file_internal_test.go` does not exist in the repo",
+    "line 21: `file_feature_test.go` does not exist in the repo",
+    "line 80: `s3.go` does not exist in the repo",
+    "line 80: `fs.go` does not exist in the repo",
+    "line 80: `object.go` does not exist in the repo",
+    "line 81: `api/types.go` does not exist in the repo",
+    "line 82: `s3_test.go` does not exist in the repo"
    ]
   },
   {
    "repo": "MemPalace/mempalace",
    "stars": 60915,
    "description": "The best-benchmarked open-source AI memory system. And it's free.",
-   "sha": null,
+   "sha": "4b446e965a3bcac02bc6416a7b437e486453f2af",
    "branch": "develop",
    "score": 80,
    "lines": 136,
@@ -437,13 +806,20 @@
    "missing": [
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 17: `dialect.py` does not exist in the repo",
+    "line 103: `tests/test_` does not exist in the repo",
+    "line 130: `mempalace/mcp_server/tools_` does not exist in the repo",
+    "line 131: `mempalace/cli/cmd_` does not exist in the repo",
+    "line 134: `backends/__init__.py` does not exist in the repo"
    ]
   },
   {
    "repo": "multica-ai/multica",
-   "stars": 60177,
+   "stars": 60181,
    "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
-   "sha": null,
+   "sha": "d6acf71909f4e7c69940141542e98b601f2d87a9",
    "branch": "main",
    "score": 80,
    "lines": 65,
@@ -451,13 +827,17 @@
    "missing": [
     "no fenced block with commands",
     "fewer than four commands listed"
+   ],
+   "stale": [
+    "line 17: `apps/docs/content/docs/developers/conventions` does not exist in the repo",
+    "line 55: `.test.ts` does not exist in the repo"
    ]
   },
   {
    "repo": "aaif-goose/goose",
-   "stars": 57555,
+   "stars": 57556,
    "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
-   "sha": null,
+   "sha": "b87aff279222ebf269f228651120043023c749bf",
    "branch": "main",
    "score": 80,
    "lines": 132,
@@ -465,13 +845,17 @@
    "missing": [
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 21: `server.json` does not exist in the repo",
+    "line 105: `ui/desktop/src/api` does not exist in the repo"
    ]
   },
   {
    "repo": "n8n-io/n8n",
-   "stars": 213886,
+   "stars": 213888,
    "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integ",
-   "sha": null,
+   "sha": "51a1e384065dee75257fb14c660a43f416024f45",
    "branch": "master",
    "score": 75,
    "lines": 546,
@@ -480,13 +864,21 @@
     "no scope line or scope heading",
     "too long: 546 lines (agents will skim or truncate it)",
     "vague rule: \"best practices\" (line 237)"
+   ],
+   "stale": [
+    "line 284: `oauth-token.service.ts` does not exist in the repo",
+    "line 326: `index.ts` does not exist in the repo",
+    "line 332: `modules.manifest.ts` does not exist in the repo",
+    "line 391: `base.ts` does not exist in the repo",
+    "line 394: `diff.mjs` does not exist in the repo",
+    "line 418: `encryption-boundary.ts` does not exist in the repo"
    ]
   },
   {
    "repo": "avelino/awesome-go",
-   "stars": 199064,
+   "stars": 199066,
    "description": "A curated list of awesome Go frameworks, libraries and software",
-   "sha": null,
+   "sha": "7ab0e53fd037e8c6c03958d4be7072f5324841ef",
    "branch": "main",
    "score": 75,
    "lines": 54,
@@ -495,13 +887,20 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 42: `tests.yaml` does not exist in the repo",
+    "line 43: `pr-quality-check.yaml` does not exist in the repo",
+    "line 44: `pr-quality-report.yaml` does not exist in the repo",
+    "line 45: `run-check.yaml` does not exist in the repo",
+    "line 46: `site-deploy.yaml` does not exist in the repo"
    ]
   },
   {
    "repo": "koala73/worldmonitor",
-   "stars": 93011,
+   "stars": 93025,
    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, ",
-   "sha": null,
+   "sha": "762e1ae8cfd4a7d46bf3bcb159a4f9144a80a0d8",
    "branch": "main",
    "score": 75,
    "lines": 125,
@@ -510,13 +909,14 @@
     "no heading saying what this repo is",
     "fewer than four commands listed",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "lobehub/lobehub",
    "stars": 86608,
    "description": "\ud83e\udd2f LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better e",
-   "sha": null,
+   "sha": "44d8b620381ebf2cde95c9600171e7866ffdde38",
    "branch": "canary",
    "score": 75,
    "lines": 201,
@@ -525,13 +925,26 @@
     "no heading saying what this repo is",
     "no scope line or scope heading",
     "long: 201 lines (over 180 misses the length points)"
+   ],
+   "stale": [
+    "line 18: `bun` runs script `apps/cli/src/index.ts`, but package.json has no such script",
+    "line 27: `src/app/(backend` does not exist in the repo",
+    "line 29: `src/server` does not exist in the repo",
+    "line 35: `desktopRouter.sync.test.tsx` does not exist in the repo",
+    "line 103: `agent.ts` does not exist in the repo",
+    "line 103: `auth.ts` does not exist in the repo",
+    "line 138: `product.md` does not exist in the repo",
+    "line 149: `SKILL.md` does not exist in the repo",
+    "line 177: `components.md` does not exist in the repo",
+    "line 178: `learnings/LOG.md` does not exist in the repo",
+    "line 186: runs `tests/run.mjs`, which does not exist"
    ]
   },
   {
    "repo": "mvanhorn/last30days-skill",
-   "stars": 83594,
+   "stars": 83597,
    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ source",
-   "sha": null,
+   "sha": "3c8e96b510eff2d42de2b87468ea3210670a10b9",
    "branch": "main",
    "score": 75,
    "lines": 119,
@@ -540,13 +953,25 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "vague rule: \"best practices\" (line 10)"
+   ],
+   "stale": [
+    "line 23: runs `scripts/last30days.py`, which does not exist",
+    "line 51: `sync-engine.sh` does not exist in the repo",
+    "line 58: `SKILL.md` does not exist in the repo",
+    "line 58: `changelog-guard.yml` does not exist in the repo",
+    "line 60: `release.yml` does not exist in the repo",
+    "line 64: `lib/__init__.py` does not exist in the repo",
+    "line 70: `references/setup-wizard.md` does not exist in the repo",
+    "line 76: `references/reddit-session.md` does not exist in the repo",
+    "line 81: `lib/report_checklist.py` does not exist in the repo",
+    "line 119: `BETA.md` does not exist in the repo"
    ]
   },
   {
    "repo": "grafana/grafana",
-   "stars": 78531,
+   "stars": 78530,
    "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Promet",
-   "sha": null,
+   "sha": "d7c37f0bb06361a4834cdbdea0fdc27f4cad8cf7",
    "branch": "main",
    "score": 75,
    "lines": 190,
@@ -555,13 +980,17 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "long: 190 lines (over 180 misses the length points)"
+   ],
+   "stale": [
+    "line 119: `wire.go` does not exist in the repo",
+    "line 178: `grafana-enterprise/AGENTS.md` does not exist in the repo"
    ]
   },
   {
    "repo": "coreyhaines31/marketingskills",
-   "stars": 65833,
+   "stars": 65837,
    "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-   "sha": null,
+   "sha": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
    "branch": "main",
    "score": 75,
    "lines": 293,
@@ -570,13 +999,17 @@
     "no scope line or scope heading",
     "too long: 293 lines (agents will skim or truncate it)",
     "vague rule: \"best practices\" (line 147)"
+   ],
+   "stale": [
+    "line 121: `SKILL.md` does not exist in the repo",
+    "line 185: `docs/description` does not exist in the repo"
    ]
   },
   {
    "repo": "tw93/Pake",
    "stars": 64400,
    "description": "Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.",
-   "sha": null,
+   "sha": "c71382688cb2559e5ba66ac6bf8c5e27da3ca6f2",
    "branch": "main",
    "score": 75,
    "lines": 141,
@@ -585,13 +1018,22 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 16: `src/app` does not exist in the repo",
+    "line 16: `src/inject` does not exist in the repo",
+    "line 18: `cli-usage.md` does not exist in the repo",
+    "line 18: `advanced-usage.md` does not exist in the repo",
+    "line 18: `faq.md` does not exist in the repo",
+    "line 49: `quality-and-test.yml` does not exist in the repo",
+    "line 106: uses `npm`, but the repo is locked with pnpm-lock.yaml (pnpm)"
    ]
   },
   {
    "repo": "rustdesk/rustdesk",
-   "stars": 134712,
+   "stars": 134720,
    "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-   "sha": null,
+   "sha": "64031c98c18d72e9cd6f1be7cfa22dae2ebd2234",
    "branch": "master",
    "score": 70,
    "lines": 248,
@@ -599,13 +1041,25 @@
    "missing": [
     "no done/verify/validation section",
     "too long: 248 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 81: `flutter/lib/generated_bridge.dart` does not exist in the repo",
+    "line 94: `flutter/web/js` does not exist in the repo",
+    "line 99: `flutter/web/js/src` does not exist in the repo",
+    "line 205: `RustDesk.toml` does not exist in the repo",
+    "line 205: `RustDesk2.toml` does not exist in the repo",
+    "line 223: `template.rs` does not exist in the repo",
+    "line 224: `en.rs` does not exist in the repo",
+    "line 225: `de.rs` does not exist in the repo",
+    "line 225: `fr.rs` does not exist in the repo",
+    "line 226: `it.rs` does not exist in the repo"
    ]
   },
   {
    "repo": "paperclipai/paperclip",
-   "stars": 121182,
+   "stars": 121185,
    "description": "The open-source app everyone uses to manage agents at work",
-   "sha": null,
+   "sha": "dcdccc1b058f3ef17916ab54f1f3632b88def9ea",
    "branch": "master",
    "score": 70,
    "lines": 222,
@@ -613,13 +1067,16 @@
    "missing": [
     "no heading saying what this repo is",
     "too long: 222 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 66: `YYYY-MM-DD-slug.md` does not exist in the repo"
    ]
   },
   {
    "repo": "nexu-io/open-design",
-   "stars": 111979,
+   "stars": 111984,
    "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, present",
-   "sha": null,
+   "sha": "5898d2fe6b4fe3696dac5b813a52a2ddeabbff45",
    "branch": "main",
    "score": 70,
    "lines": 504,
@@ -627,13 +1084,60 @@
    "missing": [
     "no heading saying what this repo is",
     "too long: 504 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 20: `DESIGN.md` does not exist in the repo",
+    "line 21: `apps/nextjs` does not exist in the repo",
+    "line 38: `packages/shared` does not exist in the repo",
+    "line 38: `apps/landing-page` does not exist in the repo",
+    "line 60: uses `npm`, but the repo is locked with pnpm-lock.yaml (pnpm)",
+    "line 67: `pnpm` runs script `dev`, but package.json has no such script",
+    "line 67: `pnpm` runs script `dev:all`, but package.json has no such script",
+    "line 67: `pnpm` runs script `daemon`, but package.json has no such script",
+    "line 67: `pnpm` runs script `preview`, but package.json has no such script",
+    "line 122: `media-config.json` does not exist in the repo",
+    "line 149: `pnpm` runs script `build`, but package.json has no such script",
+    "line 149: `pnpm` runs script `test`, but package.json has no such script",
+    "line 158: `ci.yml` does not exist in the repo",
+    "line 159: `comment.atom.yml` does not exist in the repo",
+    "line 159: `autofix.atom.yml` does not exist in the repo",
+    "line 159: `report.atom.yml` does not exist in the repo",
+    "line 161: `foo.comment.atom.yml` does not exist in the repo",
+    "line 161: `bar.autofix.atom.yml` does not exist in the repo",
+    "line 230: `release-prerelease.yml` does not exist in the repo",
+    "line 230: `notify-release-feishu.yml` does not exist in the repo",
+    "line 237: `release-prerelease-tests.yml` does not exist in the repo",
+    "line 238: `release-prerelease-smoke.yml` does not exist in the repo",
+    "line 239: `release-prerelease-card.yml` does not exist in the repo",
+    "line 241: `feishu-app.ts` does not exist in the repo",
+    "line 243: `notify-daily-feishu.yml` does not exist in the repo",
+    "line 256: `.ts` does not exist in the repo",
+    "line 257: `.js` does not exist in the repo",
+    "line 257: `.mjs` does not exist in the repo",
+    "line 257: `.cjs` does not exist in the repo",
+    "line 318: `pnpm` runs script `tools-pr`, but package.json has no such script",
+    "line 320: `tools/pr` does not exist in the repo",
+    "line 337: `claude-stream.ts` does not exist in the repo",
+    "line 351: `AssistantMessage.tsx` does not exist in the repo",
+    "line 352: `discovery.ts` does not exist in the repo",
+    "line 357: `FileViewer.tsx` does not exist in the repo",
+    "line 358: `components/chat/ExecutionShell.tsx` does not exist in the repo",
+    "line 358: `ChatPane.tsx` does not exist in the repo",
+    "line 359: `components/chat/PlanPill.tsx` does not exist in the repo",
+    "line 359: `runtime/chat/plan-pill.ts` does not exist in the repo",
+    "line 369: `styles/viewer` does not exist in the repo",
+    "line 369: `styles/workspace` does not exist in the repo",
+    "line 370: `Component.module.css` does not exist in the repo",
+    "line 385: `types.ts` does not exist in the repo",
+    "line 402: `json-event-stream.ts` does not exist in the repo",
+    "line 402: `qoder-stream.ts` does not exist in the repo"
    ]
   },
   {
    "repo": "zed-industries/zed",
-   "stars": 96643,
+   "stars": 96645,
    "description": "Code at the speed of thought \u2013 Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
-   "sha": null,
+   "sha": "3eac46f51dbe8de1931d2d6a617278879551c5fd",
    "branch": "main",
    "score": 70,
    "lines": 186,
@@ -643,13 +1147,21 @@
     "no scope line or scope heading",
     "long: 186 lines (over 180 misses the length points)",
     "vague rule: \"be careful\" (line 7)"
+   ],
+   "stale": [
+    "line 14: `mod.rs` does not exist in the repo",
+    "line 14: `src/some_module.rs` does not exist in the repo",
+    "line 14: `src/some_module/mod.rs` does not exist in the repo",
+    "line 15: `lib.rs` does not exist in the repo",
+    "line 15: `gpui.rs` does not exist in the repo",
+    "line 15: `main.rs` does not exist in the repo"
    ]
   },
   {
    "repo": "nvm-sh/nvm",
    "stars": 96318,
    "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-   "sha": null,
+   "sha": "94999796b28c6e512e026ea7c030d45fbad337b9",
    "branch": "master",
    "score": 70,
    "lines": 471,
@@ -659,13 +1171,20 @@
     "too long: 471 lines (agents will skim or truncate it)",
     "vague rule: \"best practices\" (line 382)",
     "vague rule: \"be careful\" (line 422)"
+   ],
+   "stale": [
+    "line 191: `make test-sh`, but no `test-sh` target is defined",
+    "line 192: `make test-bash`, but no `test-bash` target is defined",
+    "line 193: `make test-dash`, but no `test-dash` target is defined",
+    "line 194: `make test-zsh`, but no `test-zsh` target is defined",
+    "line 318: `.travis.yml` does not exist in the repo"
    ]
   },
   {
    "repo": "career-ops-hq/career-ops",
-   "stars": 88016,
+   "stars": 88020,
    "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly",
-   "sha": null,
+   "sha": "3f8970ac1b7c2abf40572a1469d86fc28a64eecb",
    "branch": "main",
    "score": 70,
    "lines": 273,
@@ -673,13 +1192,18 @@
    "missing": [
     "no heading saying what this repo is",
     "too long: 273 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 32: `story-bank.md` does not exist in the repo",
+    "line 50: `MEMORY.md` does not exist in the repo",
+    "line 251: `.mjs` does not exist in the repo"
    ]
   },
   {
    "repo": "apache/superset",
    "stars": 75889,
    "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
-   "sha": null,
+   "sha": "f7ada19d0d9decea79a6851fc4d177baca4146e3",
    "branch": "master",
    "score": 70,
    "lines": 335,
@@ -689,13 +1213,18 @@
     "too long: 335 lines (agents will skim or truncate it)",
     "vague rule: \"best practices\" (line 42)",
     "vague rule: \"best practices\" (line 255)"
+   ],
+   "stale": [
+    "line 100: `wiki-labeler.yml` does not exist in the repo",
+    "line 219: `npm` command, but there is no package.json at the repo root",
+    "line 314: `YYYY-MM-DD_HH-MM_hash_description.py` does not exist in the repo"
    ]
   },
   {
    "repo": "thedaviddias/Front-End-Checklist",
    "stars": 74984,
    "description": "\ud83d\uddc2 The essential checklist for modern web development, for humans and AI agents",
-   "sha": null,
+   "sha": "4bab469fa87246679a299596e619e730a174e1f9",
    "branch": "main",
    "score": 70,
    "lines": 330,
@@ -705,13 +1234,20 @@
     "too long: 330 lines (agents will skim or truncate it)",
     "vague rule: \"best practices\" (line 141)",
     "vague rule: \"best practices\" (line 203)"
+   ],
+   "stale": [
+    "line 266: `server.ts` does not exist in the repo",
+    "line 301: `brand-icons.tsx` does not exist in the repo",
+    "line 301: `icons.ts` does not exist in the repo",
+    "line 325: runs `require.resolve('turbo/package.json`, which does not exist",
+    "line 329: `crates/turborepo-cli/src/cli/agent_guidance.rs` does not exist in the repo"
    ]
   },
   {
    "repo": "affaan-m/ECC",
-   "stars": 321403,
+   "stars": 321415,
    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Code",
-   "sha": null,
+   "sha": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
    "branch": "main",
    "score": 65,
    "lines": 223,
@@ -720,13 +1256,14 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "too long: 223 lines (agents will skim or truncate it)"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "anomalyco/opencode",
-   "stars": 232533,
+   "stars": 232537,
    "description": "The open source coding agent.",
-   "sha": null,
+   "sha": "44338bd4487e4ac61694d669d70398fc34074d15",
    "branch": "dev",
    "score": 65,
    "lines": 231,
@@ -735,13 +1272,17 @@
     "no heading saying what this repo is",
     "no scope line or scope heading",
     "too long: 231 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 1: `bun` runs script `generate`, but package.json has no such script",
+    "line 22: `index.tsx` does not exist in the repo"
    ]
   },
   {
    "repo": "f/prompts.chat",
    "stars": 179864,
    "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source \u2014 self-host for your organizat",
-   "sha": null,
+   "sha": "38fd8a9bf209f16a90cfe988a0e1905a2d0cf110",
    "branch": "main",
    "score": 65,
    "lines": 268,
@@ -750,13 +1291,23 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "too long: 268 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 99: `kebab-case.tsx` does not exist in the repo",
+    "line 99: `camelCase.ts` does not exist in the repo",
+    "line 166: `credentials.ts` does not exist in the repo",
+    "line 167: `github.ts` does not exist in the repo",
+    "line 168: `google.ts` does not exist in the repo",
+    "line 169: `azure.ts` does not exist in the repo",
+    "line 172: `url.ts` does not exist in the repo",
+    "line 173: `s3.ts` does not exist in the repo"
    ]
   },
   {
    "repo": "garrytan/gstack",
-   "stars": 143647,
+   "stars": 143654,
    "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and ot",
-   "sha": null,
+   "sha": "4ca9346f807fd1c8c60c7c94baf87bce195cfa62",
    "branch": "main",
    "score": 65,
    "lines": 278,
@@ -765,13 +1316,18 @@
     "no heading saying what this repo is",
     "no scope line or scope heading",
     "too long: 278 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 192: `docs/TESTING_INTERNALS.md#flaky-reruns` does not exist in the repo",
+    "line 271: `server.ts` does not exist in the repo",
+    "line 272: `claude-pty-runner.ts` does not exist in the repo"
    ]
   },
   {
    "repo": "kubernetes/kubernetes",
    "stars": 128883,
    "description": "Production-Grade Container Scheduling and Management",
-   "sha": null,
+   "sha": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210",
    "branch": "master",
    "score": 65,
    "lines": 39,
@@ -780,13 +1336,22 @@
     "no heading saying what this repo is",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 11: `make update`, but no `update` target is defined",
+    "line 11: `generated.pb.go` does not exist in the repo",
+    "line 14: `.go` does not exist in the repo",
+    "line 28: `make help`, but no `help` target is defined",
+    "line 31: `make test`, but no `test` target is defined",
+    "line 32: `make test-integration`, but no `test-integration` target is defined",
+    "line 33: `make verify`, but no `verify` target is defined"
    ]
   },
   {
    "repo": "JuliusBrussee/caveman",
-   "stars": 126237,
+   "stars": 126241,
    "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original reco",
-   "sha": null,
+   "sha": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
    "branch": "main",
    "score": 65,
    "lines": 141,
@@ -795,13 +1360,26 @@
     "no heading saying what this repo is",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 15: `compile.mjs` does not exist in the repo",
+    "line 16: `.toml` does not exist in the repo",
+    "line 16: `caveman-init.md` does not exist in the repo",
+    "line 18: `install.js` does not exist in the repo",
+    "line 73: `.md` does not exist in the repo",
+    "line 74: `plugin.json` does not exist in the repo",
+    "line 81: `caveman-config.js` does not exist in the repo",
+    "line 83: `settings.json` does not exist in the repo",
+    "line 101: uses `npm`, but the repo is locked with pnpm-lock.yaml (pnpm)",
+    "line 111: `verify_repo.py` does not exist in the repo",
+    "line 124: `sync-skill.yml` does not exist in the repo"
    ]
   },
   {
    "repo": "browser-use/browser-use",
-   "stars": 123262,
+   "stars": 123268,
    "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
-   "sha": null,
+   "sha": "b9e14693e63f32154d30ba1959d7f83ac35800ab",
    "branch": "main",
    "score": 65,
    "lines": 50,
@@ -810,13 +1388,14 @@
     "no heading saying what this repo is",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "mrdoob/three.js",
    "stars": 120918,
    "description": "JavaScript 3D Library.",
-   "sha": null,
+   "sha": "540bf9f0ec6c373477560b5d8dff2c91fae65b63",
    "branch": "dev",
    "score": 65,
    "lines": 43,
@@ -825,13 +1404,14 @@
     "no heading saying what this repo is",
     "no fenced block with commands",
     "fewer than four commands listed"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "supabase/supabase",
    "stars": 115906,
    "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
-   "sha": null,
+   "sha": "6cf74b7e208c3682e80d6fc0046357675a48177d",
    "branch": "master",
    "score": 65,
    "lines": 72,
@@ -840,13 +1420,19 @@
     "no heading saying what this repo is",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 46: `apps/docs/features/docs/generated` does not exist in the repo",
+    "line 46: `apps/www/.generated` does not exist in the repo",
+    "line 46: `supabase/functions/common/database-types.ts` does not exist in the repo",
+    "line 46: `apps/docs/content/_partials/access-control/scoped_pat_` does not exist in the repo"
    ]
   },
   {
    "repo": "localsend/localsend",
-   "stars": 103389,
+   "stars": 103394,
    "description": "An open-source cross-platform alternative to AirDrop",
-   "sha": null,
+   "sha": "6220ad62af652cb72d4cac0b466ef505230877f2",
    "branch": "main",
    "score": 65,
    "lines": 144,
@@ -855,13 +1441,27 @@
     "no heading saying what this repo is",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 62: `analysis_options.yaml` does not exist in the repo",
+    "line 80: `build.yaml` does not exist in the repo",
+    "line 90: `main.dart` does not exist in the repo",
+    "line 92: `.mapper.dart` does not exist in the repo",
+    "line 98: `parent/parent_isolate_provider.dart` does not exist in the repo",
+    "line 99: `parent/actions.dart` does not exist in the repo",
+    "line 99: `parent/actions_sync.dart` does not exist in the repo",
+    "line 100: `lib/src/task` does not exist in the repo",
+    "line 107: `server/web.rs` does not exist in the repo",
+    "line 111: `child/server_isolate.dart` does not exist in the repo",
+    "line 140: `lib/config/init.dart` does not exist in the repo",
+    "line 140: `lib/provider/purchase_provider.dart` does not exist in the repo"
    ]
   },
   {
    "repo": "microsoft/playwright",
-   "stars": 102345,
+   "stars": 102346,
    "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
-   "sha": null,
+   "sha": "dcbcc870499b8c4f05da35d9a52cc9c930cc5b7a",
    "branch": "main",
    "score": 65,
    "lines": 195,
@@ -870,13 +1470,17 @@
     "no heading saying what this repo is",
     "no done/verify/validation section",
     "long: 195 lines (over 180 misses the length points)"
+   ],
+   "stale": [
+    "line 37: `class-page.md` does not exist in the repo",
+    "line 37: `class-locator.md` does not exist in the repo"
    ]
   },
   {
    "repo": "mui/material-ui",
    "stars": 99479,
    "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
-   "sha": null,
+   "sha": "0ef25dcbca0fd35483b97f62c66446d4d23619f5",
    "branch": "master",
    "score": 65,
    "lines": 268,
@@ -885,13 +1489,21 @@
     "no heading saying what this repo is",
     "no scope line or scope heading",
     "too long: 268 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 63: `.tsx` does not exist in the repo",
+    "line 64: `client.ts` does not exist in the repo",
+    "line 74: `index.ts` does not exist in the repo",
+    "line 150: `error-codes.json` does not exist in the repo",
+    "line 259: `pnpm` runs script `vale`, but package.json has no such script",
+    "line 259: `.md` does not exist in the repo"
    ]
   },
   {
    "repo": "Stirling-Tools/Stirling-PDF",
-   "stars": 98657,
+   "stars": 98659,
    "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
-   "sha": null,
+   "sha": "a3d0ee0447054da8affce1ad995a01cfc5b3a5ec",
    "branch": "main",
    "score": 65,
    "lines": 563,
@@ -900,13 +1512,40 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "too long: 563 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 67: runs `test.sh`, which does not exist",
+    "line 188: `frontend/README.md#environment-variables` does not exist in the repo",
+    "line 195: `primitives.css` does not exist in the repo",
+    "line 197: `core/icons/svg` does not exist in the repo",
+    "line 238: `desktop/hooks/useSaasAppConfig.ts` does not exist in the repo",
+    "line 246: `processor/desktop/queryClient.ts` does not exist in the repo",
+    "line 421: `src/main/java/.../controller/api` does not exist in the repo",
+    "line 435: `core/components` does not exist in the repo",
+    "line 436: `core/components/tools` does not exist in the repo",
+    "line 437: `core/components/viewer` does not exist in the repo",
+    "line 438: `core/components/pageTracks` does not exist in the repo",
+    "line 439: `core/components/tooltips` does not exist in the repo",
+    "line 440: `core/components/shared` does not exist in the repo",
+    "line 441: `core/contexts` does not exist in the repo",
+    "line 442: `FileContext.tsx` does not exist in the repo",
+    "line 445: `core/hooks` does not exist in the repo",
+    "line 446: `hooks/tools` does not exist in the repo",
+    "line 447: `hooks/tools/shared` does not exist in the repo",
+    "line 448: `core/constants` does not exist in the repo",
+    "line 449: `core/data` does not exist in the repo",
+    "line 450: `core/services` does not exist in the repo",
+    "line 456: `public/locales` does not exist in the repo",
+    "line 459: `src/main/resources/static` does not exist in the repo",
+    "line 463: `scripts/convert_properties_to_json.py` does not exist in the repo",
+    "line 523: `useCompressOperation.ts` does not exist in the repo"
    ]
   },
   {
    "repo": "Ebony-Vinyl/dsh-our-free-model",
-   "stars": 97304,
+   "stars": 97316,
    "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, ",
-   "sha": null,
+   "sha": "62e5037b4e98b7354031a6a3e3d6bc359d9d7d01",
    "branch": "main",
    "score": 65,
    "lines": 76,
@@ -915,13 +1554,17 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no testing instructions"
+   ],
+   "stale": [
+    "line 21: `DELIVERY_PLAN.md` does not exist in the repo",
+    "line 21: `REQUIREMENTS.md` does not exist in the repo"
    ]
   },
   {
    "repo": "cheaper-inference/OmniRoute",
-   "stars": 93579,
+   "stars": 93583,
    "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware ",
-   "sha": null,
+   "sha": "d2c44510cac2ed7898cdbb4f96417cd80d45d5c0",
    "branch": "release/v3.8.56",
    "score": 65,
    "lines": 333,
@@ -930,13 +1573,23 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "too long: 333 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 79: `.cjs` does not exist in the repo",
+    "line 79: `.mjs` does not exist in the repo",
+    "line 79: `.js` does not exist in the repo",
+    "line 79: `.ts` does not exist in the repo",
+    "line 248: uses `bun`, but the repo is locked with package-lock.json (npm)",
+    "line 257: `quality.yml` does not exist in the repo",
+    "line 264: `quality-baseline.json` does not exist in the repo",
+    "line 281: `localDb.ts` does not exist in the repo"
    ]
   },
   {
    "repo": "sveltejs/svelte",
-   "stars": 90220,
+   "stars": 90222,
    "description": "web development for the rest of us",
-   "sha": null,
+   "sha": "d404d7ac04e577cb0c2f8acd44a19c685ce8cb82",
    "branch": "main",
    "score": 65,
    "lines": 53,
@@ -945,13 +1598,17 @@
     "no heading saying what this repo is",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 5: `PULL_REQUEST_TEMPLATE.md` does not exist in the repo",
+    "line 38: `_config.js` does not exist in the repo"
    ]
   },
   {
    "repo": "storytold/photocraft",
-   "stars": 84181,
+   "stars": 84182,
    "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-   "sha": null,
+   "sha": "2d46df41a344724da57da2bb6ac6bc2ed760d5a8",
    "branch": "main",
    "score": 65,
    "lines": 99,
@@ -960,13 +1617,17 @@
     "no heading saying what this repo is",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 4: `standards/app-agents.md` does not exist in the repo",
+    "line 51: `tests/it/main.rs` does not exist in the repo"
    ]
   },
   {
    "repo": "ruvnet/ruflo",
-   "stars": 84130,
+   "stars": 84132,
    "description": "\ud83c\udf0a The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. ",
-   "sha": null,
+   "sha": "c509778f9c44eae601d848232682de4aa850a4b1",
    "branch": "main",
    "score": 65,
    "lines": 707,
@@ -975,13 +1636,16 @@
     "no heading saying what this repo is",
     "no scope line or scope heading",
     "too long: 707 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 169: runs `hello.js`, which does not exist"
    ]
   },
   {
    "repo": "hugohe3/ppt-master",
-   "stars": 83987,
+   "stars": 83997,
    "description": "AI turns documents or topics into real, native PowerPoint decks\u2014with native shapes, transitions and animations, data-backed charts and table",
-   "sha": null,
+   "sha": "f266a32917550b9adbeff692883c3068f8732c4a",
    "branch": "main",
    "score": 65,
    "lines": 89,
@@ -990,13 +1654,24 @@
     "no testing instructions",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 38: `svg-effects.md` does not exist in the repo",
+    "line 38: `native-data-interface.md` does not exist in the repo",
+    "line 38: `pptx-structure-interface.md` does not exist in the repo",
+    "line 45: `scripts/docs` does not exist in the repo",
+    "line 46: `animations.md` does not exist in the repo",
+    "line 57: `SKILL.md` does not exist in the repo",
+    "line 57: `quick-generate.md` does not exist in the repo",
+    "line 57: `generate-pptx.md` does not exist in the repo",
+    "line 74: `svg-pipeline.md` does not exist in the repo"
    ]
   },
   {
    "repo": "rohitg00/ai-engineering-from-scratch",
    "stars": 83055,
    "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-   "sha": null,
+   "sha": "01eb60d5c8146f802016a4190e9a1952139eb2d8",
    "branch": "main",
    "score": 65,
    "lines": 351,
@@ -1005,13 +1680,25 @@
     "no heading saying what this repo is",
     "no scope line or scope heading",
     "too long: 351 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 141: `program.json` does not exist in the repo",
+    "line 142: `prerequisites.json` does not exist in the repo",
+    "line 197: `CLAUDE-CERTIFICATION.md` does not exist in the repo",
+    "line 212: `INTERVIEW-LEARNING.md` does not exist in the repo",
+    "line 226: `docs/en.md` does not exist in the repo",
+    "line 245: runs `site/test_`, which does not exist",
+    "line 250: runs `main.py`, which does not exist",
+    "line 257: `audit_lessons.py` does not exist in the repo",
+    "line 286: `lesson-seo.json` does not exist in the repo",
+    "line 286: `certification-seo.json` does not exist in the repo"
    ]
   },
   {
    "repo": "caddyserver/caddy",
    "stars": 80131,
    "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
-   "sha": null,
+   "sha": "23ef0d17ecbf79da414e48e2918886d4d1356d34",
    "branch": "master",
    "score": 65,
    "lines": 241,
@@ -1020,13 +1707,14 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "too long: 241 lines (agents will skim or truncate it)"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "elastic/elasticsearch",
    "stars": 79489,
    "description": "Free and Open Source, Distributed, RESTful Search Engine",
-   "sha": null,
+   "sha": "0b84b8b597c5541d4a761a1ca13af3265b061776",
    "branch": "main",
    "score": 65,
    "lines": 201,
@@ -1037,13 +1725,14 @@
     "no scope line or scope heading",
     "long: 201 lines (over 180 misses the length points)",
     "vague rule: \"best practices\" (line 157)"
-   ]
+   ],
+   "stale": null
   },
   {
    "repo": "strapi/strapi",
    "stars": 73616,
    "description": "\ud83d\ude80 Strapi is the leading open-source headless CMS. It\u2019s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
-   "sha": null,
+   "sha": "de396317f65d847a50a6e7770184b67595b582c4",
    "branch": "develop",
    "score": 65,
    "lines": 271,
@@ -1052,13 +1741,22 @@
     "no heading saying what this repo is",
     "no scope line or scope heading",
     "too long: 271 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 41: `SKILL.md` does not exist in the repo",
+    "line 64: `schema.json` does not exist in the repo",
+    "line 64: `packages/core/content-manager/server/src/content-types` does not exist in the repo",
+    "line 99: `yarn` runs script `develop`, but package.json has no such script",
+    "line 118: `yarn` runs script `nx`, but package.json has no such script",
+    "line 179: `yarn` runs script `playwright`, but package.json has no such script",
+    "line 267: `validate-migration.js` does not exist in the repo"
    ]
   },
   {
    "repo": "microsoft/AI-For-Beginners",
    "stars": 71746,
    "description": "12 Weeks, 24 Lessons, AI for All!",
-   "sha": null,
+   "sha": "fa365c0942d4822172aec0abcd03d98846a67ede",
    "branch": "main",
    "score": 65,
    "lines": 312,
@@ -1067,13 +1765,16 @@
     "fewer than two explicit never/do-not rules",
     "no scope line or scope heading",
     "too long: 312 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 53: `npm` command, but there is no package.json at the repo root"
    ]
   },
   {
    "repo": "code-yeongyu/oh-my-openagent",
-   "stars": 71486,
+   "stars": 71487,
    "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
-   "sha": null,
+   "sha": "b51b4a710c2aadc4b6d678a5d4b6ec33b3dfb7a2",
    "branch": "dev",
    "score": 65,
    "lines": 471,
@@ -1082,13 +1783,75 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "too long: 471 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 19: `scripts/tui-smoke.sh` does not exist in the repo",
+    "line 25: `scripts/hook-unit-probe.sh` does not exist in the repo",
+    "line 25: `config.toml` does not exist in the repo",
+    "line 25: `scripts/install-verify.sh` does not exist in the repo",
+    "line 33: `bun` runs script `check`, but package.json has no such script",
+    "line 38: `.txt` does not exist in the repo",
+    "line 176: `.opencode/oh-my-opencode.jsonc` does not exist in the repo",
+    "line 202: `tool-config-handler.ts` does not exist in the repo",
+    "line 205: `config.json` does not exist in the repo",
+    "line 205: `state.json` does not exist in the repo",
+    "line 216: `publish.yml` does not exist in the repo",
+    "line 217: `plugin/package.json` does not exist in the repo",
+    "line 217: `.mcp.json` does not exist in the repo",
+    "line 218: `plugin/test/ultrawork-skill-pointer.test.mjs` does not exist in the repo",
+    "line 218: `ultrawork/src/skill-pointer.ts` does not exist in the repo",
+    "line 218: `ulw-loop/src/ultrawork-skill-pointer.ts` does not exist in the repo",
+    "line 223: `marketplace.json` does not exist in the repo",
+    "line 223: `.agents/plugins/marketplace.json` does not exist in the repo",
+    "line 223: `plugins/omo` does not exist in the repo",
+    "line 249: `legacy-workspace-migration.ts` does not exist in the repo",
+    "line 265: `agents/builtin-agents` does not exist in the repo",
+    "line 267: `src/plugin/tool-registry.ts` does not exist in the repo",
+    "line 270: `skills.ts` does not exist in the repo",
+    "line 272: `index.ts` does not exist in the repo",
+    "line 272: `source-detector.ts` does not exist in the repo",
+    "line 274: `checks/index.ts` does not exist in the repo",
+    "line 283: `src/features/opengateway-provider/opengateway-models.json` does not exist in the repo",
+    "line 325: `utils.ts` does not exist in the repo",
+    "line 325: `helpers.ts` does not exist in the repo",
+    "line 325: `service.ts` does not exist in the repo",
+    "line 355: `SKILL.md` does not exist in the repo",
+    "line 357: `.md` does not exist in the repo",
+    "line 390: `setup.sh` does not exist in the repo",
+    "line 393: `cleanup-hook.sh` does not exist in the repo",
+    "line 398: `qa-sandbox.sh` does not exist in the repo",
+    "line 410: `ci.yml` does not exist in the repo",
+    "line 410: `auto-revert.yml` does not exist in the repo",
+    "line 416: `publish-platform.yml` does not exist in the repo",
+    "line 418: `refresh-model-capabilities.yml` does not exist in the repo",
+    "line 419: `cla.yml` does not exist in the repo",
+    "line 420: `pr-automation-signal.yml` does not exist in the repo",
+    "line 421: `pr-automation.yml` does not exist in the repo",
+    "line 422: `lint-workflows.yml` does not exist in the repo",
+    "line 423: `web-ci.yml` does not exist in the repo",
+    "line 424: `web-deploy.yml` does not exist in the repo",
+    "line 425: `package-labels.yml` does not exist in the repo",
+    "line 426: `stats.yml` does not exist in the repo",
+    "line 430: `bun` runs script `script/changelog-fragments-cli.ts`, but package.json has no such script",
+    "line 454: `test-discipline.md` does not exist in the repo",
+    "line 454: `file-size-architectural-smell.md` does not exist in the repo",
+    "line 454: `typescript-programmer.md` does not exist in the repo",
+    "line 460: `prompt-async-route-audit.test.ts` does not exist in the repo",
+    "line 460: `opencode-coupling-audit.test.ts` does not exist in the repo",
+    "line 462: `.cursor/rules` does not exist in the repo",
+    "line 462: `.github/instructions` does not exist in the repo",
+    "line 462: `.github/copilot-instructions.md` does not exist in the repo",
+    "line 464: `opengateway-models.json` does not exist in the repo",
+    "line 466: `scripts/sdk.ts` does not exist in the repo",
+    "line 466: `cli.ts` does not exist in the repo",
+    "line 466: `scripts/visual-qa.mjs` does not exist in the repo"
    ]
   },
   {
    "repo": "mem0ai/mem0",
-   "stars": 70372,
+   "stars": 70373,
    "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
-   "sha": null,
+   "sha": "50d6f4435b39a94fcc410fc25b45e237849d3bc5",
    "branch": "main",
    "score": 65,
    "lines": 175,
@@ -1097,13 +1860,22 @@
     "no heading saying what this repo is",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 53: `check-llms-txt-coverage.py` does not exist in the repo",
+    "line 85: `snake_case.py` does not exist in the repo",
+    "line 85: `snake_case.ts` does not exist in the repo",
+    "line 86: `base.py` does not exist in the repo",
+    "line 86: `configs.py` does not exist in the repo",
+    "line 89: `package.json` does not exist in the repo",
+    "line 106: `llms.txt` does not exist in the repo"
    ]
   },
   {
    "repo": "Nutlope/hallmark",
-   "stars": 69549,
+   "stars": 69554,
    "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-   "sha": null,
+   "sha": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
    "branch": "main",
    "score": 65,
    "lines": 56,
@@ -1112,13 +1884,30 @@
     "no heading saying what this repo is",
     "fewer than two explicit never/do-not rules",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 8: `sloplint.mjs` does not exist in the repo",
+    "line 8: `refcheck.mjs` does not exist in the repo",
+    "line 9: `index.json` does not exist in the repo",
+    "line 10: `sloplint-render.mjs` does not exist in the repo",
+    "line 10: `theme.mjs` does not exist in the repo",
+    "line 10: `capture.mjs` does not exist in the repo",
+    "line 10: `picture.mjs` does not exist in the repo",
+    "line 10: `imagegen.mjs` does not exist in the repo",
+    "line 10: `install.mjs` does not exist in the repo",
+    "line 10: `install-hook.mjs` does not exist in the repo",
+    "line 10: `lint-hook.mjs` does not exist in the repo",
+    "line 31: `fixtures/imagegen` does not exist in the repo",
+    "line 31: `sloplint-render.test.mjs` does not exist in the repo",
+    "line 38: `gates.md` does not exist in the repo",
+    "line 39: `photos.json` does not exist in the repo"
    ]
   },
   {
    "repo": "prometheus/prometheus",
-   "stars": 68444,
+   "stars": 68445,
    "description": "The Prometheus monitoring system and time series database.",
-   "sha": null,
+   "sha": "d1b193ef81573662daefb7d03f52f08eb9f25d11",
    "branch": "main",
    "score": 65,
    "lines": 176,
@@ -1127,13 +1916,14 @@
     "no heading saying what this repo is",
     "no done/verify/validation section",
     "vague rule: \"best practices\" (line 128)"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "warpdotdev/warp",
    "stars": 66299,
    "description": "Warp is an agentic development environment, born out of the terminal.",
-   "sha": null,
+   "sha": "36f2de5563d7282759328cc5babd5f8e97c26e73",
    "branch": "master",
    "score": 65,
    "lines": 252,
@@ -1143,13 +1933,18 @@
     "no scope line or scope heading",
     "too long: 252 lines (agents will skim or truncate it)",
     "vague rule: \"best practices\" (line 226)"
+   ],
+   "stale": [
+    "line 178: `model.lock` does not exist in the repo",
+    "line 187: `mod_tests.rs` does not exist in the repo",
+    "line 221: `warp_core/src/features.rs` does not exist in the repo"
    ]
   },
   {
    "repo": "traefik/traefik",
    "stars": 66021,
    "description": "The Cloud Native Application Proxy",
-   "sha": null,
+   "sha": "6b49c6ccf77487cdbf05b3ff225d0b0721797d50",
    "branch": "master",
    "score": 65,
    "lines": 148,
@@ -1158,13 +1953,14 @@
     "no heading saying what this repo is",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "twentyhq/twenty",
    "stars": 62162,
    "description": "The open alternative to Salesforce, designed for AI.",
-   "sha": null,
+   "sha": "24113bb60cb9b01a248b89e380499e65c15058ac",
    "branch": "main",
    "score": 65,
    "lines": 62,
@@ -1173,13 +1969,14 @@
     "no heading saying what this repo is",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": null
   },
   {
    "repo": "Niko1221/Strata",
-   "stars": 60773,
+   "stars": 60796,
    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia",
-   "sha": null,
+   "sha": "7db50583baa0cb355bcb156cd51651260c771546",
    "branch": "main",
    "score": 65,
    "lines": 104,
@@ -1188,13 +1985,19 @@
     "no heading saying what this repo is",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 19: `strata.py` does not exist in the repo",
+    "line 22: `setup.py` does not exist in the repo",
+    "line 35: runs `install.sh`, which does not exist",
+    "line 75: `npm` command, but there is no package.json at the repo root"
    ]
   },
   {
    "repo": "router-for-me/CLIProxyAPI",
-   "stars": 60502,
+   "stars": 60504,
    "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing",
-   "sha": null,
+   "sha": "f54522960e1330dbc1f7431bc9c68d0f2ad31972",
    "branch": "main",
    "score": 65,
    "lines": 64,
@@ -1203,13 +2006,21 @@
     "no heading saying what this repo is",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 28: `internal/api/modules/amp` does not exist in the repo",
+    "line 29: `suffix.go` does not exist in the repo",
+    "line 29: `types.go` does not exist in the repo",
+    "line 29: `validate.go` does not exist in the repo",
+    "line 29: `convert.go` does not exist in the repo",
+    "line 38: `internal/usage` does not exist in the repo"
    ]
   },
   {
    "repo": "K-Dense-AI/scientific-agent-skills",
-   "stars": 60290,
+   "stars": 60292,
    "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use val",
-   "sha": null,
+   "sha": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
    "branch": "main",
    "score": 65,
    "lines": 380,
@@ -1218,13 +2029,19 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "too long: 380 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 32: `mcp.json` does not exist in the repo",
+    "line 43: `SKILL.md` does not exist in the repo",
+    "line 243: `scripts/_common.py` does not exist in the repo",
+    "line 373: `skill-requirements.toml` does not exist in the repo"
    ]
   },
   {
    "repo": "ultralytics/yolov5",
-   "stars": 58381,
+   "stars": 58380,
    "description": "Ultralytics YOLOv5 in PyTorch for object detection, instance segmentation, classification, training, and export.",
-   "sha": null,
+   "sha": "2e701cb1bb6e2d5d3f2a9bb1cca08588e860b2eb",
    "branch": "master",
    "score": 65,
    "lines": 56,
@@ -1233,13 +2050,18 @@
     "no heading saying what this repo is",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 23: `format.yml` does not exist in the repo",
+    "line 47: `predict.py` does not exist in the repo",
+    "line 47: `docker.yml` does not exist in the repo"
    ]
   },
   {
    "repo": "remix-run/react-router",
    "stars": 56664,
    "description": "Declarative routing for React",
-   "sha": null,
+   "sha": "954972db6b9c329b705e49d0f178470383a45cdf",
    "branch": "main",
    "score": 65,
    "lines": 167,
@@ -1248,13 +2070,29 @@
     "no heading saying what this repo is",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 20: `routes.ts` does not exist in the repo",
+    "line 27: `src/routes.ts` does not exist in the repo",
+    "line 33: `lib/components.tsx` does not exist in the repo",
+    "line 33: `lib/hooks.tsx` does not exist in the repo",
+    "line 33: `lib/router` does not exist in the repo",
+    "line 33: `lib/dom` does not exist in the repo",
+    "line 33: `lib/rsc` does not exist in the repo",
+    "line 34: `vite/plugin.ts` does not exist in the repo",
+    "line 34: `vite/rsc/plugin.ts` does not exist in the repo",
+    "line 88: `app/routes` does not exist in the repo",
+    "line 90: `_index.tsx` does not exist in the repo",
+    "line 91: `about.tsx` does not exist in the repo",
+    "line 93: `settings.profile.tsx` does not exist in the repo",
+    "line 94: `_layout.tsx` does not exist in the repo"
    ]
   },
   {
    "repo": "vercel-labs/agent-browser",
-   "stars": 56131,
+   "stars": 56132,
    "description": "Browser automation CLI for AI agents",
-   "sha": null,
+   "sha": "ba0a27f66c7a6e592a80c537e40495503f1880c9",
    "branch": "main",
    "score": 65,
    "lines": 170,
@@ -1263,13 +2101,21 @@
     "no heading saying what this repo is",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 7: `pnpm` runs script `build`, but package.json has no such script",
+    "line 7: uses `npm`, but the repo is locked with pnpm-lock.yaml (pnpm)",
+    "line 7: uses `yarn`, but the repo is locked with pnpm-lock.yaml (pnpm)",
+    "line 26: `SKILL.md` does not exist in the repo",
+    "line 45: `session-tree.tsx` does not exist in the repo",
+    "line 45: `SessionTree.tsx` does not exist in the repo"
    ]
   },
   {
    "repo": "openclaw/openclaw",
-   "stars": 396027,
+   "stars": 396025,
    "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
-   "sha": null,
+   "sha": "e487ff8da81d366540d939c61daadd2ac2269292",
    "branch": "main",
    "score": 60,
    "lines": 130,
@@ -1279,13 +2125,14 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": null
   },
   {
    "repo": "obra/superpowers",
-   "stars": 336486,
+   "stars": 336500,
    "description": "An agentic skills framework & software development methodology that works.",
-   "sha": null,
+   "sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
    "branch": "main",
    "score": 60,
    "lines": 122,
@@ -1295,13 +2142,14 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "TheAlgorithms/Python",
-   "stars": 226765,
+   "stars": 226764,
    "description": "All Algorithms implemented in Python",
-   "sha": null,
+   "sha": "9059f70e80e3be3c987b9e7c20d63f5053b0d440",
    "branch": "master",
    "score": 60,
    "lines": 62,
@@ -1311,13 +2159,16 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 41: `requirements.txt` does not exist in the repo"
    ]
   },
   {
    "repo": "ohmyzsh/ohmyzsh",
    "stars": 191172,
    "description": "\ud83d\ude43 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git,",
-   "sha": null,
+   "sha": "8e3f188f0163b652e8c899bc47aae5ba66cfce45",
    "branch": "master",
    "score": 60,
    "lines": 34,
@@ -1327,13 +2178,14 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "Significant-Gravitas/AutoGPT",
-   "stars": 188463,
+   "stars": 188465,
    "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own inf",
-   "sha": null,
+   "sha": "985cf6eeb973637f7b77c41e94830c247014b891",
    "branch": "master",
    "score": 60,
    "lines": 150,
@@ -1343,13 +2195,32 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 62: `pnpm` command, but there is no package.json at the repo root",
+    "line 70: `src/app/(platform)/feature-name/page.tsx` does not exist in the repo",
+    "line 71: `usePageName.ts` does not exist in the repo",
+    "line 73: `ComponentName/ComponentName.tsx` does not exist in the repo",
+    "line 73: `useComponentName.ts` does not exist in the repo",
+    "line 73: `helpers.ts` does not exist in the repo",
+    "line 74: `src/components` does not exist in the repo",
+    "line 90: `index.ts` does not exist in the repo",
+    "line 100: `.ts` does not exist in the repo",
+    "line 101: `pipeline.py` does not exist in the repo",
+    "line 102: `openapi.json` does not exist in the repo",
+    "line 102: `realCards.json` does not exist in the repo",
+    "line 102: `referenceCards.json` does not exist in the repo",
+    "line 104: `experts/onboarding.py` does not exist in the repo",
+    "line 106: `agent.json` does not exist in the repo",
+    "line 106: `GlobalSearchModal/navigation.tsx` does not exist in the repo",
+    "line 107: `plans.ts` does not exist in the repo"
    ]
   },
   {
    "repo": "langflow-ai/langflow",
    "stars": 157250,
    "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-   "sha": null,
+   "sha": "cd11f71272941a78ba40f7139026988d90a47eaf",
    "branch": "main",
    "score": 60,
    "lines": 259,
@@ -1359,13 +2230,23 @@
     "no scope line or scope heading",
     "too long: 259 lines (agents will skim or truncate it)",
     "vague rule: \"best practices\" (line 209)"
+   ],
+   "stale": [
+    "line 110: `lfx.toml` does not exist in the repo",
+    "line 131: `projects.py` does not exist in the repo",
+    "line 131: `variable.py` does not exist in the repo",
+    "line 145: `__init__.py` does not exist in the repo",
+    "line 187: `src/frontend/src/icons/YourIcon` does not exist in the repo",
+    "line 189: `lazyIconImports.ts` does not exist in the repo",
+    "line 249: `npm` runs script `docs:version`, but package.json has no such script",
+    "line 257: uses `yarn`, but the repo is locked with package-lock.json (npm)"
    ]
   },
   {
    "repo": "yangshun/tech-interview-handbook",
    "stars": 143932,
    "description": "Curated coding interview preparation materials for busy software engineers",
-   "sha": null,
+   "sha": "e1d28e8886c0b6ff3e50da991ce0e895134ddc59",
    "branch": "main",
    "score": 60,
    "lines": 76,
@@ -1375,13 +2256,14 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "react/react-native",
    "stars": 127098,
    "description": "A framework for building native applications using React",
-   "sha": null,
+   "sha": "8b1684f4f16634ed538323d4a22bbf3d48eee857",
    "branch": "main",
    "score": 60,
    "lines": 97,
@@ -1391,13 +2273,17 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 44: `yarn` runs script `format-<language>`, but package.json has no such script",
+    "line 45: `yarn` runs script `format-check-<language>`, but package.json has no such script"
    ]
   },
   {
    "repo": "addyosmani/agent-skills",
-   "stars": 124237,
+   "stars": 124240,
    "description": "Production-grade engineering skills for AI coding agents.",
-   "sha": null,
+   "sha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
    "branch": "main",
    "score": 60,
    "lines": 93,
@@ -1407,13 +2293,14 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "vllm-project/vllm",
    "stars": 98692,
    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-   "sha": null,
+   "sha": "f5f31fa185807b8d4d1c323e0dac5e8f6bdc299e",
    "branch": "main",
    "score": 60,
    "lines": 67,
@@ -1423,13 +2310,29 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 15: `v1/engine/core.py` does not exist in the repo",
+    "line 15: `v1/core/sched/scheduler.py` does not exist in the repo",
+    "line 15: `v1/core/sched/async_scheduler.py` does not exist in the repo",
+    "line 15: `v1/worker/gpu/model_runner.py` does not exist in the repo",
+    "line 15: `v1/worker/gpu/input_batch.py` does not exist in the repo",
+    "line 15: `v1/worker/gpu/async_utils.py` does not exist in the repo",
+    "line 15: `v1/worker/gpu/block_table.py` does not exist in the repo",
+    "line 15: `v1/worker/gpu/buffer_utils.py` does not exist in the repo",
+    "line 15: `v1/worker/gpu/sample` does not exist in the repo",
+    "line 17: `v1/worker/gpu` does not exist in the repo",
+    "line 17: `v1/engine/core_client.py` does not exist in the repo",
+    "line 17: `v1/engine/input_processor.py` does not exist in the repo",
+    "line 17: `v1/engine/output_processor.py` does not exist in the repo",
+    "line 17: `v1/core` does not exist in the repo"
    ]
   },
   {
    "repo": "microsoft/Web-Dev-For-Beginners",
    "stars": 97309,
    "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
-   "sha": null,
+   "sha": "7e700814d51ec0ad2fad6e17283db404c1130733",
    "branch": "main",
    "score": 60,
    "lines": 33,
@@ -1439,13 +2342,18 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 22: `npm` runs script `build`, but package.json has no such script",
+    "line 23: `npm` runs script `test`, but package.json has no such script",
+    "line 24: `npm` runs script `dev`, but package.json has no such script"
    ]
   },
   {
    "repo": "OpenHands/OpenHands",
-   "stars": 95381,
+   "stars": 95384,
    "description": "\ud83d\ude4c OpenHands: AI-Driven Development",
-   "sha": null,
+   "sha": "cbd7cddeade81faf9e16058eb8bdb6f0279cc187",
    "branch": "main",
    "score": 60,
    "lines": 136,
@@ -1455,13 +2363,20 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 33: `clients/typescript` does not exist in the repo",
+    "line 67: `references/guide.md` does not exist in the repo",
+    "line 71: `.agents/skills/verify-` does not exist in the repo",
+    "line 95: `scripts/mars-` does not exist in the repo",
+    "line 95: `scripts/tunnel-` does not exist in the repo"
    ]
   },
   {
    "repo": "home-assistant/core",
-   "stars": 92815,
+   "stars": 92816,
    "description": ":house_with_garden: Open source home automation that puts local control and privacy first.",
-   "sha": null,
+   "sha": "3ca27646d32954a7e31c490ecd71a5b817aff29e",
    "branch": "dev",
    "score": 60,
    "lines": 81,
@@ -1471,13 +2386,19 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 42: `strings.json` does not exist in the repo",
+    "line 42: `translations/en.json` does not exist in the repo",
+    "line 54: `actions.lock` does not exist in the repo",
+    "line 69: `const.py` does not exist in the repo"
    ]
   },
   {
    "repo": "modelcontextprotocol/servers",
    "stars": 92774,
    "description": "Model Context Protocol Reference Servers",
-   "sha": null,
+   "sha": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
    "branch": "main",
    "score": 60,
    "lines": 849,
@@ -1487,13 +2408,32 @@
     "no scope line or scope heading",
     "too long: 849 lines (agents will skim or truncate it)",
     "vague rule: \"best practices\" (line 454)"
+   ],
+   "stale": [
+    "line 31: `uv.lock` does not exist in the repo",
+    "line 78: `pyproject.toml` does not exist in the repo",
+    "line 186: `release.yml` does not exist in the repo",
+    "line 191: `main-source.yml` does not exist in the repo",
+    "line 203: `sdk-watch.yml` does not exist in the repo",
+    "line 244: `dependency-refresh.yml` does not exist in the repo",
+    "line 244: `.github/dependabot.yml` does not exist in the repo",
+    "line 245: `dependabot-alerts.yml` does not exist in the repo",
+    "line 287: `sdk-watch.test.mjs` does not exist in the repo",
+    "line 338: `version.ts` does not exist in the repo",
+    "line 340: `server.json` does not exist in the repo",
+    "line 503: `SKILL.md` does not exist in the repo",
+    "line 701: `vitest.config.ts` does not exist in the repo",
+    "line 702: `typescript.yml` does not exist in the repo",
+    "line 706: `python.yml` does not exist in the repo",
+    "line 806: `index.ts` does not exist in the repo",
+    "line 814: `.js` does not exist in the repo"
    ]
   },
   {
    "repo": "protocolbuffers/protobuf",
-   "stars": 72222,
+   "stars": 72223,
    "description": "Protocol Buffers - Google's data interchange format",
-   "sha": null,
+   "sha": "1fac2d32e3a90300ec59c4e55b2d12f9bda2f127",
    "branch": "main",
    "score": 60,
    "lines": 160,
@@ -1503,13 +2443,14 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "apache/echarts",
    "stars": 67929,
    "description": "Apache ECharts is a powerful, interactive charting and data visualization library for browser",
-   "sha": null,
+   "sha": "0be78660a549db06a1539282430509ba92ab8dfe",
    "branch": "master",
    "score": 60,
    "lines": 82,
@@ -1519,13 +2460,16 @@
     "fewer than four commands listed",
     "fewer than two explicit never/do-not rules",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 59: `src/echarts` does not exist in the repo"
    ]
   },
   {
    "repo": "ChromeDevTools/chrome-devtools-mcp",
-   "stars": 63427,
+   "stars": 63433,
    "description": "Chrome DevTools for coding agents",
-   "sha": null,
+   "sha": "09ccf1c00bcbe3fa8d4d89fd1313c6cca69bc0e9",
    "branch": "main",
    "score": 60,
    "lines": 152,
@@ -1535,13 +2479,24 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 9: `npm` runs script `<script>`, but package.json has no such script",
+    "line 14: `.ts` does not exist in the repo",
+    "line 22: `PRESUBMIT.py` does not exist in the repo",
+    "line 30: `for_agents/package.json` does not exist in the repo",
+    "line 30: `for_agents/package-lock.json` does not exist in the repo",
+    "line 47: `browser.js` does not exist in the repo",
+    "line 52: runs `McpContext.js`, which does not exist",
+    "line 53: `eslint.config.mjs` does not exist in the repo",
+    "line 56: `index.ts` does not exist in the repo"
    ]
   },
   {
    "repo": "penpot/penpot",
-   "stars": 63409,
+   "stars": 63411,
    "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
-   "sha": null,
+   "sha": "31c139b49f349699cb838968c8504f0f6813a360",
    "branch": "develop",
    "score": 60,
    "lines": 103,
@@ -1551,13 +2506,14 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "pi-hole/pi-hole",
-   "stars": 62684,
+   "stars": 62685,
    "description": "A black hole for Internet advertisements",
-   "sha": null,
+   "sha": "f7c0220e63e753c664a1ec08d42d6b647b86005d",
    "branch": "master",
    "score": 60,
    "lines": 55,
@@ -1567,13 +2523,14 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "alibaba/open-code-review",
-   "stars": 59262,
+   "stars": 59264,
    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precis",
-   "sha": null,
+   "sha": "d924178d2637413fbf924d138922a59a778c2c5a",
    "branch": "main",
    "score": 60,
    "lines": 72,
@@ -1583,13 +2540,25 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 33: `.go` does not exist in the repo",
+    "line 33: `.js` does not exist in the repo",
+    "line 33: `.mjs` does not exist in the repo",
+    "line 33: `.ts` does not exist in the repo",
+    "line 33: `.tsx` does not exist in the repo",
+    "line 33: `.kt` does not exist in the repo",
+    "line 33: `.sh` does not exist in the repo",
+    "line 33: `.py` does not exist in the repo",
+    "line 33: `.css` does not exist in the repo",
+    "line 35: `.html` does not exist in the repo"
    ]
   },
   {
    "repo": "rails/rails",
    "stars": 59066,
    "description": "Ruby on Rails",
-   "sha": null,
+   "sha": "c3e5b4626f0d83ae178b4849431baa5ca9ea4ffe",
    "branch": "main",
    "score": 60,
    "lines": 200,
@@ -1599,13 +2568,23 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "long: 200 lines (over 180 misses the length points)"
+   ],
+   "stale": [
+    "line 156: `tags/check_box.rb` does not exist in the repo",
+    "line 156: `tags/file_field.rb` does not exist in the repo",
+    "line 156: `form_tag_helper.rb` does not exist in the repo",
+    "line 156: `url_helper.rb` does not exist in the repo",
+    "line 175: `lib/action_view/helpers/tags` does not exist in the repo",
+    "line 176: `lib/action_view/helpers/form_helper.rb` does not exist in the repo",
+    "line 177: `lib/action_view/helpers/form_tag_helper.rb` does not exist in the repo",
+    "line 193: `tools/release.rb` does not exist in the repo"
    ]
   },
   {
    "repo": "FuelLabs/fuel-core",
    "stars": 56713,
    "description": "Rust full node implementation of the Fuel v2 protocol.",
-   "sha": null,
+   "sha": "e8288c121da2ada2210ded38a3aeec2c979ab108",
    "branch": "master",
    "score": 60,
    "lines": 42,
@@ -1615,13 +2594,16 @@
     "fewer than four commands listed",
     "no testing instructions",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 42: `CONTEXT.md` does not exist in the repo"
    ]
   },
   {
    "repo": "bmad-code-org/BMAD-METHOD",
-   "stars": 56555,
+   "stars": 56556,
    "description": "Breakthrough Method for Agile Ai Driven Development",
-   "sha": null,
+   "sha": "5b9138e610fb5f9d16e302b4be3f5f031f440864",
    "branch": "main",
    "score": 60,
    "lines": 42,
@@ -1631,13 +2613,19 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 37: `frontmatter.py` does not exist in the repo",
+    "line 37: `scripts/frontmatter.py` does not exist in the repo",
+    "line 41: `canon.md` does not exist in the repo",
+    "line 41: `standards.md` does not exist in the repo"
    ]
   },
   {
    "repo": "CherryHQ/cherry-studio",
    "stars": 54345,
    "description": "Your AI workspace for models, agents, and productivity.",
-   "sha": null,
+   "sha": "94d9d3fa021f5461b0c581a8643f6bfe15a28a7e",
    "branch": "main",
    "score": 60,
    "lines": 71,
@@ -1647,13 +2635,18 @@
     "fewer than four commands listed",
     "fewer than two explicit never/do-not rules",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 59: `en-us.json` does not exist in the repo",
+    "line 71: `preferenceSchemas.ts` does not exist in the repo",
+    "line 71: `bootConfigSchemas.ts` does not exist in the repo"
    ]
   },
   {
    "repo": "mozilla/pdf.js",
    "stars": 54278,
    "description": "PDF Reader in JavaScript",
-   "sha": null,
+   "sha": "d7e0eed1287350acd99860c6c01277102750757a",
    "branch": "master",
    "score": 60,
    "lines": 204,
@@ -1663,13 +2656,45 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "long: 204 lines (over 180 misses the length points)"
+   ],
+   "stale": [
+    "line 20: `pdf.js` does not exist in the repo",
+    "line 20: `pdf.worker.js` does not exist in the repo",
+    "line 80: `font.js` does not exist in the repo",
+    "line 80: `fonts.js` does not exist in the repo",
+    "line 82: `operator_list.js` does not exist in the repo",
+    "line 82: `evaluator.js` does not exist in the repo",
+    "line 84: `colorspace.js` does not exist in the repo",
+    "line 84: `icc_colorspace.js` does not exist in the repo",
+    "line 91: `api.js` does not exist in the repo",
+    "line 92: `canvas.js` does not exist in the repo",
+    "line 93: `text_layer.js` does not exist in the repo",
+    "line 94: `annotation_layer.js` does not exist in the repo",
+    "line 96: `metadata.js` does not exist in the repo",
+    "line 97: `fetch_stream.js` does not exist in the repo",
+    "line 97: `network.js` does not exist in the repo",
+    "line 97: `node_stream.js` does not exist in the repo",
+    "line 110: `app.js` does not exist in the repo",
+    "line 111: `pdf_viewer.js` does not exist in the repo",
+    "line 111: `pdf_page_view.js` does not exist in the repo",
+    "line 113: `pdf_sidebar.js` does not exist in the repo",
+    "line 113: `pdf_thumbnail_view.js` does not exist in the repo",
+    "line 113: `pdf_outline_viewer.js` does not exist in the repo",
+    "line 114: `pdf_find_controller.js` does not exist in the repo",
+    "line 115: `annotation_editor_layer_builder.js` does not exist in the repo",
+    "line 116: `pdf_presentation_mode.js` does not exist in the repo",
+    "line 118: `web/viewer.mjs` does not exist in the repo",
+    "line 122: `message_handler.js` does not exist in the repo",
+    "line 123: `util.js` does not exist in the repo",
+    "line 124: `image_utils.js` does not exist in the repo",
+    "line 180: `test/ref` does not exist in the repo"
    ]
   },
   {
    "repo": "huggingface/transformers",
-   "stars": 169732,
+   "stars": 169731,
    "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, f",
-   "sha": null,
+   "sha": "228fb4590c2bb124b01671631881fe1e2b120884",
    "branch": "main",
    "score": 55,
    "lines": 48,
@@ -1680,13 +2705,17 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "vague rule: \"be careful\" (line 20)"
+   ],
+   "stale": [
+    "line 47: `modular_deepseek_vl.py` does not exist in the repo",
+    "line 47: `modeling_deepseek_vl_hybrid.py` does not exist in the repo"
    ]
   },
   {
    "repo": "pingdotgg/t3code",
-   "stars": 97194,
+   "stars": 97231,
    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-   "sha": null,
+   "sha": "b053e816960bdec6f23bb7ab85c34ee13cd68b10",
    "branch": "main",
    "score": 55,
    "lines": 157,
@@ -1697,13 +2726,16 @@
     "fewer than four commands listed",
     "no scope line or scope heading",
     "vague rule: \"be careful\" (line 41)"
+   ],
+   "stale": [
+    "line 75: `settings.json` does not exist in the repo"
    ]
   },
   {
    "repo": "jesseduffield/lazygit",
-   "stars": 84467,
+   "stars": 84468,
    "description": "simple terminal UI for git commands",
-   "sha": null,
+   "sha": "aa9d893321abbbbd5ef1d99ed748b4d42c3345ad",
    "branch": "master",
    "score": 55,
    "lines": 274,
@@ -1712,13 +2744,18 @@
     "no heading saying what this repo is",
     "no done/verify/validation section",
     "too long: 274 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 36: `_test.go` does not exist in the repo",
+    "line 40: `just <name>`, but no `<name>` target is defined",
+    "line 253: `Config.md` does not exist in the repo"
    ]
   },
   {
    "repo": "usestrix/strix",
-   "stars": 80074,
+   "stars": 80078,
    "description": "Open-source AI penetration testing tool to find and fix your app\u2019s vulnerabilities.",
-   "sha": null,
+   "sha": "0ac7e0ee646a00a29edbd771ef265141e39dc207",
    "branch": "main",
    "score": 55,
    "lines": 69,
@@ -1728,13 +2765,18 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 36: `run.json` does not exist in the repo",
+    "line 37: `penetration_test_report.md` does not exist in the repo",
+    "line 37: `vulnerabilities.json` does not exist in the repo"
    ]
   },
   {
    "repo": "crewAIInc/crewAI",
-   "stars": 61763,
+   "stars": 61765,
    "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work toge",
-   "sha": null,
+   "sha": "a9ede40f0bf3a2be53fb946dee2a100f8e9e0340",
    "branch": "main",
    "score": 55,
    "lines": 45,
@@ -1745,13 +2787,16 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "vague rule: \"best practices\" (line 8)"
+   ],
+   "stale": [
+    "line 38: `docs/v` does not exist in the repo"
    ]
   },
   {
    "repo": "stablyai/orca",
-   "stars": 176011,
+   "stars": 176069,
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote r",
-   "sha": null,
+   "sha": "cce736025c497332f1d8edab0000b2f70d23efa6",
    "branch": "main",
    "score": 50,
    "lines": 52,
@@ -1762,13 +2807,14 @@
     "fewer than four commands listed",
     "fewer than three level-2 headings",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "github/spec-kit",
-   "stars": 155202,
+   "stars": 155206,
    "description": "\ud83d\udcab Toolkit to help you get started with SDD or any other process!",
-   "sha": null,
+   "sha": "425e9b14305d3e19547f36b9371c849c96fe6a74",
    "branch": "main",
    "score": 50,
    "lines": 82,
@@ -1778,13 +2824,14 @@
     "fewer than four commands listed",
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "pytorch/pytorch",
-   "stars": 105932,
+   "stars": 105933,
    "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-   "sha": null,
+   "sha": "baee9fdf968b24ba0c29f1c3cdd4741af43af78e",
    "branch": "main",
    "score": 50,
    "lines": 381,
@@ -1795,13 +2842,14 @@
     "no scope line or scope heading",
     "too long: 381 lines (agents will skim or truncate it)",
     "vague rule: \"best practices\" (line 346)"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "oven-sh/bun",
-   "stars": 97367,
+   "stars": 97365,
    "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager \u2013 all in one",
-   "sha": null,
+   "sha": "68995647081e18b232e9d4a84f275f3dd18c310c",
    "branch": "main",
    "score": 50,
    "lines": 248,
@@ -1811,13 +2859,14 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "too long: 248 lines (agents will skim or truncate it)"
-   ]
+   ],
+   "stale": null
   },
   {
    "repo": "bytedance/deer-flow",
    "stars": 86377,
    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, suba",
-   "sha": null,
+   "sha": "bf7baea899371e48d862ed8c2fdcc1dd96e016ae",
    "branch": "main",
    "score": 50,
    "lines": 126,
@@ -1827,13 +2876,16 @@
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 50: `skills/custom` does not exist in the repo"
    ]
   },
   {
    "repo": "remotion-dev/remotion",
-   "stars": 79015,
+   "stars": 79018,
    "description": "\ud83c\udfa5      Make videos programmatically with React",
-   "sha": null,
+   "sha": "0105051984155e424cd72ed16858f833008e7ee3",
    "branch": "main",
    "score": 50,
    "lines": 49,
@@ -1843,13 +2895,14 @@
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "ZhuLinsen/daily_stock_analysis",
-   "stars": 77175,
+   "stars": 77180,
    "description": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002  LLM-powered multi-market stock analysis system with multi-source market data, real-time n",
-   "sha": null,
+   "sha": "97b4f708c03d46a2631260e73b3c73719d8fb779",
    "branch": "main",
    "score": 50,
    "lines": 124,
@@ -1859,13 +2912,16 @@
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 80: `npm` command, but there is no package.json at the repo root"
    ]
   },
   {
    "repo": "cline/cline",
    "stars": 72192,
    "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
-   "sha": null,
+   "sha": "e75f316da78292d15add2865b89eec8503f24b55",
    "branch": "main",
    "score": 50,
    "lines": 34,
@@ -1876,13 +2932,28 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 21: `apps/vscode/bin` does not exist in the repo",
+    "line 22: `bun` runs script `protos`, but package.json has no such script",
+    "line 22: `.proto` does not exist in the repo",
+    "line 23: `bun` runs script `build:webview`, but package.json has no such script",
+    "line 23: `bun` runs script `esbuild.mjs`, but package.json has no such script",
+    "line 23: `bun` runs script `package`, but package.json has no such script",
+    "line 25: `bun` runs script `test:integration`, but package.json has no such script",
+    "line 26: `bun` runs script `download-ripgrep`, but package.json has no such script",
+    "line 30: `bun` runs script `dev:sidecar`, but package.json has no such script",
+    "line 30: `bun` runs script `dev:web`, but package.json has no such script",
+    "line 31: `main.rs` does not exist in the repo",
+    "line 34: `bun` runs script `typecheck`, but package.json has no such script",
+    "line 34: `bun` runs script `test:chat-ui`, but package.json has no such script"
    ]
   },
   {
    "repo": "withastro/astro",
    "stars": 64633,
    "description": "The web framework for content-driven websites.",
-   "sha": null,
+   "sha": "131575e703d4a4b911e569453babbde7529533a9",
    "branch": "main",
    "score": 50,
    "lines": 173,
@@ -1893,13 +2964,18 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 103: `packages/astro/src/...` does not exist in the repo",
+    "line 104: `packages/integrations/react/src/...` does not exist in the repo",
+    "line 161: uses `npm`, but the repo is locked with pnpm-lock.yaml (pnpm)"
    ]
   },
   {
    "repo": "appwrite/appwrite",
    "stars": 58860,
    "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-   "sha": null,
+   "sha": "5232c66a98889ae0950d3b01ee4e226ddd02630e",
    "branch": "main",
    "score": 50,
    "lines": 335,
@@ -1909,13 +2985,18 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "too long: 335 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 266: `Modules/Teams/Http/Teams` does not exist in the repo",
+    "line 268: `Modules/Functions/Http/Deployments` does not exist in the repo",
+    "line 269: `Modules/Project/.../Platforms/Android` does not exist in the repo"
    ]
   },
   {
    "repo": "morluto/rea",
-   "stars": 496758,
+   "stars": 496776,
    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://",
-   "sha": null,
+   "sha": "33786eb74e425441e5e14628cc9372e8021e1a0f",
    "branch": "main",
    "score": 45,
    "lines": 99,
@@ -1926,13 +3007,18 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 72: `docs/verification/managed-conformance-` does not exist in the repo",
+    "line 94: runs `require.resolve('turbo/package.json`, which does not exist",
+    "line 98: `crates/turborepo-cli/src/cli/agent_guidance.rs` does not exist in the repo"
    ]
   },
   {
    "repo": "twbs/bootstrap",
    "stars": 175188,
    "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-   "sha": null,
+   "sha": "3afaea9d371c1604f59d94bcb18d900362adcdcb",
    "branch": "main",
    "score": 45,
    "lines": 112,
@@ -1943,13 +3029,24 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 3: `CLAUDE.md` does not exist in the repo",
+    "line 70: `.js` does not exist in the repo",
+    "line 70: `.ts` does not exist in the repo",
+    "line 72: `.d.ts` does not exist in the repo",
+    "line 77: `dom/event-handler.ts` does not exist in the repo",
+    "line 77: `dom/selector-engine.ts` does not exist in the repo",
+    "line 77: `dom/manipulator.ts` does not exist in the repo",
+    "line 80: `api.ts` does not exist in the repo",
+    "line 80: `consumer.ts` does not exist in the repo"
    ]
   },
   {
    "repo": "clash-verge-rev/clash-verge-rev",
-   "stars": 163822,
+   "stars": 163827,
    "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-   "sha": null,
+   "sha": "0ab23e89596d5931b082b97c1d4331a2500e983e",
    "branch": "dev",
    "score": 45,
    "lines": 81,
@@ -1960,13 +3057,17 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 19: `pr-ai-slop-review.md` does not exist in the repo",
+    "line 54: `.lock.yml` does not exist in the repo"
    ]
   },
   {
    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "stars": 162658,
+   "stars": 162667,
    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-   "sha": null,
+   "sha": "95b29e8302d486bb41278b3e0d3602637d7e059a",
    "branch": "main",
    "score": 45,
    "lines": 86,
@@ -1977,13 +3078,16 @@
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 47: runs `.agents/skills/ui-ux-pro-max/scripts/search.py`, which does not exist"
    ]
   },
   {
    "repo": "harry0703/MoneyPrinterTurbo",
    "stars": 148840,
    "description": "\u5229\u7528 AI \u5927\u6a21\u578b\u548c\u81ea\u52a8\u5316\u5de5\u4f5c\u6d41\uff0c\u6839\u636e\u4e3b\u9898\u6216\u5173\u952e\u8bcd\u4e00\u952e\u751f\u6210\u9ad8\u6e05\u77ed\u89c6\u9891\u3002Generate HD short videos from a topic or keyword with an automated AI workflow.",
-   "sha": null,
+   "sha": "d498a7606355b7c816745bf9cadd48a79a1e1a93",
    "branch": "main",
    "score": 45,
    "lines": 27,
@@ -1994,13 +3098,14 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "earendil-works/pi",
-   "stars": 126814,
+   "stars": 126818,
    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-   "sha": null,
+   "sha": "8d3d0b452c1f4fabe4bdd277df1a5dc616523fc2",
    "branch": "main",
    "score": 45,
    "lines": 162,
@@ -2011,13 +3116,22 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 26: `src/config.ts` does not exist in the repo",
+    "line 32: `models.generated.ts` does not exist in the repo",
+    "line 43: `packages/chord/test/examples/NN-topic.ts` does not exist in the repo",
+    "line 43: `test/examples` does not exist in the repo",
+    "line 44: `slices.md` does not exist in the repo",
+    "line 61: runs `test/specific.test.ts`, which does not exist",
+    "line 63: `test/suite/harness.ts` does not exist in the repo"
    ]
   },
   {
    "repo": "debpalash/VoiceStudio",
-   "stars": 126115,
+   "stars": 126128,
    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & ",
-   "sha": null,
+   "sha": "36225a48a718739e694ff2a2dad8836814f6de6a",
    "branch": "main",
    "score": 45,
    "lines": 111,
@@ -2028,13 +3142,17 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 65: `stable.repo.amd.com/rocm/whl-next` does not exist in the repo",
+    "line 111: `CONTEXT.md` does not exist in the repo"
    ]
   },
   {
    "repo": "nodejs/node",
-   "stars": 123654,
+   "stars": 123653,
    "description": "Node.js JavaScript runtime \u2728\ud83d\udc22\ud83d\ude80\u2728",
-   "sha": null,
+   "sha": "ffbf2e322106f1bdd770835d5dab9a9b01102821",
    "branch": "main",
    "score": 45,
    "lines": 60,
@@ -2045,13 +3163,14 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "papers-we-love/papers-we-love",
    "stars": 112309,
    "description": "Papers from the computer science community to read and discuss.",
-   "sha": null,
+   "sha": "4d01c6b0969d29b6b512e910e7a379aa6262cf06",
    "branch": "main",
    "score": 45,
    "lines": 58,
@@ -2062,13 +3181,14 @@
     "fewer than four commands listed",
     "no testing instructions",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "axios/axios",
    "stars": 109390,
    "description": "Promise based HTTP client for the browser and node.js",
-   "sha": null,
+   "sha": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
    "branch": "v1.x",
    "score": 45,
    "lines": 129,
@@ -2079,13 +3199,16 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 67: `.js` does not exist in the repo"
    ]
   },
   {
    "repo": "tt-a1i/archify",
-   "stars": 107999,
+   "stars": 108018,
    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and P",
-   "sha": null,
+   "sha": "98ca311b23c457f831cc03a2f95b7a80de6934ba",
    "branch": "main",
    "score": 45,
    "lines": 23,
@@ -2096,13 +3219,14 @@
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "iluwatar/java-design-patterns",
    "stars": 94915,
    "description": "Design patterns implemented in Java",
-   "sha": null,
+   "sha": "4cabb204f240240bea319605a5ffa46ded728001",
    "branch": "master",
    "score": 45,
    "lines": 51,
@@ -2113,13 +3237,16 @@
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 49: `App.java` does not exist in the repo"
    ]
   },
   {
    "repo": "storybookjs/storybook",
-   "stars": 91960,
+   "stars": 91961,
    "description": "Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation",
-   "sha": null,
+   "sha": "952a3a588d1c77f3a619d114d5745d38d35b57ce",
    "branch": "next",
    "score": 45,
    "lines": 51,
@@ -2130,13 +3257,17 @@
     "no testing instructions",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 12: runs `foo.ts`, which does not exist",
+    "line 50: `CLAUDE.md` does not exist in the repo"
    ]
   },
   {
    "repo": "abi/screenshot-to-code",
    "stars": 81754,
    "description": "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)",
-   "sha": null,
+   "sha": "f2e5bbdd1dd5d93c259548d9bccf54e2a5f06a30",
    "branch": "main",
    "score": 45,
    "lines": 47,
@@ -2147,13 +3278,18 @@
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 38: `pnpm` runs script `dev`, but package.json has no such script",
+    "line 43: `pyproject.toml` does not exist in the repo",
+    "line 47: `generateCode.ts` does not exist in the repo"
    ]
   },
   {
    "repo": "openai/openai-cookbook",
-   "stars": 77795,
+   "stars": 77796,
    "description": "Examples and guides for using the OpenAI API",
-   "sha": null,
+   "sha": "70ddb44b10ae224e8ae03e4c8a046c41957a7462",
    "branch": "main",
    "score": 45,
    "lines": 50,
@@ -2164,13 +3300,16 @@
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 46: `shared/__init__.py` does not exist in the repo"
    ]
   },
   {
    "repo": "nektos/act",
    "stars": 72918,
    "description": "Run your GitHub Actions locally \ud83d\ude80",
-   "sha": null,
+   "sha": "9ae6f10002ba61c3af7112d2a2df1458e22d872a",
    "branch": "main",
    "score": 45,
    "lines": 82,
@@ -2181,13 +3320,21 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 16: `promote.yml` does not exist in the repo",
+    "line 39: `docker_stub.go` does not exist in the repo",
+    "line 58: `push.yml` does not exist in the repo",
+    "line 60: `runner_test.go` does not exist in the repo",
+    "line 62: `.proto` does not exist in the repo",
+    "line 78: `codespell.yml` does not exist in the repo"
    ]
   },
   {
    "repo": "concord-net/FlClash",
-   "stars": 68834,
+   "stars": 68842,
    "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
-   "sha": null,
+   "sha": "3a209900f81149df978c3daa5052bc05b38975d1",
    "branch": "main",
    "score": 45,
    "lines": 65,
@@ -2198,13 +3345,16 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 50: `prism_ui/lib/shape.dart` does not exist in the repo"
    ]
   },
   {
    "repo": "HKUDS/DeepTutor",
-   "stars": 66962,
+   "stars": 66963,
    "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
-   "sha": null,
+   "sha": "9fb92e0e84b9c5bebf684438964a3750c2a4ec5d",
    "branch": "main",
    "score": 45,
    "lines": 186,
@@ -2215,13 +3365,17 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "long: 186 lines (over 180 misses the length points)"
+   ],
+   "stale": [
+    "line 136: `registry.py` does not exist in the repo",
+    "line 136: `models.py` does not exist in the repo"
    ]
   },
   {
    "repo": "webpack/webpack",
    "stars": 66042,
    "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the applicati",
-   "sha": null,
+   "sha": "3bcf1b121397d61323889111d8b7c9634e78bc51",
    "branch": "main",
    "score": 45,
    "lines": 343,
@@ -2232,13 +3386,14 @@
     "fewer than four commands listed",
     "no scope line or scope heading",
     "too long: 343 lines (agents will skim or truncate it)"
-   ]
+   ],
+   "stale": null
   },
   {
    "repo": "scrapy/scrapy",
-   "stars": 65868,
+   "stars": 65869,
    "description": "Scrapy, a fast high-level web crawling & scraping framework for Python.",
-   "sha": null,
+   "sha": "d890731bd74d2da560df5d1e77e7004400fc1e82",
    "branch": "master",
    "score": 45,
    "lines": 99,
@@ -2249,13 +3404,14 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "ghostty-org/ghostty",
-   "stars": 65160,
+   "stars": 65161,
    "description": "\ud83d\udc7b Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
-   "sha": null,
+   "sha": "90c60853de95b1131cb560f443e429b22950bf1f",
    "branch": "main",
    "score": 45,
    "lines": 40,
@@ -2266,13 +3422,14 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "makeplane/plane",
    "stars": 64138,
    "description": "\ud83d\udd25\ud83d\udd25\ud83d\udd25 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs,",
-   "sha": null,
+   "sha": "0c7325d5a055aa1b0803eba96c1e9497fccfa80a",
    "branch": "preview",
    "score": 45,
    "lines": 67,
@@ -2283,13 +3440,20 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 32: `pyproject.toml` does not exist in the repo",
+    "line 39: `migration-check.yml` does not exist in the repo",
+    "line 67: `.py` does not exist in the repo",
+    "line 67: `.ts` does not exist in the repo",
+    "line 67: `.tsx` does not exist in the repo"
    ]
   },
   {
    "repo": "spring-projects/spring-framework",
    "stars": 60349,
    "description": "Spring Framework",
-   "sha": null,
+   "sha": "c4ba29fd168efee91a5640c32604ee53363c071f",
    "branch": "main",
    "score": 45,
    "lines": 72,
@@ -2300,13 +3464,16 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 43: `package-info.java` does not exist in the repo"
    ]
   },
   {
    "repo": "TryGhost/Ghost",
    "stars": 56020,
    "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
-   "sha": null,
+   "sha": "4d1efe8748cd861d394c21fd293d22b351c787a0",
    "branch": "main",
    "score": 45,
    "lines": 118,
@@ -2317,13 +3484,17 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 38: `pnpm` runs script `nx`, but package.json has no such script",
+    "line 98: `boot.js` does not exist in the repo"
    ]
   },
   {
    "repo": "angular/angular",
-   "stars": 101597,
+   "stars": 101596,
    "description": "Deliver web apps with confidence \ud83d\ude80",
-   "sha": null,
+   "sha": "5dd2c450a1caaaadb11ccdb9b323b3f152883375",
    "branch": "main",
    "score": 40,
    "lines": 41,
@@ -2335,13 +3506,16 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "vague rule: \"best practices\" (line 21)"
+   ],
+   "stale": [
+    "line 10: `pnpm` runs script `bazel`, but package.json has no such script"
    ]
   },
   {
    "repo": "headroomlabs-ai/headroom",
    "stars": 81931,
    "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JS",
-   "sha": null,
+   "sha": "2557fee94988c48e4ef0629599841373e63f2e53",
    "branch": "main",
    "score": 40,
    "lines": 41,
@@ -2352,13 +3526,14 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "meta/docusaurus",
    "stars": 66898,
    "description": "Easy to maintain open source documentation websites.",
-   "sha": null,
+   "sha": "b8aafafdb7e5fc621926b8f409c928a2931af89b",
    "branch": "main",
    "score": 40,
    "lines": 197,
@@ -2370,13 +3545,21 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "long: 197 lines (over 180 misses the length points)"
+   ],
+   "stale": [
+    "line 68: `pnpm` runs script `dedupe`, but package.json has no such script",
+    "line 126: `SKILL.md` does not exist in the repo",
+    "line 156: `locales.test.ts` does not exist in the repo",
+    "line 160: `dogfooding.config.ts` does not exist in the repo",
+    "line 162: `.md` does not exist in the repo",
+    "line 162: `_admonitions-md.md` does not exist in the repo"
    ]
   },
   {
    "repo": "Gathin23/cleanyourtv",
-   "stars": 64351,
+   "stars": 64354,
    "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-   "sha": null,
+   "sha": "e63c72080a417a129c555c1c275c7c733bf718ac",
    "branch": "main",
    "score": 40,
    "lines": 186,
@@ -2388,13 +3571,37 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "long: 186 lines (over 180 misses the length points)"
+   ],
+   "stale": [
+    "line 12: `config.json` does not exist in the repo",
+    "line 75: `launcher.md` does not exist in the repo",
+    "line 75: `restore.md` does not exist in the repo",
+    "line 75: `firmware-updates.md` does not exist in the repo",
+    "line 75: `privacy.md` does not exist in the repo",
+    "line 75: `faq.md` does not exist in the repo",
+    "line 80: `debloat.txt` does not exist in the repo",
+    "line 80: `tv.json` does not exist in the repo",
+    "line 85: `tv.py` does not exist in the repo",
+    "line 87: `ci.yml` does not exist in the repo",
+    "line 87: `addons.yml` does not exist in the repo",
+    "line 87: `maintainer-bot.yml` does not exist in the repo",
+    "line 113: `tv-list.md` does not exist in the repo",
+    "line 114: `launcher-switch.md` does not exist in the repo",
+    "line 115: `translation.md` does not exist in the repo",
+    "line 116: `theme.md` does not exist in the repo",
+    "line 117: `addon.md` does not exist in the repo",
+    "line 118: `showcase.md` does not exist in the repo",
+    "line 119: `press.md` does not exist in the repo",
+    "line 120: `docs-notes.md` does not exist in the repo",
+    "line 121: `input-sources.md` does not exist in the repo",
+    "line 122: `perf-ab.md` does not exist in the repo"
    ]
   },
   {
    "repo": "DietrichGebert/ponytail",
-   "stars": 209522,
+   "stars": 209544,
    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-   "sha": null,
+   "sha": "ebd1742556064e4e87d94a8060ab19626d48bef8",
    "branch": "main",
    "score": 35,
    "lines": 32,
@@ -2406,13 +3613,14 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "thedotmack/claude-mem",
-   "stars": 122613,
+   "stars": 122614,
    "description": "Persistent Context Across Sessions for Every Agent \u2013  Captures everything your agent does during sessions, compresses it with AI, and inject",
-   "sha": null,
+   "sha": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
    "branch": "main",
    "score": 35,
    "lines": 39,
@@ -2424,13 +3632,14 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "rust-lang/rust",
-   "stars": 122537,
+   "stars": 122536,
    "description": "Empowering everyone to build reliable and efficient software.",
-   "sha": null,
+   "sha": "cb1dc3302d6e598161c726988f4a6257fe5f2a74",
    "branch": "main",
    "score": 35,
    "lines": 278,
@@ -2442,13 +3651,14 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading",
     "too long: 278 lines (agents will skim or truncate it)"
-   ]
+   ],
+   "stale": null
   },
   {
    "repo": "immich-app/immich",
-   "stars": 121230,
+   "stars": 121234,
    "description": "High performance self-hosted photo and video management solution.",
-   "sha": null,
+   "sha": "faaed4412ce05bfe79b67ca7d6f56a0318a6f95c",
    "branch": "main",
    "score": 35,
    "lines": 21,
@@ -2460,13 +3670,19 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 11: `mobile/generated/openapi` does not exist in the repo",
+    "line 11: `router.gr.dart` does not exist in the repo",
+    "line 11: `lib/generated` does not exist in the repo",
+    "line 21: `en.json` does not exist in the repo"
    ]
   },
   {
    "repo": "ant-design/ant-design",
    "stars": 100548,
    "description": "An enterprise-class UI design language and React UI library",
-   "sha": null,
+   "sha": "e0e9166fe8436dc5486be113c3e6fd7ad338ac65",
    "branch": "master",
    "score": 35,
    "lines": 298,
@@ -2477,13 +3693,19 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "too long: 298 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 51: `.dumi/hooks/useLocale` does not exist in the repo",
+    "line 110: `zh_CN.ts` does not exist in the repo",
+    "line 110: `en_US.ts` does not exist in the repo",
+    "line 139: `docs/what-is-changed` does not exist in the repo"
    ]
   },
   {
    "repo": "astral-sh/uv",
    "stars": 93210,
    "description": "An extremely fast Python package and project manager, written in Rust.",
-   "sha": null,
+   "sha": "02f0d85f2358964a18114c08cb2260cc06684c43",
    "branch": "main",
    "score": 35,
    "lines": 55,
@@ -2495,13 +3717,14 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "gohugoio/hugo",
    "stars": 90692,
    "description": "The world\u2019s fastest framework for building websites.",
-   "sha": null,
+   "sha": "165d80eb578f80f71d88d12393d17895e259a52e",
    "branch": "master",
    "score": 35,
    "lines": 25,
@@ -2513,13 +3736,19 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 14: `layouts/page.html` does not exist in the repo",
+    "line 14: `layouts/_default/single.html` does not exist in the repo",
+    "line 14: `layouts/list.html` does not exist in the repo",
+    "line 14: `layouts/_default/list.html` does not exist in the repo"
    ]
   },
   {
    "repo": "python/cpython",
    "stars": 77946,
    "description": "The Python programming language",
-   "sha": null,
+   "sha": "5f1ab6d1e485585e334317d63d96459608a43713",
    "branch": "main",
    "score": 35,
    "lines": 29,
@@ -2531,13 +3760,14 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "go-gitea/gitea",
-   "stars": 59593,
+   "stars": 59594,
    "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration,",
-   "sha": null,
+   "sha": "9cf23ed5696d6135289d5eed47f437ecd9b3d7c9",
    "branch": "main",
    "score": 35,
    "lines": 27,
@@ -2549,13 +3779,22 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 4: `guidelines-backend.md` does not exist in the repo",
+    "line 4: `guidelines-frontend.md` does not exist in the repo",
+    "line 4: `testing.md` does not exist in the repo",
+    "line 4: `development.md` does not exist in the repo",
+    "line 4: `guidelines-refactoring.md` does not exist in the repo",
+    "line 16: `.go` does not exist in the repo",
+    "line 17: `locale_en-US.json` does not exist in the repo"
    ]
   },
   {
    "repo": "Comfy-Org/ComfyUI",
-   "stars": 150939,
+   "stars": 150943,
    "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the w",
-   "sha": null,
+   "sha": "35415aed11de69d5aee991790e29648e3dabfacd",
    "branch": "master",
    "score": 30,
    "lines": 404,
@@ -2567,13 +3806,14 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "too long: 404 lines (agents will skim or truncate it)"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "fatedier/frp",
-   "stars": 111172,
+   "stars": 111173,
    "description": "A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.",
-   "sha": null,
+   "sha": "5a499076f8e89fd98d1afe5749cff90d44db0b6f",
    "branch": "dev",
    "score": 30,
    "lines": 39,
@@ -2585,13 +3825,14 @@
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "microsoft/terminal",
-   "stars": 105640,
+   "stars": 105637,
    "description": "The new Windows Terminal and the original Windows console host, all in the same place!",
-   "sha": null,
+   "sha": "8ca70c978e5d08341afb62843bb20520cf04c900",
    "branch": "main",
    "score": 30,
    "lines": 39,
@@ -2603,13 +3844,14 @@
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "louislam/uptime-kuma",
-   "stars": 95438,
+   "stars": 95437,
    "description": "A fancy self-hosted monitoring tool",
-   "sha": null,
+   "sha": "345293f809d2baa6dfb7f9368fa40b4327c69d94",
    "branch": "master",
    "score": 30,
    "lines": 70,
@@ -2621,13 +3863,14 @@
     "no testing instructions",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "spring-projects/spring-boot",
    "stars": 81927,
    "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
-   "sha": null,
+   "sha": "1e2393bdd5d150bbc9b8defdcc8385f798785c3c",
    "branch": "main",
    "score": 30,
    "lines": 53,
@@ -2639,13 +3882,14 @@
     "no testing instructions",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "blader/humanizer",
-   "stars": 79622,
+   "stars": 79627,
    "description": "Agent skill that removes signs of AI-generated writing from text",
-   "sha": null,
+   "sha": "a32f24407364c74c812b43c15926d638bee1e072",
    "branch": "main",
    "score": 30,
    "lines": 55,
@@ -2657,13 +3901,14 @@
     "no testing instructions",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "ggml-org/whisper.cpp",
-   "stars": 56118,
+   "stars": 56119,
    "description": "Port of OpenAI's Whisper model in C/C++",
-   "sha": null,
+   "sha": "c331e9ca30b539cb5104150cabd654b6d6cd011c",
    "branch": "master",
    "score": 30,
    "lines": 102,
@@ -2675,13 +3920,14 @@
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "ollama/ollama",
    "stars": 189916,
    "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-   "sha": null,
+   "sha": "1d3e7b7cc6b70af7816cf832f30f6901d66a06bb",
    "branch": "main",
    "score": 25,
    "lines": 21,
@@ -2693,13 +3939,14 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "laravel/laravel",
-   "stars": 85426,
+   "stars": 85428,
    "description": "Laravel is a web application framework with expressive, elegant syntax. We\u2019ve already laid the foundation for your next big idea \u2014 freeing y",
-   "sha": null,
+   "sha": "9a374465724e2e6d2d6c93ed4a607748dedafc89",
    "branch": "13.x",
    "score": 25,
    "lines": 47,
@@ -2711,13 +3958,14 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "BerriAI/litellm",
-   "stars": 64994,
+   "stars": 64995,
    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, l",
-   "sha": null,
+   "sha": "0ccb91d09d3c5d179bd18e60716ba4436ef9fbf3",
    "branch": "main",
    "score": 25,
    "lines": 154,
@@ -2731,13 +3979,19 @@
     "no scope line or scope heading",
     "vague rule: \"high quality\" (line 10)",
     "vague rule: \"best practices\" (line 82)"
+   ],
+   "stale": [
+    "line 31: `test_anthropic_chat_transformation.py` does not exist in the repo",
+    "line 74: `make branch>`, but no `branch>` target is defined",
+    "line 74: `tests/code_coverage_tests/check_migrations_` does not exist in the repo",
+    "line 126: `litellm_core_utils/prompt_templates/factory.py` does not exist in the repo"
    ]
   },
   {
    "repo": "mattpocock/skills",
-   "stars": 345106,
+   "stars": 345117,
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
-   "sha": null,
+   "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
    "branch": "main",
    "score": 20,
    "lines": 33,
@@ -2750,13 +4004,18 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 13: `SKILL.md` does not exist in the repo",
+    "line 17: `writing-docs.md` does not exist in the repo",
+    "line 19: `agents/openai.yaml` does not exist in the repo"
    ]
   },
   {
    "repo": "vinta/awesome-python",
-   "stars": 339504,
+   "stars": 339508,
    "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-   "sha": null,
+   "sha": "f2af461e0d43c89e5999f8c9c4fc3671fe8b0f90",
    "branch": "master",
    "score": 20,
    "lines": 20,
@@ -2769,13 +4028,14 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "firecrawl/firecrawl",
-   "stars": 219512,
+   "stars": 219522,
    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of",
-   "sha": null,
+   "sha": "97f726cb4723b3c6c4733a5e4d0763b5d24d7208",
    "branch": "main",
    "score": 20,
    "lines": 19,
@@ -2788,13 +4048,16 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading",
     "very thin: 19 lines, too little for an agent to act on"
+   ],
+   "stale": [
+    "line 15: `pnpm` command, but there is no package.json at the repo root"
    ]
   },
   {
    "repo": "opencv/opencv",
    "stars": 91993,
    "description": "Open Source Computer Vision Library",
-   "sha": null,
+   "sha": "4071f770472f2157f69f6f67fc3b27c5389c8647",
    "branch": "5.x",
    "score": 20,
    "lines": 35,
@@ -2807,13 +4070,14 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "opendatalab/MinerU",
-   "stars": 85089,
+   "stars": 85090,
    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-   "sha": null,
+   "sha": "543e88a7572e71547f57fdf885cf7adfee42a8f3",
    "branch": "master",
    "score": 20,
    "lines": 239,
@@ -2825,13 +4089,18 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "too long: 239 lines (agents will skim or truncate it)"
+   ],
+   "stale": [
+    "line 136: `__init__.py` does not exist in the repo",
+    "line 238: `model/registry.py` does not exist in the repo",
+    "line 238: `model/download.py` does not exist in the repo"
    ]
   },
   {
    "repo": "boykopovar/AnyPS5",
    "stars": 63899,
    "description": "Tool for automatic PS5 executables porting to Linux and Windows",
-   "sha": null,
+   "sha": "1a659aaa0097b75b90a8f1a83ce84b8b30079ed3",
    "branch": "main",
    "score": 20,
    "lines": 16,
@@ -2844,13 +4113,14 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading",
     "very thin: 16 lines, too little for an agent to act on"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "meilisearch/meilisearch",
    "stars": 60194,
    "description": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
-   "sha": null,
+   "sha": "0f6d9a31754406c36b9414e56edaa3fb189d0d0c",
    "branch": "main",
    "score": 20,
    "lines": 29,
@@ -2863,13 +4133,14 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "scikit-learn/scikit-learn",
-   "stars": 68488,
+   "stars": 68489,
    "description": "scikit-learn: machine learning in Python",
-   "sha": null,
+   "sha": "d42ef1273969e650154eeb0239fe51b740c35e87",
    "branch": "main",
    "score": 15,
    "lines": 28,
@@ -2882,13 +4153,14 @@
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "topjohnwu/Magisk",
    "stars": 64722,
    "description": "The Magic Mask for Android",
-   "sha": null,
+   "sha": "14b01f9ee6d057f9b7b91255c4787572e16405ca",
    "branch": "master",
    "score": 15,
    "lines": 25,
@@ -2901,13 +4173,14 @@
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "torvalds/linux",
-   "stars": 257724,
+   "stars": 257725,
    "description": "Linux kernel source tree",
-   "sha": null,
+   "sha": "c7e6e95444f8ce006354c276220cbcf1948d086a",
    "branch": "master",
    "score": 5,
    "lines": 168,
@@ -2921,13 +4194,14 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading"
-   ]
+   ],
+   "stale": null
   },
   {
    "repo": "microsoft/vscode",
    "stars": 195542,
    "description": "Visual Studio Code",
-   "sha": null,
+   "sha": "b761d86e2cfb74b72d397567fe525000887c1e76",
    "branch": "main",
    "score": 5,
    "lines": 7,
@@ -2941,13 +4215,14 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading",
     "very thin: 7 lines, too little for an agent to act on"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "excalidraw/excalidraw",
-   "stars": 137278,
+   "stars": 137279,
    "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
-   "sha": null,
+   "sha": "0d9da45cd4662f75a024acaf31d35f4384b1df40",
    "branch": "master",
    "score": 5,
    "lines": 20,
@@ -2961,13 +4236,17 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 8: `en.json` does not exist in the repo",
+    "line 20: `percentages.json` does not exist in the repo"
    ]
   },
   {
    "repo": "neovim/neovim",
-   "stars": 104314,
+   "stars": 104313,
    "description": "Vim-fork focused on extensibility and usability",
-   "sha": null,
+   "sha": "d7178fb4939f128d9d62b08e347a1c290277a64f",
    "branch": "master",
    "score": 5,
    "lines": 7,
@@ -2981,13 +4260,14 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading",
     "very thin: 7 lines, too little for an agent to act on"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "cathrynlavery/diagram-design",
-   "stars": 81565,
+   "stars": 81571,
    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML",
-   "sha": null,
+   "sha": "65ed6104138fe07f21a5dd044241b81fa58d91a3",
    "branch": "main",
    "score": 5,
    "lines": 24,
@@ -3001,13 +4281,18 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading"
+   ],
+   "stale": [
+    "line 10: `onboarding.md` does not exist in the repo",
+    "line 10: `semantic-patterns.md` does not exist in the repo",
+    "line 11: `verify-docs-sync.py` does not exist in the repo"
    ]
   },
   {
    "repo": "langgenius/dify",
-   "stars": 162873,
+   "stars": 162874,
    "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-ho",
-   "sha": null,
+   "sha": "cd452d4752430e2a6c854b5ae6e4cfdb89d923fe",
    "branch": "main",
    "score": 0,
    "lines": 18,
@@ -3022,13 +4307,14 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading",
     "very thin: 18 lines, too little for an agent to act on"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "Graphify-Labs/graphify",
-   "stars": 159951,
+   "stars": 159957,
    "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Curso",
-   "sha": null,
+   "sha": "10e7522ede1b4ddd1421bdc6c710988dfe9bc35a",
    "branch": "v8",
    "score": 0,
    "lines": 8,
@@ -3043,13 +4329,14 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading",
     "very thin: 8 lines, too little for an agent to act on"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "ripienaar/free-for-dev",
    "stars": 145340,
    "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
-   "sha": null,
+   "sha": "02175412c97c0d777884cdfe9b96fbfe29ad5d86",
    "branch": "master",
    "score": 0,
    "lines": 9,
@@ -3064,13 +4351,14 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading",
     "very thin: 9 lines, too little for an agent to act on"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "heygen-com/hyperframes",
-   "stars": 98783,
+   "stars": 98791,
    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTM",
-   "sha": null,
+   "sha": "4bad3c687bc90052fc2b092a8257f14a85585d83",
    "branch": "main",
    "score": 0,
    "lines": 7,
@@ -3085,13 +4373,14 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading",
     "very thin: 7 lines, too little for an agent to act on"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "OpenMontageInc/OpenMontage",
-   "stars": 87072,
+   "stars": 87076,
    "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge f",
-   "sha": null,
+   "sha": "816c0f8aa4ab23ca1b0363282592a6441a1efd28",
    "branch": "main",
    "score": 0,
    "lines": 9,
@@ -3106,13 +4395,14 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading",
     "very thin: 9 lines, too little for an agent to act on"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "eternity4719/HowToLiveBetter",
-   "stars": 79049,
+   "stars": 79051,
    "description": "\u9ad8\u6027\u4ef7\u6bd4\u4eba\u751f\u6307\u5357: \u957f\u5bff\u9632\u75c5\u3001\u6025\u6551\u3001\u7701\u94b1\u7406\u8d22\u3001\u6cd5\u5f8b\u7ea2\u7ebf\u3001\u5931\u4e1a\u4e0e\u5de5\u4f24\u3001\u533b\u4fdd\u793e\u4fdd\u3001\u604b\u7231\u5a5a\u80b2\u3001\u6000\u5b55\u80b2\u513f\u3001\u521b\u4e1a\u4e0e\u505a\u5e73\u53f0\u5408\u89c4\u3001\u51fa\u56fd\u4e0e\u6280\u80fd\u3002\u6bcf\u6761\u5199\u660e\u6210\u672c\u3001\u6536\u76ca\u3001\u8bc1\u636e\u7b49\u7ea7\u548c\u539f\u59cb\u51fa\u5904\uff0c\u53ea\u5f15\u671f\u520a\u8bba\u6587\u4e0e\u5b98\u65b9\u6587\u4ef6\u3002",
-   "sha": null,
+   "sha": "2e42ee1ff7cc41a76794dea07e78f6efb6226cc4",
    "branch": "main",
    "score": 0,
    "lines": 6,
@@ -3127,13 +4417,14 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading",
     "very thin: 6 lines, too little for an agent to act on"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "Fission-AI/OpenSpec",
-   "stars": 76939,
+   "stars": 76940,
    "description": "Spec-driven development (SDD) for AI coding assistants.",
-   "sha": null,
+   "sha": "051247716d725b5752d00274990cdafc6e5d6322",
    "branch": "main",
    "score": 0,
    "lines": 0,
@@ -3148,13 +4439,14 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading",
     "very thin: 0 lines, too little for an agent to act on"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "ai-job-search-dev/ai-job-search",
-   "stars": 75638,
+   "stars": 75641,
    "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover lett",
-   "sha": null,
+   "sha": "143aa6c00e5bf0faa8838619449953fb4e468af6",
    "branch": "master",
    "score": 0,
    "lines": 19,
@@ -3169,13 +4461,17 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading",
     "very thin: 19 lines, too little for an agent to act on"
+   ],
+   "stale": [
+    "line 19: `.agents/skills` does not exist in the repo",
+    "line 19: `SKILL.md` does not exist in the repo"
    ]
   },
   {
    "repo": "moby/moby",
    "stars": 72384,
    "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
-   "sha": null,
+   "sha": "846d7a951669cdda9ca6989e02a066ab91cbac87",
    "branch": "master",
    "score": 0,
    "lines": 12,
@@ -3190,13 +4486,14 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading",
     "very thin: 12 lines, too little for an agent to act on"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "hindsightai/hindsight",
-   "stars": 70892,
+   "stars": 70906,
    "description": "Hindsight: Agent Memory That Learns",
-   "sha": null,
+   "sha": "fe2a6ddba4b05af7a0acced50cc207bcc97ec001",
    "branch": "main",
    "score": 0,
    "lines": 3,
@@ -3211,13 +4508,14 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading",
     "very thin: 3 lines, too little for an agent to act on"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "nuxt/nuxt",
    "stars": 61133,
    "description": "The full-stack Vue framework.",
-   "sha": null,
+   "sha": "25a8392c5bc57978f80b4da17ed902e72b61286f",
    "branch": "main",
    "score": 0,
    "lines": 11,
@@ -3232,13 +4530,14 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading",
     "very thin: 11 lines, too little for an agent to act on"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "agalwood/Motrix",
-   "stars": 59481,
+   "stars": 59487,
    "description": "A full-featured download manager.",
-   "sha": null,
+   "sha": "129a6cd9655375b4f59cee3514356dd3cff6bd58",
    "branch": "main",
    "score": 0,
    "lines": 18,
@@ -3253,13 +4552,14 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading",
     "very thin: 18 lines, too little for an agent to act on"
-   ]
+   ],
+   "stale": []
   },
   {
    "repo": "WerWolv/ImHex",
    "stars": 56280,
    "description": "\ud83d\udd0d A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.",
-   "sha": null,
+   "sha": "752e4f2afbd77b019120d05e22bd779083f6d848",
    "branch": "master",
    "score": 0,
    "lines": 7,
@@ -3274,7 +4574,8 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading",
     "very thin: 7 lines, too little for an agent to act on"
-   ]
+   ],
+   "stale": []
   }
  ]
 }
