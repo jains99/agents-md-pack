@@ -13,6 +13,7 @@ python3 scripts/check_agents.py AGENTS.md --repo .        # score this file and 
 python3 scripts/check_agents.py --all --min 80             # score every example, as CI does
 python3 scripts/check_agents.py AGENTS.md --all --min 80   # both at once
 python3 -m py_compile scripts/check_agents.py              # syntax check
+python3 scripts/stamp_examples.py --check                  # every example carries the current version line
 python3 scripts/build_leaderboard.py --scan 100 --out /tmp/lb   # small leaderboard run, outside docs/
 ```
 
@@ -27,7 +28,7 @@ The page loads `scripts/check_agents.py` from the default branch on raw.githubus
 ## Layout
 
 - `scripts/check_agents.py` the linter. Standard library only, one file, no install step.
-- `examples/<stack>/AGENTS.md` one example per stack, 50 to 120 lines each.
+- `examples/<stack>/AGENTS.md` one example per stack, 50 to 120 lines each. Line 1 is a version stamp written by `scripts/stamp_examples.py` from `PACK_VERSION` in the linter.
 - `rules/*.md` paste-in snippets, under 25 lines each.
 - `action.yml` composite GitHub Action that runs the linter on a consumer repository.
 - `docs/index.html` the browser scorer, served by GitHub Pages from `docs/` on `main`.
@@ -53,6 +54,7 @@ There is no unit test suite. The examples are the test fixtures: every one must 
 - Do not change rubric weights without updating the rubric list in `SCORECARD.md` and the README in the same commit.
 - Do not edit the numbers in `SCORECARD.md` by hand. Rerun the reproduce loop at the bottom of that file and update the pinned commits with them.
 - Do not add analytics, tracking scripts or external fonts to `docs/`.
+- Never write or edit the version line in an example by hand. Bump `PACK_VERSION` when a template changes and run `python3 scripts/stamp_examples.py`.
 - Never hand-edit `docs/leaderboard.json` or `docs/badge/`. They are generated; change the builder and rerun it.
 - Every failed check in `scripts/check_agents.py` must carry a fix hint from `FIX`, because the CLI, the page and the leaderboard all show it.
 - Repo-match checks in `check_repo` must stay out of the score and must skip anything ambiguous. A false "stale" is worse than a missed one.
@@ -60,6 +62,6 @@ There is no unit test suite. The examples are the test fixtures: every one must 
 ## Done means
 
 1. `python3 scripts/check_agents.py AGENTS.md --all --min 80` exits 0.
-2. `python3 -m py_compile scripts/check_agents.py` exits 0.
+2. `python3 -m py_compile scripts/check_agents.py` exits 0, and `python3 scripts/stamp_examples.py --check` exits 0.
 3. If `docs/` changed, the local preview scores a pasted example the same as the CLI.
 4. README examples and commands still match what the code does.

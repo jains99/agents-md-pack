@@ -11,7 +11,8 @@ Start with the "New stack example" issue form so the stack and its real commands
 3. Keep it between 50 and 120 lines. Long files are skimmed by humans and truncated by agents.
 4. State boundaries explicitly: what the agent must never edit, generated folders, secrets, files owned by another repo.
 5. Add a "Done means" section the agent can verify itself.
-6. Run the linter and fix what it lists:
+6. Run `python3 scripts/stamp_examples.py` to add the version line at the top. Never write or edit that line by hand.
+7. Run the linter and fix what it lists:
 
 ```bash
 python3 scripts/check_agents.py examples/<stack-name>/AGENTS.md
