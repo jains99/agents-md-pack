@@ -4,6 +4,18 @@
 
 Battle-tested `AGENTS.md` files for real stacks, plus a linter that scores your own.
 
+**[Score your AGENTS.md in the browser →](https://jains99.github.io/agents-md-pack/)** Paste a file or type `owner/repo`. Nothing is uploaded.
+
+| How the big repos score ([scorecard](SCORECARD.md)) | Score |
+|---|---:|
+| openai/openai-python | **95** |
+| NVIDIA/NeMo | **90** |
+| openai/openai-agents-python | **80** |
+| makenotion/notion-sdk-js | **75** |
+| microsoft/vscode | **5** |
+
+These are the flagship repos of the four companies that named AGENTS.md a standard on [interoperable-context.org](https://interoperable-context.org), scored at pinned commits on 8 December 2026.
+
 Coding agents start every task blind: they guess your package manager, invent test commands, and copy conventions from the wrong corner of the repo. An `AGENTS.md` at the repo root fixes most of that in one file. This pack gives you a working starting point instead of a blank page.
 
 ## Use one
@@ -11,6 +23,8 @@ Coding agents start every task blind: they guess your package manager, invent te
 ```bash
 cp examples/nextjs-app/AGENTS.md ./AGENTS.md
 ```
+
+Starting a new project? [Use this template](https://github.com/new?template_owner=jains99&template_name=agents-md-pack) to get the examples, the linter and a CI check in one click.
 
 Then edit two things: your package manager and your test command. Everything else is a sane default you can trim.
 
@@ -28,32 +42,44 @@ Each file is 50-90 lines. Long enough to be useful, short enough that an agent a
 
 ## Score your own
 
-See [SCORECARD.md](SCORECARD.md) for a snapshot of how the AGENTS.md files in five large open-source repos score.
+In the browser: [jains99.github.io/agents-md-pack](https://jains99.github.io/agents-md-pack/). On the command line, with nothing to install beyond Python 3.9+:
 
 ```bash
 python3 scripts/check_agents.py AGENTS.md
 ```
 
 ```
-score 84/100  AGENTS.md
-  ok    project section
-  ok    commands section with a fenced block
-  ok    testing section
-  ok    boundaries section
-  ok    definition of done
-  warn  vague rule: "follow best practices" (line 31)
-  ok    length 72 lines
+score  90/100  AGENTS.md
+  ok    states what the project is
+  ok    fenced block with real commands
+  ok    10 command lines listed
+  ok    mentions how to test
+  ok    7 explicit boundary rules
+  ok    has a verification or done check
+  ok    structured with headings
+  fail  no scope line or scope heading
+  ok    length 70 lines
+  warn  vague rule: "best practices" (line 49)
 ```
 
-Exit code is non-zero below the threshold, so you can run it in CI.
+Exit code is non-zero below the threshold (default 70).
+
+## Run it in CI
+
+```yaml
+- uses: actions/checkout@v4
+- uses: jains99/agents-md-pack@v1
+  with:
+    files: AGENTS.md        # space-separated, for nested files too
+    min-score: 70
+```
 
 ## What the linter checks
 
-- Required sections: project, commands, testing, boundaries, definition of done.
-- At least one fenced block with real commands.
-- Vague rules that an agent cannot act on: "write clean code", "follow best practices", "be careful".
-- Length budget, because nobody reads a 600-line policy file.
-- That your examples pass too: `python3 scripts/check_agents.py --all --min 70`.
+- What the project is (15), a fenced block of real commands (15, plus 5 for four or more), how to test (15), at least two explicit never/do-not boundaries (15), a done or verification section (15), three or more level-2 headings (10) and a scope line (5).
+- Vague rules that an agent cannot act on, such as "follow best practices" or "be careful", cost points.
+- Length: under 20 lines or over 220 costs points, because agents skim or truncate long files.
+- The full rubric and its caveats are in [SCORECARD.md](SCORECARD.md#what-the-score-means).
 
 ## What good looks like
 1. **Commands over prose.** `pnpm test -- --run` beats "make sure tests pass".

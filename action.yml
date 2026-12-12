@@ -1,0 +1,28 @@
+name: AGENTS.md linter
+description: Score your AGENTS.md on what a coding agent can act on, and fail the build below a threshold.
+author: jains99
+branding:
+  icon: check-square
+  color: green
+
+inputs:
+  files:
+    description: Space-separated AGENTS.md paths to score.
+    required: false
+    default: AGENTS.md
+  min-score:
+    description: Minimum passing score out of 100.
+    required: false
+    default: "70"
+
+runs:
+  using: composite
+  steps:
+    - name: Score AGENTS.md
+      shell: bash
+      env:
+        FILES: ${{ inputs.files }}
+        MIN_SCORE: ${{ inputs.min-score }}
+      run: |
+        # shellcheck disable=SC2086
+        python3 "$GITHUB_ACTION_PATH/scripts/check_agents.py" --min "$MIN_SCORE" $FILES

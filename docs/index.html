@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AGENTS.md scorer: score your file in the browser</title>
+<meta name="description" content="Paste an AGENTS.md or enter a GitHub repo and get a score out of 100 on what a coding agent can act on. Runs locally in your browser.">
+<meta property="og:title" content="AGENTS.md scorer">
+<meta property="og:description" content="Score any AGENTS.md out of 100 on what a coding agent can act on. Runs in your browser.">
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1b1f24; --muted: #59636e; --line: #d1d9e0; --panel: #f6f8fa;
+    --accent: #0969da; --ok: #1a7f37; --warn: #9a6700; --fail: #cf222e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1117; --fg: #e6edf3; --muted: #9198a1; --line: #30363d; --panel: #151b23;
+      --accent: #4493f8; --ok: #3fb950; --warn: #d29922; --fail: #f85149;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { max-width: 820px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 28px; margin: 0 0 6px; }
+  h2 { font-size: 18px; margin: 32px 0 8px; }
+  p.lede { color: var(--muted); margin: 0 0 24px; }
+  a { color: var(--accent); }
+  code, textarea, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  input[type=text] { flex: 1 1 260px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 6px;
+                     background: var(--bg); color: var(--fg); font-size: 15px; }
+  textarea { width: 100%; min-height: 260px; padding: 10px; border: 1px solid var(--line); border-radius: 6px;
+             background: var(--panel); color: var(--fg); resize: vertical; }
+  button { padding: 8px 16px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel);
+           color: var(--fg); font-size: 15px; cursor: pointer; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+  button:disabled { opacity: .5; cursor: default; }
+  .or { color: var(--muted); margin: 14px 0 8px; font-size: 14px; }
+  #status { color: var(--muted); font-size: 14px; min-height: 21px; margin-top: 8px; }
+  #status.error { color: var(--fail); }
+  #result { display: none; margin-top: 24px; border: 1px solid var(--line); border-radius: 8px; padding: 20px; }
+  .score { font-size: 48px; font-weight: 700; line-height: 1; }
+  .score small { font-size: 18px; color: var(--muted); font-weight: 400; }
+  .verdict { color: var(--muted); margin: 6px 0 16px; }
+  ul.notes { list-style: none; padding: 0; margin: 0; }
+  ul.notes li { padding: 3px 0; display: flex; gap: 10px; }
+  .tag { font-family: ui-monospace, monospace; font-size: 12px; font-weight: 700; width: 36px; flex: none; padding-top: 2px; }
+  .tag.ok { color: var(--ok); } .tag.warn { color: var(--warn); } .tag.fail { color: var(--fail); }
+  pre { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 12px; overflow-x: auto; margin: 8px 0; }
+  .next { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); }
+  footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Score your AGENTS.md</h1>
+  <p class="lede">A score out of 100 on what a coding agent can act on: real commands, tests, boundaries and a definition of done. It runs the same Python linter as the <a href="https://github.com/jains99/agents-md-pack">agents-md-pack</a> CLI, inside your browser. Nothing you paste is uploaded.</p>
+
+  <div class="row">
+    <input type="text" id="repo" placeholder="owner/repo, e.g. openai/openai-python" aria-label="GitHub repository" autocomplete="off" spellcheck="false">
+    <button id="fetch" disabled>Score repo</button>
+  </div>
+  <div class="or">or paste a file</div>
+  <textarea id="text" placeholder="# AGENTS.md&#10;&#10;Scope: whole repository.&#10;&#10;## Commands&#10;..." aria-label="AGENTS.md contents" spellcheck="false"></textarea>
+  <div class="row" style="margin-top:8px">
+    <button class="primary" id="score" disabled>Score it</button>
+    <button id="example" disabled>Load an example</button>
+  </div>
+  <div id="status" role="status">Loading the Python runtime…</div>
+
+  <section id="result" aria-live="polite">
+    <div class="score"><span id="num">0</span><small>/100</small></div>
+    <div class="verdict" id="verdict"></div>
+    <ul class="notes" id="notes"></ul>
+    <div class="next" id="next"></div>
+  </section>
+
+  <h2>Keep it passing in CI</h2>
+  <pre id="ci">- uses: jains99/agents-md-pack@v1
+  with:
+    files: AGENTS.md
+    min-score: 70</pre>
+
+  <h2>Start from a template</h2>
+  <p>Five examples that score 100: <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/nextjs-app">Next.js</a>, <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/fastapi-service">FastAPI</a>, <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/go-service">Go</a>, <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/monorepo">pnpm monorepo</a> and <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/flutter-app">Flutter</a>. See how the big repos score in the <a href="https://github.com/jains99/agents-md-pack/blob/main/SCORECARD.md">scorecard</a>.</p>
+
+  <footer>MIT licensed. <a href="https://github.com/jains99/agents-md-pack">Source on GitHub</a>. If the score helped, a star helps other people find it.</footer>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/pyodide@314.0.8/pyodide.js"></script>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const status = (msg, isError) => { $("status").textContent = msg; $("status").className = isError ? "error" : ""; };
+  const REPO = "jains99/agents-md-pack";
+  const EXAMPLES = ["nextjs-app", "fastapi-service", "go-service", "monorepo", "flutter-app"];
+  let py = null;
+
+  async function boot() {
+    try {
+      py = await loadPyodide();
+      const res = await fetch(`https://raw.githubusercontent.com/${REPO}/HEAD/scripts/check_agents.py`, { cache: "no-cache" });
+      if (!res.ok) throw new Error("linter download returned " + res.status);
+      const src = await res.text();
+      py.FS.writeFile("/home/pyodide/check_agents.py", src);
+      py.runPython(`
+import sys, json
+sys.path.insert(0, "/home/pyodide")
+from pathlib import Path
+import check_agents
+def _score(text):
+    p = Path("/tmp/AGENTS.md")
+    p.write_text(text, encoding="utf-8")
+    s, notes = check_agents.score_file(p)
+    return json.dumps({"score": s, "notes": notes})
+`);
+      ["score", "fetch", "example"].forEach((id) => ($(id).disabled = false));
+      status("Ready.");
+      const q = new URLSearchParams(location.search).get("repo");
+      if (q) { $("repo").value = q; scoreRepo(); }
+    } catch (e) {
+      status("Could not load the Python runtime: " + e.message, true);
+    }
+  }
+
+  function render(text, label) {
+    const { score, notes } = JSON.parse(py.globals.get("_score")(text));
+    $("num").textContent = score;
+    $("verdict").textContent = (label ? label + ": " : "") +
+      (score >= 90 ? "an agent can act on almost all of this."
+       : score >= 70 ? "passes the default CI threshold, with gaps."
+       : "below the default threshold of 70. An agent will be guessing.");
+    const ul = $("notes"); ul.replaceChildren();
+    for (const [kind, msg] of notes) {
+      const li = document.createElement("li");
+      const tag = document.createElement("span");
+      tag.className = "tag " + kind; tag.textContent = kind;
+      const m = document.createElement("span"); m.textContent = msg;
+      li.append(tag, m); ul.append(li);
+    }
+    const next = $("next"); next.replaceChildren();
+    const fails = notes.filter(([k]) => k !== "ok").length;
+    const p = document.createElement("p");
+    p.textContent = fails
+      ? `Fix the ${fails} item${fails > 1 ? "s" : ""} above, or start from a template that scores 100. `
+      : "Every check passes. Keep it that way with the CI step below. ";
+    const a = document.createElement("a");
+    a.href = "https://github.com/" + REPO; a.textContent = "Star agents-md-pack on GitHub";
+    p.append(a); next.append(p);
+    $("result").style.display = "block";
+    $("result").scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }
+
+  function scoreText() {
+    const text = $("text").value;
+    if (!text.trim()) { status("Paste an AGENTS.md first.", true); return; }
+    render(text, ""); status("Scored the pasted file.");
+  }
+
+  async function scoreRepo() {
+    const raw = $("repo").value.trim().replace(/^https?:\/\/github\.com\//, "").replace(/\/+$/, "");
+    if (!/^[\w.-]+\/[\w.-]+$/.test(raw)) { status("Enter a repository as owner/repo.", true); return; }
+    status("Fetching " + raw + "/AGENTS.md…");
+    try {
+      const r = await fetch(`https://raw.githubusercontent.com/${raw}/HEAD/AGENTS.md`);
+      if (!r.ok) { status(r.status === 404 ? `${raw} has no AGENTS.md at its root.` : `GitHub returned ${r.status}.`, true); return; }
+      const text = await r.text();
+      $("text").value = text;
+      render(text, raw);
+      status(`Scored ${raw}/AGENTS.md at the default branch.`);
+      history.replaceState(null, "", "?repo=" + encodeURIComponent(raw));
+    } catch (e) { status("Could not fetch from GitHub: " + e.message, true); }
+  }
+
+  async function loadExample() {
+    const name = EXAMPLES[Math.floor(Math.random() * EXAMPLES.length)];
+    try {
+      const r = await fetch(`https://raw.githubusercontent.com/${REPO}/HEAD/examples/${name}/AGENTS.md`);
+      $("text").value = await r.text();
+      status(`Loaded the ${name} example. Press Score it.`);
+    } catch (e) { status("Could not load the example: " + e.message, true); }
+  }
+
+  $("score").onclick = scoreText;
+  $("fetch").onclick = scoreRepo;
+  $("example").onclick = loadExample;
+  $("repo").addEventListener("keydown", (e) => { if (e.key === "Enter" && !$("fetch").disabled) scoreRepo(); });
+  boot();
+})();
+</script>
+</body>
+</html>
