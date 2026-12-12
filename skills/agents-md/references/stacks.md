@@ -6,9 +6,11 @@ Match the first row whose marker files exist at the repository root (or in the m
 |---|---|---|
 | `pnpm-workspace.yaml`, `turbo.json`, `nx.json`, or `workspaces` in `package.json` | JS/TS monorepo | https://raw.githubusercontent.com/jains99/agents-md-pack/main/examples/monorepo/AGENTS.md |
 | `next.config.js`, `next.config.mjs`, `next.config.ts` | Next.js | https://raw.githubusercontent.com/jains99/agents-md-pack/main/examples/nextjs-app/AGENTS.md |
-| `package.json` (no Next.js) | Node / TypeScript | start from the Next.js template and drop the React and Playwright rules |
+| `package.json` with `main`, `exports` or `types` and no app framework | TypeScript library | https://raw.githubusercontent.com/jains99/agents-md-pack/main/examples/typescript-library/AGENTS.md |
+| `package.json` (no Next.js) | Node / TypeScript app | start from the Next.js template and drop the React and Playwright rules |
 | `pyproject.toml`, `requirements.txt`, `setup.py` with FastAPI, Django or Flask | Python web service | https://raw.githubusercontent.com/jains99/agents-md-pack/main/examples/fastapi-service/AGENTS.md |
-| `pyproject.toml` (library or CLI) | Python | start from the FastAPI template and drop the API, database and migration rules |
+| `pyproject.toml` (library or CLI) | Python library | https://raw.githubusercontent.com/jains99/agents-md-pack/main/examples/python-library/AGENTS.md |
+| `build.gradle.kts`, `build.gradle` or `pom.xml` with Spring Boot | Spring Boot | https://raw.githubusercontent.com/jains99/agents-md-pack/main/examples/spring-boot-service/AGENTS.md |
 | `go.mod` | Go | https://raw.githubusercontent.com/jains99/agents-md-pack/main/examples/go-service/AGENTS.md |
 | `pubspec.yaml` | Flutter / Dart | https://raw.githubusercontent.com/jains99/agents-md-pack/main/examples/flutter-app/AGENTS.md |
 | anything else | other | use the section list in SKILL.md step 2 and the closest template for structure only |
