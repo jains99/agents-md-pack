@@ -52,6 +52,7 @@ Then edit two things: your package manager and your test command. Everything els
 | `rust-cargo` | Rust, Cargo workspace, clippy, rustfmt, cargo test | Workspace lints, no `unsafe` without a safety comment, money in minor units, one test command per crate |
 | `monorepo` | pnpm, Turborepo | Change only the target package and its dependents, no cross-app imports |
 | `flutter-app` | Flutter, Riverpod, go_router | Feature folders, no build context across async gaps, widget test per screen |
+| `compose` | Kotlin, Jetpack Compose, Material 3, Gradle | Hoisted state, no Android imports in domain, UI test per screen |
 | `swiftui` | SwiftUI, Xcode, Swift Package Manager, XCTest or Swift Testing, SwiftLint | Thin SwiftUI views, NavigationStack navigation, never edit `.xcodeproj` internals by hand |
 | `laravel` | Laravel 12, PHP 8.3, Composer, Pest, Pint | Thin controllers, reversible migrations, never edit `vendor/` |
 | `rails` | Rails 8, Ruby 3.3, Bundler, Minitest, RuboCop | Thin controllers, reversible migrations, never hand-edit `db/schema.rb` |
